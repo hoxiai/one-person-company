@@ -1,6 +1,6 @@
 import { mergeProps, useSSRContext } from 'vue';
 import { ssrRenderAttrs } from 'vue/server-renderer';
-import { gr as publicAssetsURL } from '../nitro/nitro.mjs';
+import { gv as publicAssetsURL } from '../nitro/nitro.mjs';
 import { Q as _export_sfc } from './server.mjs';
 import 'drizzle-orm';
 import 'node:crypto';

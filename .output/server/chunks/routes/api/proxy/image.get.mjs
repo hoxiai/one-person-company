@@ -1,4 +1,4 @@
-import { d as defineEventHandler, c as getRequestLocale, g as getQuery, fE as normalizeImageProxyUrl, c$ as getHeader, eF as setResponseStatus, eG as setResponseHeader, fF as getImageProxyReferer, e as createError } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, c as getRequestLocale, g as getQuery, fI as normalizeImageProxyUrl, d0 as getHeader, eJ as setResponseStatus, eK as setResponseHeader, fJ as getImageProxyReferer, e as createError } from '../../../nitro/nitro.mjs';
 import { createHash } from 'node:crypto';
 import 'drizzle-orm';
 import 'node:http2';

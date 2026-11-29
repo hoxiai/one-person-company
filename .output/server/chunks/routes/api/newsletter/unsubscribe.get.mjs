@@ -1,4 +1,4 @@
-import { d as defineEventHandler, g as getQuery, et as getRequestHeader, e as createError, eG as setResponseHeader, eN as resubscribeByToken, eO as unsubscribeByToken } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, g as getQuery, ex as getRequestHeader, e as createError, eK as setResponseHeader, eR as resubscribeByToken, eS as unsubscribeByToken } from '../../../nitro/nitro.mjs';
 import 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

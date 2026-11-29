@@ -1,4 +1,4 @@
-import { d as defineEventHandler, c as getRequestLocale, ed as requireUserSession, e as createError, r as readBody, b as db, w as users, dR as isUserStatusActive, dS as createAccountUnavailableError, dP as validateUsername, dQ as getUsernameErrorMessage, ei as isUniqueConstraintError, ee as overwriteSessionUser } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, c as getRequestLocale, ei as requireUserSession, e as createError, r as readBody, b as db, w as users, dX as isUserStatusActive, dY as createAccountUnavailableError, dV as validateUsername, dW as getUsernameErrorMessage, cw as isUniqueViolation, ej as overwriteSessionUser } from '../../../nitro/nitro.mjs';
 import { eq, and, ne } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
@@ -79,8 +79,8 @@ const profile_put = defineEventHandler(async (event) => {
   if (avatarUrl !== void 0) {
     updates.avatarUrl = typeof avatarUrl === "string" ? avatarUrl.trim().slice(0, 500) : null;
   }
-  if (username !== void 0 && username !== null) {
-    const rawUsername = String(username).trim();
+  if (username !== void 0) {
+    const rawUsername = username === null ? "" : String(username).trim();
     if (!rawUsername) {
       if (currentUser.username) {
         throw createError({ statusCode: 400, message: messages.usernameCannotClear });
@@ -125,7 +125,7 @@ const profile_put = defineEventHandler(async (event) => {
   try {
     await db.update(users).set(updates).where(eq(users.id, userId));
   } catch (error) {
-    if (updates.username && isUniqueConstraintError(error)) {
+    if (updates.username && isUniqueViolation(error)) {
       throw createError({
         statusCode: 409,
         message: getUsernameErrorMessage("username_taken", locale)
@@ -134,7 +134,7 @@ const profile_put = defineEventHandler(async (event) => {
     console.error("Update profile error:", error);
     throw createError({
       statusCode: 500,
-      message: (error == null ? void 0 : error.message) || messages.internalError
+      message: messages.internalError
     });
   }
   const updatedUser = {

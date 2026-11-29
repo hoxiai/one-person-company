@@ -1,4 +1,4 @@
-import { d as defineEventHandler, r as readBody, e as createError, aP as getUserSession, ea as ensureVisitorId, eq as getRequestIP, c$ as getHeader, b as db, eB as likes, eC as syncLikesCount, aK as emitEvent } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, r as readBody, e as createError, aP as getUserSession, ef as ensureVisitorId, eu as getRequestIP, d0 as getHeader, b as db, eF as likes, eG as syncLikesCount, aK as emitEvent } from '../../../nitro/nitro.mjs';
 import { and, eq, or, isNull } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

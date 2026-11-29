@@ -1,4 +1,4 @@
-import { d as defineEventHandler, c as getRequestLocale, g as getQuery, P as getConfiguredTimezone, cx as parseStatsRange, cH as clampStatsPage, cI as clampStatsPageSize, e as createError, S as getRequestHost, a8 as isVisitorRollupEnabled, a9 as resolveRollupSiteHost, aa as ensureRollupRange, cT as loadRollupVisitorList, ad as loadVisitorReport, cU as matchesVisitorReportRow, b as db, w as users, cM as visitorSourceLabel, cL as formatSourceBrand, ae as createRollupBackgroundScheduler } from '../../../../nitro/nitro.mjs';
+import { d as defineEventHandler, c as getRequestLocale, g as getQuery, P as getConfiguredTimezone, cx as parseStatsRange, cH as clampStatsPage, cI as clampStatsPageSize, e as createError, S as getRequestHost, a8 as isVisitorRollupEnabled, a9 as resolveRollupSiteHost, aa as ensureRollupRange, cT as loadRollupVisitorList, ad as loadVisitorReport, cU as isVisitorRowVerifiedInRange, cV as matchesVisitorReportRow, b as db, w as users, cM as visitorSourceLabel, cL as formatSourceBrand, ae as createRollupBackgroundScheduler } from '../../../../nitro/nitro.mjs';
 import { inArray } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
@@ -49,6 +49,10 @@ const visitors_get = defineEventHandler(async (event) => {
   if (type && !["page_view", "product_view", "begin_checkout", "order_paid", "auth"].includes(type)) {
     throw createError({ statusCode: 400, statusMessage: "Invalid analytics event filter" });
   }
+  const quality = stringQuery("quality");
+  if (quality && !["all", "verified", "unverified"].includes(quality)) {
+    throw createError({ statusCode: 400, statusMessage: "Invalid visitor quality filter" });
+  }
   const search = stringQuery("search");
   const requestHost = getRequestHost(event, { xForwardedHost: true });
   const siteHost = isVisitorRollupEnabled() ? await resolveRollupSiteHost(requestHost) : null;
@@ -61,7 +65,15 @@ const visitors_get = defineEventHandler(async (event) => {
       page,
       pageSize,
       unknown,
-      filter: { attribution, type, sourceType: stringQuery("sourceType"), sourceKey: stringQuery("sourceKey"), source: stringQuery("source"), search }
+      filter: {
+        attribution,
+        type,
+        quality,
+        sourceType: stringQuery("sourceType"),
+        sourceKey: stringQuery("sourceKey"),
+        source: stringQuery("source"),
+        search
+      }
     });
     return {
       range: { preset, days, from: rangeStart.toISOString(), to: rangeEnd.toISOString() },
@@ -77,14 +89,16 @@ const visitors_get = defineEventHandler(async (event) => {
     };
   }
   const report = await loadVisitorReport(rangeStart, rangeEnd, requestHost);
+  const reportRows = days === 1 ? report.rows : report.rows.map((row) => ({ ...row, verified: isVisitorRowVerifiedInRange(row, timezone, requestHost) }));
   const baseFilter = {
     attribution,
     type,
+    quality,
     sourceType: stringQuery("sourceType"),
     sourceKey: stringQuery("sourceKey"),
     source: stringQuery("source")
   };
-  const baseMatches = report.rows.filter((row) => matchesVisitorReportRow(row, baseFilter));
+  const baseMatches = reportRows.filter((row) => matchesVisitorReportRow(row, baseFilter));
   const candidateUserIds = [...new Set(baseMatches.flatMap((row) => row.userId ? [row.userId] : []))];
   const userRows = [];
   for (let offset = 0; offset < candidateUserIds.length; offset += 100) {
@@ -103,13 +117,16 @@ const visitors_get = defineEventHandler(async (event) => {
     return [u.email, u.nickname, String(u.id)].filter(Boolean).join(" ").toLowerCase().includes(searchKeyword);
   }) : baseMatches;
   const rows = matches.slice((page - 1) * pageSize, page * pageSize);
-  const countRows = (predicate) => report.rows.filter(predicate).length;
+  const countRows = (predicate) => reportRows.filter(predicate).length;
+  const verifiedCount = countRows((row) => row.verified);
   return {
     range: { preset, days, from: rangeStart.toISOString(), to: rangeEnd.toISOString() },
     attribution,
     rollup: { source: "raw" },
     summary: {
-      totalVisitors: report.rows.length,
+      totalVisitors: reportRows.length,
+      verifiedVisitors: verifiedCount,
+      unverifiedVisitors: Math.max(0, reportRows.length - verifiedCount),
       pageViewVisitors: countRows((row) => row.pageViews > 0),
       productVisitors: countRows((row) => row.productViews > 0),
       checkoutVisitors: countRows((row) => row.checkouts > 0),
@@ -124,6 +141,7 @@ const visitors_get = defineEventHandler(async (event) => {
       statDate: null,
       userId: row.userId,
       user: row.userId ? userMap.get(row.userId) || null : null,
+      verified: row.verified,
       ip: row.ip,
       country: row.country || unknown,
       region: row.region || null,

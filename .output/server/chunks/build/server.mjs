@@ -1,6 +1,6 @@
 import process from 'node:process';globalThis._importMeta_=globalThis._importMeta_||{url:"file:///_entry.js",env:process.env};import * as vue from 'vue';
 import { computed, useSlots, useId as useId$1, useAttrs, unref, mergeProps, withCtx, openBlock, createBlock, createVNode, resolveDynamicComponent, renderSlot, createTextVNode, toDisplayString as toDisplayString$1, createCommentVNode, hasInjectionContext, inject, getCurrentInstance, ref, watch, nextTick, toValue, defineComponent, h, createElementBlock, Fragment, renderList, provide, watchPostEffect, customRef, shallowRef, toRefs, watchEffect, toRef as toRef$1, camelize as camelize$1, reactive, normalizeStyle, mergeDefaults, Teleport, useModel, mergeModels, markRaw, toHandlerKey, getCurrentScope, onScopeDispose, shallowReadonly, toHandlers, cloneVNode, isRef, normalizeProps, guardReactiveProps, readonly, useTemplateRef, withKeys, withModifiers, resolveComponent, Comment, withAsyncContext, onServerPrefetch, defineAsyncComponent, createSlots, resolveDirective, createElementVNode, effectScope, withDirectives, vModelCheckbox, useSSRContext, toRaw, shallowReactive, Suspense, createApp, Text, onErrorCaptured, isReadonly, isShallow, isReactive } from 'vue';
-import { gK as serialize, gL as defu, gM as createPricingContext, eF as setResponseStatus$1, E as getRequestURL, gN as isEqual$1, e as createError$1, gO as SEO_LOCALE_LANGUAGE, gP as getErrorRequestId, gQ as resolveActiveTheme, gR as upperFirst, f8 as quoteProductPrice, gS as defuFn, gT as REFUND_EFFECTS_COMPLETE, gU as resolveLocalizedSetting, gV as parse$1, et as getRequestHeader, gW as errorRecord, gX as errorData, gY as appendResponseHeader, gZ as sanitizeStatusCode, g_ as getContext, d_ as setCookie, dX as getCookie, dY as deleteCookie, cd as normalizeGeoKeySpecs, ce as normalizeGeoFaqs, cf as normalizeGeoRelatedLinks, fx as getRequestHeaders, g$ as htmlToCleanMarkdown, h0 as $fetch$1, h1 as baseURL, h2 as hash, h3 as createHooks, h4 as getRequestProtocol, h5 as executeAsync, h6 as normalizeSiteOrigin, h7 as filterSeoLocales, h8 as stripLocalePrefix$1, ci as classifySeoRoute, cj as seoRouteRegistry, h9 as localePathForSeo, ha as isMarkdownMirrorPath, hb as safeJsonLd, hc as localeDomainUrl, hd as themeHostConfigs } from '../nitro/nitro.mjs';
+import { gO as serialize, gP as defu, gQ as createPricingContext, eJ as setResponseStatus$1, E as getRequestURL, gR as isEqual$1, e as createError$1, gS as SEO_LOCALE_LANGUAGE, gT as getErrorRequestId, gU as resolveActiveTheme, gV as upperFirst, fc as quoteProductPrice, gW as defuFn, gX as REFUND_EFFECTS_COMPLETE, gY as resolveLocalizedSetting, gZ as parse$1, ex as getRequestHeader, g_ as errorRecord, g$ as errorData, h0 as appendResponseHeader, h1 as sanitizeStatusCode, h2 as getContext, e3 as setCookie, dI as getCookie, e1 as deleteCookie, cd as normalizeGeoKeySpecs, ce as normalizeGeoFaqs, cf as normalizeGeoRelatedLinks, fB as getRequestHeaders, h3 as htmlToCleanMarkdown, h4 as $fetch$1, h5 as baseURL, h6 as hash, h7 as createHooks, h8 as getRequestProtocol, h9 as executeAsync, ha as normalizeSiteOrigin, hb as filterSeoLocales, hc as stripLocalePrefix$1, ci as classifySeoRoute, cj as seoRouteRegistry, hd as localePathForSeo, he as isMarkdownMirrorPath, hf as safeJsonLd, hg as localeDomainUrl, hh as themeHostConfigs } from '../nitro/nitro.mjs';
 import { useRoute as useRoute$1, useRouter as useRouter$1, RouterView, isNavigationFailure, createMemoryHistory, createRouter, START_LOCATION } from 'vue-router';
 import { Icon, getIcon, loadIcon as loadIcon$1, _api, addAPIProvider, setCustomIconsLoader } from '@iconify/vue';
 import { getIconCSS } from '@iconify/utils/lib/css/icon';
@@ -1017,7 +1017,7 @@ const _routes = [
     name: "admin-dashboard",
     path: "/admin/dashboard",
     meta: __nuxt_page_meta$g || {},
-    component: () => import('./dashboard-BfGQYS6a.mjs')
+    component: () => import('./dashboard--kkH6WyD.mjs')
   },
   {
     name: "admin-login",
@@ -1095,7 +1095,7 @@ const _routes = [
     name: "admin-stats",
     path: "/admin/stats",
     meta: __nuxt_page_meta$3 || {},
-    component: () => import('./stats-CAFJI4lJ.mjs')
+    component: () => import('./stats-D7lEBe82.mjs')
   },
   {
     name: "admin-subscriptions",
@@ -1118,7 +1118,7 @@ const _routes = [
     path: "/admin/stats/visitors",
     meta: __nuxt_page_meta$1 || {},
     alias: ["/admin/visitors"],
-    component: () => import('./visitors-D8qzbaKH.mjs')
+    component: () => import('./visitors-iPu9Lt7N.mjs')
   },
   {
     name: "admin",
@@ -5637,7 +5637,7 @@ const cfg0 = defineAppConfig({
   }
 });
 const inlineConfig = {
-  "appVersion": "1.0.56",
+  "appVersion": "1.0.57",
   "nuxt": {},
   "ui": {
     "colors": {
@@ -15474,17 +15474,24 @@ async function navigate({ nuxt, locale, route, redirectPath }, enableNavigate = 
     });
     const defaultLocaleForDomain = !isString(currentDomain) ? currentDomain?.code : void 0;
     const hasLocalePrefix = (path, code) => path === `/${code}` || path.startsWith(`/${code}/`);
-    if (hasLocalePrefix(route.path, defaultLocaleForDomain)) {
-      return navigateTo(route.path.replace(`/${defaultLocaleForDomain}`, ""));
+    const stripLocaleSegment = (path, code) => path.slice(code.length + 1) || "/";
+    const withPreservedQueryAndHash = (nextPath) => ({
+      path: nextPath,
+      query: route.query,
+      hash: route.hash
+    });
+    if (defaultLocaleForDomain && hasLocalePrefix(route.path, defaultLocaleForDomain)) {
+      return navigateTo(withPreservedQueryAndHash(stripLocaleSegment(route.path, defaultLocaleForDomain)), { redirectCode: 301 });
     }
     if (!hasLocalePrefix(route.path, locale) && locale !== defaultLocaleForDomain) {
       const oldLocale = nuxt._vueI18n.__localeFromRoute(route.path);
       if (oldLocale !== "") {
-        return navigateTo(`/${locale + route.path.replace(`/${oldLocale}`, "")}`);
+        const rest = hasLocalePrefix(route.path, oldLocale) ? route.path.slice(oldLocale.length + 1) : route.path.replace(`/${oldLocale}`, "");
+        return navigateTo(withPreservedQueryAndHash(`/${locale}${rest}`));
       }
-      return navigateTo(`/${locale + (route.path === "/" ? "" : route.path)}`);
+      return navigateTo(withPreservedQueryAndHash(`/${locale}${route.path === "/" ? "" : route.path}`));
     }
-    if (redirectPath && route.path !== redirectPath) {
+    if (redirectPath && route.fullPath !== redirectPath) {
       return navigateTo(redirectPath);
     }
     return;
@@ -37261,7 +37268,22 @@ const _sfc_main$f = /* @__PURE__ */ defineComponent({
       remindExpiryBtn: "催续费邮件",
       batchRemindBtn: "群发到期提醒",
       remindSentToast: "续费提醒邮件已发送至 {email}",
-      batchRemindSentToast: "已扫描 {checked} 条即将到期订阅，新发送 {sent} 封提醒邮件（去重跳过 {skipped} 条）"
+      batchRemindSentToast: "已扫描 {checked} 条即将到期订阅，新发送 {sent} 封提醒邮件（去重跳过 {skipped} 条）",
+      targetStoreLabel: "绑定目标店铺（选填）",
+      targetStoreHelp: "留空则作为空闲席位发放；指定店铺后立即生效到该店铺。",
+      targetStoreUnassignedOption: "不绑定（作为待分配空闲席位）",
+      bindSeatBtn: "绑定店铺",
+      rebindSeatBtn: "换绑店铺",
+      unbindSeatBtn: "解绑",
+      bindSeatModalTitle: "将订阅席位绑定到店铺",
+      rebindSeatModalTitle: "将订阅席位换绑至其他店铺",
+      unbindSeatModalTitle: "解绑订阅席位",
+      unbindSeatWarningHint: "解绑后原店铺将立即失去此付费套餐并转为未付费状态，该席位回到客户可用席位池（且不会自动抢绑回原店）。",
+      seatActionReasonPlaceholder: "选填操作备注，如：客户工单申请换绑...",
+      confirmSeatBindBtn: "确认绑定并同步",
+      confirmSeatUnbindBtn: "确认解绑并同步",
+      seatBindSuccessToast: "席位绑定已更新并同步至 Shopark",
+      seatUnbindSuccessToast: "席位已解绑并同步至 Shopark"
     } : {
       title: "Customers & Subscription Entitlements",
       subtitle: "Customer-centric Shopark plan management, per-store multi-seat grants/renewals/cancellations, custom store quota overrides, 7-day expiry alerts, and live sync.",
@@ -37370,7 +37392,22 @@ const _sfc_main$f = /* @__PURE__ */ defineComponent({
       remindExpiryBtn: "Remind Renewal",
       batchRemindBtn: "Batch Remind Expiring",
       remindSentToast: "Renewal reminder email sent to {email}",
-      batchRemindSentToast: "Checked {checked} expiring subscriptions: sent {sent} reminder emails ({skipped} deduplicated)"
+      batchRemindSentToast: "Checked {checked} expiring subscriptions: sent {sent} reminder emails ({skipped} deduplicated)",
+      targetStoreLabel: "Target Store (Optional)",
+      targetStoreHelp: "Leave unassigned to grant as an available seat, or pick a store to apply immediately.",
+      targetStoreUnassignedOption: "Unassigned (keep as available seat)",
+      bindSeatBtn: "Bind Store",
+      rebindSeatBtn: "Rebind Store",
+      unbindSeatBtn: "Unbind",
+      bindSeatModalTitle: "Bind Subscription Seat to Store",
+      rebindSeatModalTitle: "Rebind Subscription Seat to Another Store",
+      unbindSeatModalTitle: "Unbind Subscription Seat",
+      unbindSeatWarningHint: "The previously bound store will immediately lose this paid plan. The seat stays active in the customer pool without auto-rebinding.",
+      seatActionReasonPlaceholder: "Optional note, e.g., customer ticket rebind request...",
+      confirmSeatBindBtn: "Confirm & Sync",
+      confirmSeatUnbindBtn: "Confirm Unbind & Sync",
+      seatBindSuccessToast: "Seat binding updated and synced to Shopark",
+      seatUnbindSuccessToast: "Seat unbound and synced to Shopark"
     });
     const statusOptions = computed(() => isZh.value ? [
       { label: "全部状态", value: "all" },
@@ -37529,15 +37566,25 @@ const _sfc_main$f = /* @__PURE__ */ defineComponent({
     }
     const planModalOpen = ref(false);
     const submittingPlan = ref(false);
+    const loadingPlanStores = ref(false);
     const planModalTarget = ref(null);
+    const planModalStores = ref([]);
     const planForm = reactive({
       operationId: "",
       mode: "add_seat",
       productId: 0,
       days: 30,
+      storeId: "none",
       customStoreLimit: "",
       reason: ""
     });
+    const planTargetStoreOptions = computed(() => [
+      { label: text2.value.targetStoreUnassignedOption, value: "none" },
+      ...planModalStores.value.map((s) => ({
+        label: `#${s.id} ${s.name} (${s.domain || s.planKey || "free"})`,
+        value: String(s.id)
+      }))
+    ]);
     const planSelectOptions = computed(
       () => adminPlans.value.map((p) => ({
         label: `${p.name} (${p.planCode} · ≤${p.storeLimit} stores · ¥${p.price})`,
@@ -37554,25 +37601,41 @@ const _sfc_main$f = /* @__PURE__ */ defineComponent({
         return v.toString(16);
       });
     }
-    function openPlanModal(customer) {
+    async function openPlanModal(customer, knownStores) {
       planModalTarget.value = customer;
       planForm.operationId = createUuidV4();
       planForm.mode = "add_seat";
       planForm.productId = customer.subscription?.productId || adminPlans.value[0]?.id || 0;
       planForm.days = 30;
+      planForm.storeId = "none";
       planForm.customStoreLimit = customer.customStoreLimit !== null && customer.customStoreLimit !== void 0 ? String(customer.customStoreLimit) : "";
       planForm.reason = "";
+      planModalStores.value = Array.isArray(knownStores) ? knownStores : drawerDetail.value?.customer?.id === customer.id && Array.isArray(drawerDetail.value?.stores) ? drawerDetail.value.stores : [];
       planModalOpen.value = true;
+      if (!planModalStores.value.length && customer.id) {
+        loadingPlanStores.value = true;
+        try {
+          const detail = await $fetch("/api/admin/plugins/shopark/licenses/customer", {
+            query: { userId: customer.id }
+          });
+          if (planModalTarget.value?.id === customer.id && Array.isArray(detail?.data?.stores)) {
+            planModalStores.value = detail.data.stores;
+          }
+        } catch {
+        } finally {
+          loadingPlanStores.value = false;
+        }
+      }
     }
     function openPlanModalFromDrawer() {
       if (!drawerDetail.value?.customer) return;
-      openPlanModal({
+      void openPlanModal({
         id: drawerDetail.value.customer.id,
         email: drawerDetail.value.customer.email,
         subscriptionStatus: drawerDetail.value.activeSubscription ? "active" : "none",
         subscription: drawerDetail.value.activeSubscription,
         customStoreLimit: drawerDetail.value.customStoreLimit
-      });
+      }, drawerDetail.value.stores || []);
     }
     async function submitGrantPlan() {
       if (!planModalTarget.value || !planForm.productId) return;
@@ -37581,6 +37644,7 @@ const _sfc_main$f = /* @__PURE__ */ defineComponent({
         const rawLimit = String(planForm.customStoreLimit ?? "").trim();
         const customStoreLimit = rawLimit === "" ? null : Number(rawLimit);
         const isReplace = planModalTarget.value.subscriptionStatus === "active" && planForm.mode === "replace";
+        const chosenStoreId = planForm.storeId && planForm.storeId !== "none" ? Number(planForm.storeId) : null;
         const response = await $fetch("/api/admin/plugins/shopark/licenses/plan", {
           method: "POST",
           body: {
@@ -37591,6 +37655,7 @@ const _sfc_main$f = /* @__PURE__ */ defineComponent({
             days: Number(planForm.days),
             mode: isReplace ? "replace" : "add_seat",
             targetSubscriptionId: isReplace ? planModalTarget.value.subscription?.id || null : null,
+            storeId: chosenStoreId && Number.isInteger(chosenStoreId) && chosenStoreId > 0 ? chosenStoreId : null,
             customStoreLimit,
             reason: planForm.reason.trim()
           }
@@ -37613,6 +37678,106 @@ const _sfc_main$f = /* @__PURE__ */ defineComponent({
         });
       } finally {
         submittingPlan.value = false;
+      }
+    }
+    const submittingSeatAction = ref(false);
+    const seatBindModalOpen = ref(false);
+    const seatBindTarget = ref(null);
+    const seatBindForm = reactive({
+      currentStoreId: null,
+      storeId: "",
+      reason: ""
+    });
+    const seatBindStoreOptions = computed(
+      () => (seatBindTarget.value?.stores || []).map((s) => ({
+        label: `#${s.id} ${s.name} (${s.domain || s.planKey || "free"})`,
+        value: String(s.id)
+      }))
+    );
+    function openAdminSeatBindModal(customer, sub, stores) {
+      seatBindTarget.value = { customer, sub, stores };
+      seatBindForm.currentStoreId = sub.storeId ? Number(sub.storeId) : null;
+      const firstCandidate = stores.find((s) => Number(s.id) !== seatBindForm.currentStoreId) || stores[0];
+      seatBindForm.storeId = firstCandidate ? String(firstCandidate.id) : "";
+      seatBindForm.reason = "";
+      seatBindModalOpen.value = true;
+    }
+    async function submitAdminSeatBind() {
+      if (!seatBindTarget.value || !seatBindForm.storeId || submittingSeatAction.value) return;
+      submittingSeatAction.value = true;
+      try {
+        const response = await $fetch("/api/admin/plugins/shopark/licenses/plan", {
+          method: "POST",
+          body: {
+            action: "bind_seat",
+            userId: seatBindTarget.value.customer.id,
+            subscriptionId: seatBindTarget.value.sub.id,
+            storeId: Number(seatBindForm.storeId),
+            allowTransfer: true,
+            reason: seatBindForm.reason.trim()
+          }
+        });
+        seatBindModalOpen.value = false;
+        toast.add({ title: text2.value.seatBindSuccessToast, color: "success" });
+        const syncData = response?.data?.sync;
+        if (syncData) {
+          lastSyncResult.value = {
+            userId: seatBindTarget.value.customer.id,
+            ok: !syncData.skipped && (!syncData.failed || syncData.failed.length === 0),
+            data: syncData
+          };
+        }
+        await refreshActiveView();
+      } catch (e) {
+        toast.add({
+          title: e?.data?.statusMessage || e?.data?.message || e?.message || "Seat bind failed",
+          color: "error"
+        });
+      } finally {
+        submittingSeatAction.value = false;
+      }
+    }
+    const seatUnbindModalOpen = ref(false);
+    const seatUnbindTarget = ref(null);
+    const seatUnbindForm = reactive({
+      reason: ""
+    });
+    function openAdminSeatUnbindModal(customer, sub) {
+      seatUnbindTarget.value = { customer, sub };
+      seatUnbindForm.reason = "";
+      seatUnbindModalOpen.value = true;
+    }
+    async function submitAdminSeatUnbind() {
+      if (!seatUnbindTarget.value || submittingSeatAction.value) return;
+      submittingSeatAction.value = true;
+      try {
+        const response = await $fetch("/api/admin/plugins/shopark/licenses/plan", {
+          method: "POST",
+          body: {
+            action: "unbind_seat",
+            userId: seatUnbindTarget.value.customer.id,
+            subscriptionId: seatUnbindTarget.value.sub.id,
+            reason: seatUnbindForm.reason.trim()
+          }
+        });
+        seatUnbindModalOpen.value = false;
+        toast.add({ title: text2.value.seatUnbindSuccessToast, color: "success" });
+        const syncData = response?.data?.sync;
+        if (syncData) {
+          lastSyncResult.value = {
+            userId: seatUnbindTarget.value.customer.id,
+            ok: !syncData.skipped && (!syncData.failed || syncData.failed.length === 0),
+            data: syncData
+          };
+        }
+        await refreshActiveView();
+      } catch (e) {
+        toast.add({
+          title: e?.data?.statusMessage || e?.data?.message || e?.message || "Seat unbind failed",
+          color: "error"
+        });
+      } finally {
+        submittingSeatAction.value = false;
       }
     }
     const cancelModalOpen = ref(false);
@@ -38921,7 +39086,51 @@ const _sfc_main$f = /* @__PURE__ */ defineComponent({
                   } else {
                     _push2(`<!---->`);
                   }
-                  _push2(`</div><div class="flex items-center gap-2"${_scopeId}>`);
+                  _push2(`</div><div class="flex flex-wrap items-center gap-1.5"${_scopeId}>`);
+                  if (sub.status === "active" && !sub.isExpired && (drawerDetail.value.stores || []).length > 0) {
+                    _push2(ssrRenderComponent(_component_UButton, {
+                      size: "xs",
+                      color: "primary",
+                      variant: "ghost",
+                      icon: "ph:link-bold",
+                      onClick: ($event) => openAdminSeatBindModal(drawerDetail.value.customer, sub, drawerDetail.value.stores || [])
+                    }, {
+                      default: withCtx((_2, _push3, _parent3, _scopeId2) => {
+                        if (_push3) {
+                          _push3(`${ssrInterpolate(sub.storeId ? text2.value.rebindSeatBtn : text2.value.bindSeatBtn)}`);
+                        } else {
+                          return [
+                            createTextVNode(toDisplayString$1(sub.storeId ? text2.value.rebindSeatBtn : text2.value.bindSeatBtn), 1)
+                          ];
+                        }
+                      }),
+                      _: 2
+                    }, _parent2, _scopeId));
+                  } else {
+                    _push2(`<!---->`);
+                  }
+                  if (sub.status === "active" && !sub.isExpired && sub.storeId) {
+                    _push2(ssrRenderComponent(_component_UButton, {
+                      size: "xs",
+                      color: "warning",
+                      variant: "ghost",
+                      icon: "ph:link-break-bold",
+                      onClick: ($event) => openAdminSeatUnbindModal(drawerDetail.value.customer, sub)
+                    }, {
+                      default: withCtx((_2, _push3, _parent3, _scopeId2) => {
+                        if (_push3) {
+                          _push3(`${ssrInterpolate(text2.value.unbindSeatBtn)}`);
+                        } else {
+                          return [
+                            createTextVNode(toDisplayString$1(text2.value.unbindSeatBtn), 1)
+                          ];
+                        }
+                      }),
+                      _: 2
+                    }, _parent2, _scopeId));
+                  } else {
+                    _push2(`<!---->`);
+                  }
                   if (sub.status === "active" && !sub.isExpired) {
                     _push2(ssrRenderComponent(_component_UButton, {
                       size: "xs",
@@ -39378,9 +39587,35 @@ const _sfc_main$f = /* @__PURE__ */ defineComponent({
                               _: 1
                             })) : createCommentVNode("", true)
                           ]),
-                          createVNode("div", { class: "flex items-center gap-2" }, [
-                            sub.status === "active" && !sub.isExpired ? (openBlock(), createBlock(_component_UButton, {
+                          createVNode("div", { class: "flex flex-wrap items-center gap-1.5" }, [
+                            sub.status === "active" && !sub.isExpired && (drawerDetail.value.stores || []).length > 0 ? (openBlock(), createBlock(_component_UButton, {
                               key: 0,
+                              size: "xs",
+                              color: "primary",
+                              variant: "ghost",
+                              icon: "ph:link-bold",
+                              onClick: ($event) => openAdminSeatBindModal(drawerDetail.value.customer, sub, drawerDetail.value.stores || [])
+                            }, {
+                              default: withCtx(() => [
+                                createTextVNode(toDisplayString$1(sub.storeId ? text2.value.rebindSeatBtn : text2.value.bindSeatBtn), 1)
+                              ]),
+                              _: 2
+                            }, 1032, ["onClick"])) : createCommentVNode("", true),
+                            sub.status === "active" && !sub.isExpired && sub.storeId ? (openBlock(), createBlock(_component_UButton, {
+                              key: 1,
+                              size: "xs",
+                              color: "warning",
+                              variant: "ghost",
+                              icon: "ph:link-break-bold",
+                              onClick: ($event) => openAdminSeatUnbindModal(drawerDetail.value.customer, sub)
+                            }, {
+                              default: withCtx(() => [
+                                createTextVNode(toDisplayString$1(text2.value.unbindSeatBtn), 1)
+                              ]),
+                              _: 1
+                            }, 8, ["onClick"])) : createCommentVNode("", true),
+                            sub.status === "active" && !sub.isExpired ? (openBlock(), createBlock(_component_UButton, {
+                              key: 2,
                               size: "xs",
                               color: "error",
                               variant: "ghost",
@@ -39668,6 +39903,33 @@ const _sfc_main$f = /* @__PURE__ */ defineComponent({
               _: 1
             }, _parent2, _scopeId));
             _push2(ssrRenderComponent(_component_UFormField, {
+              label: text2.value.targetStoreLabel,
+              help: text2.value.targetStoreHelp
+            }, {
+              default: withCtx((_2, _push3, _parent3, _scopeId2) => {
+                if (_push3) {
+                  _push3(ssrRenderComponent(_component_USelect, {
+                    modelValue: planForm.storeId,
+                    "onUpdate:modelValue": ($event) => planForm.storeId = $event,
+                    items: planTargetStoreOptions.value,
+                    loading: loadingPlanStores.value,
+                    class: "w-full"
+                  }, null, _parent3, _scopeId2));
+                } else {
+                  return [
+                    createVNode(_component_USelect, {
+                      modelValue: planForm.storeId,
+                      "onUpdate:modelValue": ($event) => planForm.storeId = $event,
+                      items: planTargetStoreOptions.value,
+                      loading: loadingPlanStores.value,
+                      class: "w-full"
+                    }, null, 8, ["modelValue", "onUpdate:modelValue", "items", "loading"])
+                  ];
+                }
+              }),
+              _: 1
+            }, _parent2, _scopeId));
+            _push2(ssrRenderComponent(_component_UFormField, {
               label: text2.value.customStoreLimitLabel,
               help: text2.value.customStoreLimitModalHelp
             }, {
@@ -39810,6 +40072,21 @@ const _sfc_main$f = /* @__PURE__ */ defineComponent({
                   ]),
                   _: 1
                 }, 8, ["label"]),
+                createVNode(_component_UFormField, {
+                  label: text2.value.targetStoreLabel,
+                  help: text2.value.targetStoreHelp
+                }, {
+                  default: withCtx(() => [
+                    createVNode(_component_USelect, {
+                      modelValue: planForm.storeId,
+                      "onUpdate:modelValue": ($event) => planForm.storeId = $event,
+                      items: planTargetStoreOptions.value,
+                      loading: loadingPlanStores.value,
+                      class: "w-full"
+                    }, null, 8, ["modelValue", "onUpdate:modelValue", "items", "loading"])
+                  ]),
+                  _: 1
+                }, 8, ["label", "help"]),
                 createVNode(_component_UFormField, {
                   label: text2.value.customStoreLimitLabel,
                   help: text2.value.customStoreLimitModalHelp
@@ -40034,6 +40311,286 @@ const _sfc_main$f = /* @__PURE__ */ defineComponent({
                   ]),
                   _: 1
                 }, 8, ["loading", "disabled"])
+              ])
+            ];
+          }
+        }),
+        _: 1
+      }, _parent));
+      _push(ssrRenderComponent(_component_UModal, {
+        open: seatBindModalOpen.value,
+        "onUpdate:open": ($event) => seatBindModalOpen.value = $event,
+        title: seatBindForm.currentStoreId ? text2.value.rebindSeatModalTitle : text2.value.bindSeatModalTitle,
+        description: seatBindTarget.value ? `${seatBindTarget.value.customer.email} (#${seatBindTarget.value.customer.id}) · ${seatBindTarget.value.sub.productName}` : ""
+      }, {
+        body: withCtx((_, _push2, _parent2, _scopeId) => {
+          if (_push2) {
+            _push2(`<div class="space-y-4 p-4"${_scopeId}>`);
+            _push2(ssrRenderComponent(_component_UFormField, {
+              label: text2.value.targetStoreLabel,
+              required: ""
+            }, {
+              default: withCtx((_2, _push3, _parent3, _scopeId2) => {
+                if (_push3) {
+                  _push3(ssrRenderComponent(_component_USelect, {
+                    modelValue: seatBindForm.storeId,
+                    "onUpdate:modelValue": ($event) => seatBindForm.storeId = $event,
+                    items: seatBindStoreOptions.value,
+                    class: "w-full"
+                  }, null, _parent3, _scopeId2));
+                } else {
+                  return [
+                    createVNode(_component_USelect, {
+                      modelValue: seatBindForm.storeId,
+                      "onUpdate:modelValue": ($event) => seatBindForm.storeId = $event,
+                      items: seatBindStoreOptions.value,
+                      class: "w-full"
+                    }, null, 8, ["modelValue", "onUpdate:modelValue", "items"])
+                  ];
+                }
+              }),
+              _: 1
+            }, _parent2, _scopeId));
+            _push2(ssrRenderComponent(_component_UFormField, {
+              label: text2.value.reasonLabel
+            }, {
+              default: withCtx((_2, _push3, _parent3, _scopeId2) => {
+                if (_push3) {
+                  _push3(ssrRenderComponent(_component_UInput, {
+                    modelValue: seatBindForm.reason,
+                    "onUpdate:modelValue": ($event) => seatBindForm.reason = $event,
+                    placeholder: text2.value.seatActionReasonPlaceholder,
+                    class: "w-full"
+                  }, null, _parent3, _scopeId2));
+                } else {
+                  return [
+                    createVNode(_component_UInput, {
+                      modelValue: seatBindForm.reason,
+                      "onUpdate:modelValue": ($event) => seatBindForm.reason = $event,
+                      placeholder: text2.value.seatActionReasonPlaceholder,
+                      class: "w-full"
+                    }, null, 8, ["modelValue", "onUpdate:modelValue", "placeholder"])
+                  ];
+                }
+              }),
+              _: 1
+            }, _parent2, _scopeId));
+            _push2(`</div>`);
+          } else {
+            return [
+              createVNode("div", { class: "space-y-4 p-4" }, [
+                createVNode(_component_UFormField, {
+                  label: text2.value.targetStoreLabel,
+                  required: ""
+                }, {
+                  default: withCtx(() => [
+                    createVNode(_component_USelect, {
+                      modelValue: seatBindForm.storeId,
+                      "onUpdate:modelValue": ($event) => seatBindForm.storeId = $event,
+                      items: seatBindStoreOptions.value,
+                      class: "w-full"
+                    }, null, 8, ["modelValue", "onUpdate:modelValue", "items"])
+                  ]),
+                  _: 1
+                }, 8, ["label"]),
+                createVNode(_component_UFormField, {
+                  label: text2.value.reasonLabel
+                }, {
+                  default: withCtx(() => [
+                    createVNode(_component_UInput, {
+                      modelValue: seatBindForm.reason,
+                      "onUpdate:modelValue": ($event) => seatBindForm.reason = $event,
+                      placeholder: text2.value.seatActionReasonPlaceholder,
+                      class: "w-full"
+                    }, null, 8, ["modelValue", "onUpdate:modelValue", "placeholder"])
+                  ]),
+                  _: 1
+                }, 8, ["label"])
+              ])
+            ];
+          }
+        }),
+        footer: withCtx((_, _push2, _parent2, _scopeId) => {
+          if (_push2) {
+            _push2(`<div class="flex justify-end gap-2"${_scopeId}>`);
+            _push2(ssrRenderComponent(_component_UButton, {
+              color: "neutral",
+              variant: "ghost",
+              onClick: ($event) => seatBindModalOpen.value = false
+            }, {
+              default: withCtx((_2, _push3, _parent3, _scopeId2) => {
+                if (_push3) {
+                  _push3(`${ssrInterpolate(text2.value.cancelBtn)}`);
+                } else {
+                  return [
+                    createTextVNode(toDisplayString$1(text2.value.cancelBtn), 1)
+                  ];
+                }
+              }),
+              _: 1
+            }, _parent2, _scopeId));
+            _push2(ssrRenderComponent(_component_UButton, {
+              color: "primary",
+              loading: submittingSeatAction.value,
+              disabled: !seatBindForm.storeId,
+              onClick: submitAdminSeatBind
+            }, {
+              default: withCtx((_2, _push3, _parent3, _scopeId2) => {
+                if (_push3) {
+                  _push3(`${ssrInterpolate(text2.value.confirmSeatBindBtn)}`);
+                } else {
+                  return [
+                    createTextVNode(toDisplayString$1(text2.value.confirmSeatBindBtn), 1)
+                  ];
+                }
+              }),
+              _: 1
+            }, _parent2, _scopeId));
+            _push2(`</div>`);
+          } else {
+            return [
+              createVNode("div", { class: "flex justify-end gap-2" }, [
+                createVNode(_component_UButton, {
+                  color: "neutral",
+                  variant: "ghost",
+                  onClick: ($event) => seatBindModalOpen.value = false
+                }, {
+                  default: withCtx(() => [
+                    createTextVNode(toDisplayString$1(text2.value.cancelBtn), 1)
+                  ]),
+                  _: 1
+                }, 8, ["onClick"]),
+                createVNode(_component_UButton, {
+                  color: "primary",
+                  loading: submittingSeatAction.value,
+                  disabled: !seatBindForm.storeId,
+                  onClick: submitAdminSeatBind
+                }, {
+                  default: withCtx(() => [
+                    createTextVNode(toDisplayString$1(text2.value.confirmSeatBindBtn), 1)
+                  ]),
+                  _: 1
+                }, 8, ["loading", "disabled"])
+              ])
+            ];
+          }
+        }),
+        _: 1
+      }, _parent));
+      _push(ssrRenderComponent(_component_UModal, {
+        open: seatUnbindModalOpen.value,
+        "onUpdate:open": ($event) => seatUnbindModalOpen.value = $event,
+        title: text2.value.unbindSeatModalTitle,
+        description: seatUnbindTarget.value ? `${seatUnbindTarget.value.customer.email} (#${seatUnbindTarget.value.customer.id}) · Store #${seatUnbindTarget.value.sub.storeId}` : ""
+      }, {
+        body: withCtx((_, _push2, _parent2, _scopeId) => {
+          if (_push2) {
+            _push2(`<div class="space-y-4 p-4"${_scopeId}><div class="rounded-xl border border-amber-200 bg-amber-50/70 p-3 text-xs text-amber-800 dark:border-amber-800/40 dark:bg-amber-950/20 dark:text-amber-300"${_scopeId}>${ssrInterpolate(text2.value.unbindSeatWarningHint)}</div>`);
+            _push2(ssrRenderComponent(_component_UFormField, {
+              label: text2.value.reasonLabel
+            }, {
+              default: withCtx((_2, _push3, _parent3, _scopeId2) => {
+                if (_push3) {
+                  _push3(ssrRenderComponent(_component_UInput, {
+                    modelValue: seatUnbindForm.reason,
+                    "onUpdate:modelValue": ($event) => seatUnbindForm.reason = $event,
+                    placeholder: text2.value.seatActionReasonPlaceholder,
+                    class: "w-full"
+                  }, null, _parent3, _scopeId2));
+                } else {
+                  return [
+                    createVNode(_component_UInput, {
+                      modelValue: seatUnbindForm.reason,
+                      "onUpdate:modelValue": ($event) => seatUnbindForm.reason = $event,
+                      placeholder: text2.value.seatActionReasonPlaceholder,
+                      class: "w-full"
+                    }, null, 8, ["modelValue", "onUpdate:modelValue", "placeholder"])
+                  ];
+                }
+              }),
+              _: 1
+            }, _parent2, _scopeId));
+            _push2(`</div>`);
+          } else {
+            return [
+              createVNode("div", { class: "space-y-4 p-4" }, [
+                createVNode("div", { class: "rounded-xl border border-amber-200 bg-amber-50/70 p-3 text-xs text-amber-800 dark:border-amber-800/40 dark:bg-amber-950/20 dark:text-amber-300" }, toDisplayString$1(text2.value.unbindSeatWarningHint), 1),
+                createVNode(_component_UFormField, {
+                  label: text2.value.reasonLabel
+                }, {
+                  default: withCtx(() => [
+                    createVNode(_component_UInput, {
+                      modelValue: seatUnbindForm.reason,
+                      "onUpdate:modelValue": ($event) => seatUnbindForm.reason = $event,
+                      placeholder: text2.value.seatActionReasonPlaceholder,
+                      class: "w-full"
+                    }, null, 8, ["modelValue", "onUpdate:modelValue", "placeholder"])
+                  ]),
+                  _: 1
+                }, 8, ["label"])
+              ])
+            ];
+          }
+        }),
+        footer: withCtx((_, _push2, _parent2, _scopeId) => {
+          if (_push2) {
+            _push2(`<div class="flex justify-end gap-2"${_scopeId}>`);
+            _push2(ssrRenderComponent(_component_UButton, {
+              color: "neutral",
+              variant: "ghost",
+              onClick: ($event) => seatUnbindModalOpen.value = false
+            }, {
+              default: withCtx((_2, _push3, _parent3, _scopeId2) => {
+                if (_push3) {
+                  _push3(`${ssrInterpolate(text2.value.cancelBtn)}`);
+                } else {
+                  return [
+                    createTextVNode(toDisplayString$1(text2.value.cancelBtn), 1)
+                  ];
+                }
+              }),
+              _: 1
+            }, _parent2, _scopeId));
+            _push2(ssrRenderComponent(_component_UButton, {
+              color: "warning",
+              loading: submittingSeatAction.value,
+              onClick: submitAdminSeatUnbind
+            }, {
+              default: withCtx((_2, _push3, _parent3, _scopeId2) => {
+                if (_push3) {
+                  _push3(`${ssrInterpolate(text2.value.confirmSeatUnbindBtn)}`);
+                } else {
+                  return [
+                    createTextVNode(toDisplayString$1(text2.value.confirmSeatUnbindBtn), 1)
+                  ];
+                }
+              }),
+              _: 1
+            }, _parent2, _scopeId));
+            _push2(`</div>`);
+          } else {
+            return [
+              createVNode("div", { class: "flex justify-end gap-2" }, [
+                createVNode(_component_UButton, {
+                  color: "neutral",
+                  variant: "ghost",
+                  onClick: ($event) => seatUnbindModalOpen.value = false
+                }, {
+                  default: withCtx(() => [
+                    createTextVNode(toDisplayString$1(text2.value.cancelBtn), 1)
+                  ]),
+                  _: 1
+                }, 8, ["onClick"]),
+                createVNode(_component_UButton, {
+                  color: "warning",
+                  loading: submittingSeatAction.value,
+                  onClick: submitAdminSeatUnbind
+                }, {
+                  default: withCtx(() => [
+                    createTextVNode(toDisplayString$1(text2.value.confirmSeatUnbindBtn), 1)
+                  ]),
+                  _: 1
+                }, 8, ["loading"])
               ])
             ];
           }

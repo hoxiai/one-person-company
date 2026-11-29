@@ -128,7 +128,7 @@ const dashboard_get = defineEventHandler(async (event) => {
         staleDays: ensured.staleDays
       });
     }
-    return buildRawDashboardTraffic(await loadVisitorReport(periodStart, now, host), timezone);
+    return buildRawDashboardTraffic(await loadVisitorReport(periodStart, now, host), timezone, host);
   };
   const [
     totalOrdersCount,
@@ -243,6 +243,8 @@ const dashboard_get = defineEventHandler(async (event) => {
   const periodRevenueByCurrency = aggregateOrderAccountingTotals(paidPeriodOrders);
   const {
     periodVisitors,
+    periodVerifiedVisitors,
+    periodUnverifiedVisitors,
     periodIps,
     periodPageViews,
     periodPaidVisitors,
@@ -255,6 +257,7 @@ const dashboard_get = defineEventHandler(async (event) => {
   const periodRevenueAmount = getCurrencyTotal(periodRevenueByCurrency, baseCurrency);
   const periodPaidOrdersCount = paidPeriodOrders.length;
   const periodConversionRate = periodVisitors > 0 ? Number((periodPaidVisitors / periodVisitors * 100).toFixed(1)) : 0;
+  const periodVerifiedConversionRate = periodVerifiedVisitors > 0 ? Number((periodPaidVisitors / periodVerifiedVisitors * 100).toFixed(1)) : 0;
   const periodAov = periodPaidOrdersCount > 0 ? Number((periodRevenueAmount / periodPaidOrdersCount).toFixed(2)) : 0;
   let lowStockCardsCount = 0;
   if (keyProducts.length > 0) {
@@ -359,9 +362,12 @@ const dashboard_get = defineEventHandler(async (event) => {
       periodRevenue: periodRevenueAmount,
       periodRevenueByCurrency,
       periodVisitors,
+      periodVerifiedVisitors,
+      periodUnverifiedVisitors,
       periodIps,
       periodPageViews,
       periodConversionRate,
+      periodVerifiedConversionRate,
       periodAov,
       periodNewUsers,
       periodRegisterVisitors,
@@ -373,9 +379,12 @@ const dashboard_get = defineEventHandler(async (event) => {
       todayRevenue: periodRevenueAmount,
       todayRevenueByCurrency: periodRevenueByCurrency,
       todayVisitors: periodVisitors,
+      todayVerifiedVisitors: periodVerifiedVisitors,
+      todayUnverifiedVisitors: periodUnverifiedVisitors,
       todayIps: periodIps,
       todayPageViews: periodPageViews,
       todayConversionRate: periodConversionRate,
+      todayVerifiedConversionRate: periodVerifiedConversionRate,
       todayAov: periodAov,
       totalOrders: totalOrdersCount,
       totalRevenue: getCurrencyTotal(totalRevenueByCurrency, baseCurrency),

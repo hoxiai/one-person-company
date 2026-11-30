@@ -1,4 +1,4 @@
-import { d as defineEventHandler, g as getQuery, e0 as sendLocalizedRedirect, b as db, dl as userTokens, dv as EMAIL_VERIFY_TOKEN_NAME, w as users, M as orders, aP as getUserSession, m as setUserSession } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, g as getQuery, e7 as sendLocalizedRedirect, b as db, dt as userTokens, dC as EMAIL_VERIFY_TOKEN_NAME, w as users, M as orders, aP as getUserSession, m as setUserSession, eM as normalizeRawLocale, er as getExactRequestLocale, aK as emitEvent, an as resolveClientIp } from '../../../nitro/nitro.mjs';
 import { eq, and, isNull } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
@@ -76,6 +76,17 @@ const verifyEmail_get = defineEventHandler(async (event) => {
       }
     });
   }
+  const exactLocale = normalizeRawLocale(lang) || getExactRequestLocale(event);
+  await emitEvent("user.email_verified", {
+    id: user.id,
+    userId: user.id,
+    email: user.email,
+    nickname: user.nickname,
+    ip: resolveClientIp(event),
+    locale: exactLocale
+  }).catch((err) => {
+    console.warn("[VerifyEmail] user.email_verified event dispatch failed (non-fatal):", err);
+  });
   return sendLocalizedRedirect(event, "/auth/login?verified=success", lang);
 });
 

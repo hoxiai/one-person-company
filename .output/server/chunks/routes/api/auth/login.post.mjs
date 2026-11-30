@@ -1,4 +1,4 @@
-import { d as defineEventHandler, c as getRequestLocale, ea as validateLoginAuthorization, an as resolveClientIp, ao as checkIpRateLimit, e as createError, r as readBody, eb as getUserLoginSecurityState, aq as consumeCaptchaTicket, b as db, w as users, ec as normalizeUsername, dX as isUserStatusActive, dY as createAccountUnavailableError, ar as verifyPassword, ed as clearUserLoginFailure, ee as issueLoginSession, dL as trackVisitorEvent, ef as ensureVisitorId, eg as recordUserLoginFailure } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, c as getRequestLocale, eh as validateLoginAuthorization, an as resolveClientIp, ao as checkIpRateLimit, e as createError, r as readBody, ei as getUserLoginSecurityState, aq as consumeCaptchaTicket, b as db, w as users, ej as normalizeUsername, e2 as isUserStatusActive, e3 as createAccountUnavailableError, ar as verifyPassword, ek as clearUserLoginFailure, el as issueLoginSession, dS as trackVisitorEvent, em as ensureVisitorId, en as recordUserLoginFailure } from '../../../nitro/nitro.mjs';
 import { eq, or } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
@@ -202,9 +202,12 @@ const login_post = defineEventHandler(async (event) => {
       id: user.id,
       email: user.email,
       username: user.username || null,
+      phone: user.phone || null,
       nickname: user.nickname,
       emailVerified: Boolean(user.emailVerifiedAt),
-      emailVerifiedAt: user.emailVerifiedAt || null
+      emailVerifiedAt: user.emailVerifiedAt || null,
+      phoneVerified: Boolean(user.phoneVerifiedAt),
+      phoneVerifiedAt: user.phoneVerifiedAt || null
     }
   };
 });

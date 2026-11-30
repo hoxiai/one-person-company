@@ -1,4 +1,4 @@
-import { d as defineEventHandler, an as resolveClientIp, ao as checkIpRateLimit, e as createError, dQ as createCaptchaChallengeToken, dR as generateCaptchaBackgroundWithSlot, dS as generateCaptchaPiece, dT as PUZZLE_PATH, dU as CAPTCHA_BACKGROUNDS } from '../../../../nitro/nitro.mjs';
+import { d as defineEventHandler, an as resolveClientIp, ao as checkIpRateLimit, e as createError, dX as createCaptchaChallengeToken, dY as generateCaptchaBackgroundWithSlot, dZ as generateCaptchaPiece, d_ as PUZZLE_PATH, d$ as CAPTCHA_BACKGROUNDS } from '../../../../nitro/nitro.mjs';
 import 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

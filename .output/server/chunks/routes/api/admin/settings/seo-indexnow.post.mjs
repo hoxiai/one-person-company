@@ -1,4 +1,4 @@
-import { d as defineEventHandler, r as readBody, cn as collectAllPublicIndexNowUrls, cl as submitIndexNowUrls } from '../../../../nitro/nitro.mjs';
+import { d as defineEventHandler, r as readBody, co as collectAllPublicIndexNowUrls, cm as submitIndexNowUrls } from '../../../../nitro/nitro.mjs';
 import 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

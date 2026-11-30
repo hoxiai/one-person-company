@@ -1,6 +1,6 @@
 import { computed, mergeProps, useSSRContext } from 'vue';
 import { ssrRenderComponent } from 'vue/server-renderer';
-import { gP as defu } from '../nitro/nitro.mjs';
+import { h2 as defu } from '../nitro/nitro.mjs';
 import { Z as useAppConfig, j as _sfc_main$10 } from './server.mjs';
 import 'drizzle-orm';
 import 'node:crypto';

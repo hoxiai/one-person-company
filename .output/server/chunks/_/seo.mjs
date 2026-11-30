@@ -1,4 +1,4 @@
-import { gJ as getEffectiveServerGateways, gK as getEffectiveServerPlans, gL as getEffectiveServerProjects, gM as getEffectiveServerModels, b as db, gN as normalizeIsoDate } from '../nitro/nitro.mjs';
+import { g_ as getEffectiveServerProjects, g$ as getEffectiveServerModels, b as db, h0 as normalizeIsoDate } from '../nitro/nitro.mjs';
 import 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
@@ -36,60 +36,6 @@ import 'jose';
 import 'node:child_process';
 
 const getSitemapEntries = async (source) => {
-  if (source === "hoxi-gateways") {
-    const gateways = await getEffectiveServerGateways(db);
-    return gateways.filter((gw) => !gw.hidden).map((gw) => {
-      const name = String(gw.name || gw.id);
-      const priceNote = gw.priceLabel ? `${gw.priceLabel}${gw.savingsPercent ? ` (save ${gw.savingsPercent}%)` : ""}` : "";
-      const description = [priceNote, gw.caveat].filter(Boolean).join(" \u2014 ") || name;
-      const markdown = [
-        `- Gateway ID: ${gw.id}`,
-        ...gw.domain ? [`- Domain: ${gw.domain}`] : [],
-        ...gw.priceLabel ? [`- Price: ${gw.priceLabel}${gw.officialPriceCNY ? ` (Official \xA5${gw.officialPriceCNY}/M, save ${gw.savingsPercent || 0}%)` : ""}`] : [],
-        ...gw.latencyMs ? [`- Avg Latency: ${gw.latencyMs}ms`] : [],
-        ...gw.uptime ? [`- Uptime: ${gw.uptime}`] : [],
-        ...Array.isArray(gw.models) && gw.models.length ? [`- Supported Models: ${gw.models.join(", ")}`] : [],
-        ...Array.isArray(gw.features) && gw.features.length ? [`- Features: ${gw.features.join(" / ")}`] : [],
-        ...gw.caveat ? [`- Note: ${gw.caveat}`] : []
-      ].join("\n");
-      return {
-        path: `/gateways/${gw.id}`,
-        title: name,
-        section: "AI API Gateways",
-        description,
-        markdown
-      };
-    });
-  }
-  if (source === "hoxi-coding-plans") {
-    const plans = await getEffectiveServerPlans(db);
-    return plans.filter((p) => !p.hidden).map((p) => {
-      const name = String(p.name || p.slug);
-      const description = [p.priceLabel, p.quotaNote].filter(Boolean).join(" \u2014 ") || name;
-      const markdown = [
-        `- Vendor: ${p.vendorLabel || p.vendor || "Unknown"}`,
-        ...p.priceLabel ? [`- Price: ${p.priceLabel}${p.priceMonthlyCNY ? ` (~\xA5${p.priceMonthlyCNY}/mo)` : ""}`] : [],
-        ...p.period ? [`- Billing Period: ${p.period}`] : [],
-        ...p.networkRequirement ? [`- Network: ${p.networkRequirement}`] : [],
-        ...p.quotaNote ? [`- Quota: ${p.quotaNote}`] : [],
-        ...Array.isArray(p.models) && p.models.length ? [`- Models: ${p.models.join(", ")}`] : [],
-        ...Array.isArray(p.tools) && p.tools.length ? [`- Tools: ${p.tools.join(", ")}`] : [],
-        ...Array.isArray(p.highlights) && p.highlights.length ? [`
-#### Highlights
-${p.highlights.map((h) => `- ${h}`).join("\n")}`] : [],
-        ...Array.isArray(p.caveats) && p.caveats.length ? [`
-#### Caveats
-${p.caveats.map((c) => `- ${c}`).join("\n")}`] : []
-      ].join("\n");
-      return {
-        path: `/coding-plans/${p.slug}`,
-        title: name,
-        section: "AI Coding Plans",
-        description,
-        markdown
-      };
-    });
-  }
   if (source === "hoxi-projects") {
     const projects = await getEffectiveServerProjects(db);
     return projects.filter((p) => !p.hidden).map((p) => {

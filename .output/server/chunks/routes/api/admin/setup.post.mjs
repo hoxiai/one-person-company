@@ -1,4 +1,4 @@
-import { d as defineEventHandler, c as getRequestLocale, an as resolveClientIp, ao as checkIpRateLimit, e as createError, b as db, h as admins, r as readBody, l as hashPassword, cw as isUniqueViolation, at as recordOperationFromEvent } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, c as getRequestLocale, an as resolveClientIp, ao as checkIpRateLimit, e as createError, b as db, h as admins, r as readBody, l as hashPassword, cD as isUniqueViolation, at as recordOperationFromEvent } from '../../../nitro/nitro.mjs';
 import 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

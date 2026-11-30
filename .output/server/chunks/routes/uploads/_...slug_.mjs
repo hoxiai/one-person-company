@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { d as defineEventHandler, e as createError, aO as setHeader, d0 as getHeader, eJ as setResponseStatus, gq as sendStream } from '../../nitro/nitro.mjs';
+import { d as defineEventHandler, e as createError, aO as setHeader, d7 as getHeader, f0 as setResponseStatus, gH as sendStream } from '../../nitro/nitro.mjs';
 import { blob } from '@nuxthub/blob';
 import 'drizzle-orm';
 import 'node:crypto';

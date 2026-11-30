@@ -1,4 +1,4 @@
-import { d as defineEventHandler, ei as requireUserSession, b as db, w as users, dX as isUserStatusActive, av as clearUserSession, dY as createAccountUnavailableError, c as getRequestLocale, ej as overwriteSessionUser } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, ep as requireUserSession, b as db, w as users, e2 as isUserStatusActive, av as clearUserSession, e3 as createAccountUnavailableError, c as getRequestLocale, eq as overwriteSessionUser } from '../../../nitro/nitro.mjs';
 import { eq } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
@@ -46,10 +46,13 @@ const me_get = defineEventHandler(async (event) => {
     id: users.id,
     email: users.email,
     username: users.username,
+    phone: users.phone,
+    passwordHash: users.passwordHash,
     nickname: users.nickname,
     avatarUrl: users.avatarUrl,
     status: users.status,
-    emailVerifiedAt: users.emailVerifiedAt
+    emailVerifiedAt: users.emailVerifiedAt,
+    phoneVerifiedAt: users.phoneVerifiedAt
   }).from(users).where(eq(users.id, userId)).limit(1);
   const dbUser = userRows[0];
   if (!dbUser) {
@@ -61,15 +64,20 @@ const me_get = defineEventHandler(async (event) => {
     throw createAccountUnavailableError(dbUser.status, getRequestLocale(event), 401);
   }
   const emailVerified = Boolean(dbUser.emailVerifiedAt);
+  const phoneVerified = Boolean(dbUser.phoneVerifiedAt);
   const updatedUser = {
     ...session.user,
     id: dbUser.id,
     email: dbUser.email,
     username: dbUser.username || null,
+    phone: dbUser.phone || null,
+    hasPassword: Boolean(dbUser.passwordHash),
     nickname: dbUser.nickname,
     avatarUrl: dbUser.avatarUrl,
     emailVerified,
-    emailVerifiedAt: dbUser.emailVerifiedAt || null
+    emailVerifiedAt: dbUser.emailVerifiedAt || null,
+    phoneVerified,
+    phoneVerifiedAt: dbUser.phoneVerifiedAt || null
   };
   await overwriteSessionUser(event, session, updatedUser);
   return {

@@ -1,4 +1,4 @@
-import { d as defineEventHandler, b as db, q as products, b9 as posts, x as settings, a as accessLogs, ca as AI_CRAWLER_SIGNATURES, _ as paymentFailures, cb as resolveServerSeoContext, cc as detectAiCrawler, cd as normalizeGeoKeySpecs, ce as normalizeGeoFaqs, cf as normalizeGeoRelatedLinks, cg as evaluateGeoSeoReadiness, ch as isPostFrozen, ci as classifySeoRoute, cj as seoRouteRegistry } from '../../../../nitro/nitro.mjs';
+import { d as defineEventHandler, b as db, q as products, b9 as posts, x as settings, a as accessLogs, cb as AI_CRAWLER_SIGNATURES, _ as paymentFailures, cc as resolveServerSeoContext, cd as detectAiCrawler, ce as normalizeGeoKeySpecs, cf as normalizeGeoFaqs, cg as normalizeGeoRelatedLinks, ch as evaluateGeoSeoReadiness, ci as isPostFrozen, cj as classifySeoRoute, ck as seoRouteRegistry } from '../../../../nitro/nitro.mjs';
 import { and, eq, desc, gte, or, sql } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

@@ -15,7 +15,6 @@
     h1, h2 { line-height: 1.3; color: #132735; }
     h1 { font-size: clamp(1.8rem, 5vw, 2.5rem); }
     h2 { margin-top: 2rem; font-size: 1.25rem; }
-    .notice { padding: 1rem; border-left: 4px solid #805700; background: #fff5d9; }
     li + li { margin-top: .5rem; }
     footer { margin-top: 3rem; border-top: 1px solid #ccd5dc; padding-top: 1rem; }
     @media print { :root { background: white; } main { max-width: none; padding: 0; } }
@@ -25,61 +24,53 @@
 <main id="main">
   <nav aria-label="Legal documents">
     <a href="terms-zh.html" lang="zh-CN" hreflang="zh-CN">简体中文</a>
-    <a href="privacy-en.html">Privacy Notice</a>
-    <a href="https://hoxi.ai">Hoxi website</a>
+    <a href="privacy-en.html">Privacy Policy</a>
+    <a href="/terms">Web Terms of Service</a>
+    <a href="/account/delete">Delete Account</a>
   </nav>
   <header>
-    <h1>Terms of Use</h1>
-    <p>Fastix Limited · Direct website distribution<br>Effective Date: <time datetime="2026-11-18">2026-11-18</time></p>
+    <h1>Hoxi Terms of Service</h1>
+    <p>Fastix Limited · Hoxi Desktop, Hoxi Mobile, hoxi.ai &amp; hoxi.work<br>Effective Date: <time datetime="2026-11-30">2026-11-30</time></p>
   </header>
   <section aria-labelledby="service">
     <h2 id="service">1. Operator and service scope</h2>
-    <p>Hoxi is an AI engineering workspace operated by Fastix Limited. Website: <a href="https://hoxi.ai">https://hoxi.ai</a>. Support and legal/privacy inquiries: <a href="mailto:support@hoxi.ai">support@hoxi.ai</a>. These draft terms address the desktop application distributed directly through the website and related Hoxi-operated services, not the independent services of model providers or CLI vendors.</p>
-    <p><strong>Hoxi is a BYOK tool: you connect your own AI provider key/account, custom endpoint or external CLI.</strong> Fastix Limited does not provide official AI inference, hosted AI conversations, inference subscriptions or inference credits through Hoxi. It is not the inference provider or automatic recipient of your prompts. Optional Hoxi account, update and discovery services are separate from your chosen inference services.</p>
-    <p>Intended service territories include mainland China, Hong Kong, Taiwan, the United States and other permitted regions. Access remains subject to applicable law, local launch requirements, export restrictions and third-party availability. Listing a territory does not certify regulatory clearance or guarantee every feature is available there.</p>
+    <p>These Terms govern your use of Hoxi Desktop, Hoxi Mobile, our websites (<a href="https://hoxi.ai">https://hoxi.ai</a> and <code>hoxi.work</code>, including optional relay subdomains under <code>*.node.hoxi.work</code>), and optional Hoxi account services operated by Fastix Limited (Hong Kong). Support and legal inquiries: <a href="mailto:support@hoxi.ai">support@hoxi.ai</a>.</p>
+    <p>Hoxi operates as a local-first AI engineering workspace where you may connect your own AI provider keys/accounts (BYOK), local models, or external CLIs, and—when signed in—optionally use Hoxi Connection Sync, member points, and Hoxi-managed model/tool gateway endpoints. Services provided directly by third-party AI vendors or CLI publishers remain governed by their own terms.</p>
   </section>
   <section aria-labelledby="eligibility">
-    <h2 id="eligibility">2. Eligibility, accounts and authority</h2>
-    <p>Use Hoxi only where lawful and with legal capacity and authority to use the relevant accounts, repositories and data. If acting for an organization, obtain its authorization and follow its security and procurement rules. Hoxi is not directed to children; the operator must confirm region-specific age eligibility and any guardian-consent process before launch.</p>
-    <p>Protect account tokens and provider credentials, supply accurate account information, and report suspected unauthorized use. Login credentials are stored in local filesystem files, not a Hoxi Keychain vault. Sharing your device, configuration or backups can expose accounts. Hoxi account authorization does not grant rights to someone else's provider account or content.</p>
+    <h2 id="eligibility">2. Eligibility and account security</h2>
+    <p>You must be at least 16 years old (or the age of legal capacity in your jurisdiction) and authorized to operate the devices, servers, repositories, and API credentials you connect to Hoxi. Protect your account tokens, API keys, and backups, and notify us promptly if you suspect unauthorized access.</p>
   </section>
   <section aria-labelledby="automation">
-    <h2 id="automation">3. AI output and authorized actions</h2>
-    <p>Models can produce incorrect, insecure, incomplete or infringing output. Review and test generated code and advice before relying on them. Output is not a substitute for professional legal, security or other regulated advice, and may not be unique.</p>
-    <p>Agents, terminal tools and external CLIs may read or modify files, execute commands, access websites and send information to external services within their permissions. Browser text, DOM snapshots and screenshots may expose logged-in or confidential content. Review tool requests and endpoint settings; approval gates and worktree isolation do not eliminate every risk. Keep independent backups and do not authorize actions beyond your rights.</p>
+    <h2 id="automation">3. AI output, tool approvals, and in-app reporting</h2>
+    <p>AI models generate probabilistic output that may be inaccurate, incomplete, or insecure. Always review and test generated code, commands, and file edits before executing or deploying them. You remain responsible for reviewing mutating tool approvals and server actions before confirming execution. You may report inappropriate or harmful AI responses directly inside the app via the Report action on any assistant turn.</p>
   </section>
   <section aria-labelledby="use">
-    <h2 id="use">4. Acceptable use and content rights</h2>
+    <h2 id="use">4. Acceptable use and content ownership</h2>
     <ul>
-      <li>Do not use Hoxi for unlawful activity, unauthorized access, malware, fraud, abuse or infringement of privacy, intellectual property or other rights.</li>
-      <li>Do not bypass security or access restrictions, misuse credentials, or interfere with Hoxi or third-party systems.</li>
-      <li>Submit or expose only content you have authority to process and share with the chosen recipients. Avoid unnecessary secrets and personal data, and honor confidentiality and software-license obligations.</li>
+      <li>Do not use Hoxi for unlawful activity, unauthorized system access, malware distribution, scraping in violation of law or target terms, credential abuse, or intellectual property infringement.</li>
+      <li>Do not interfere with service availability, circumvent rate limits, or abuse shared relay or gateway resources.</li>
+      <li>You retain ownership of your code, prompts, and inputs. Providing content to a feature grants only the permission needed to execute that feature under our <a href="privacy-en.html">Privacy Policy</a>.</li>
     </ul>
-    <p>You retain rights you hold in your inputs. These terms do not transfer your project ownership to Fastix Limited. Making content available to a feature permits processing needed to perform that feature, subject to applicable law and the final privacy notice, not an unrestricted right to reuse your content. Rights in generated output depend on applicable law, third-party terms and underlying material; Hoxi does not guarantee exclusivity or non-infringement.</p>
   </section>
   <section aria-labelledby="thirdparty">
-    <h2 id="thirdparty">5. Third parties, charges and software licenses</h2>
-    <p>You choose and configure model providers, gateways, external CLIs, plugins and endpoints. Their terms, data handling, limits and fees apply to their services. Configurable endpoints can change who receives prompts, code, diffs, memory and browser content. Rankings and discovery results are informational, not guarantees of quality, price, availability or legal compliance.</p>
-    <p>Your selected providers and external tools may charge you under their own agreements. A Hoxi account or discovery listing does not include model usage, a platform AI subscription or inference credits. These terms do not authorize third-party charges or replace those agreements. Mandatory consumer remedies remain available.</p>
-    <p>Applicable open-source licenses govern the software components they cover and are not overridden by these service terms. Third-party code, binaries, notices and redistribution obligations require release-specific verification. Product names and trademarks remain with their respective owners.</p>
+    <h2 id="thirdparty">5. Third-party services, member points, and open-source licenses</h2>
+    <p>Third-party AI providers, cloud hosts, and tools you configure may bill you under their own agreements. Member points granted through check-ins or promotions are non-transferable, have no cash redemption value, and apply only within supported Hoxi features.</p>
+    <p>Open-source Hoxi software packages are licensed under the Apache License 2.0 where stated, which takes precedence for those components. Third-party product names and trademarks belong to their respective owners.</p>
   </section>
-  <section aria-labelledby="privacy">
-    <h2 id="privacy">6. Privacy, deletion and ending use</h2>
-    <p>Read the <a href="privacy-en.html">Privacy Notice</a> for local storage and external data flows. Do not assume that local-first operation means no network transmission, no collection or no provider training. Provider retention and deletion are governed separately.</p>
-    <p>You can stop using Hoxi. Logout, local deletion and uninstalling do not delete a server account or third-party copies. Request account deletion or applicable access/export rights at <a href="mailto:support@hoxi.ai">support@hoxi.ai</a>. Deletion is support-handled, not instant; identity checks and lawful retention exceptions may apply. The operator must verify the server process and export scope before publication.</p>
-    <p>Hoxi-operated access may need to be restricted for security incidents, unlawful use or legal obligations. Any restriction should be proportionate and accompanied by notice and a support route where lawful and practical. The final process must respect mandatory access, data and consumer rights. Suspension does not itself erase local or third-party data.</p>
+  <section aria-labelledby="deletion">
+    <h2 id="deletion">6. Account deletion and termination</h2>
+    <p>You may stop using Hoxi at any time, erase local data in settings, or permanently delete your Hoxi cloud account in Hoxi Mobile (Me -&gt; Account -&gt; Delete Account) or on the web at <a href="/account/delete">/account/delete</a>. Upon verification, active sessions, gateway keys, synced connections, and Sign in with Apple grants are revoked immediately (accounts with historical paid orders complete final archival within 7 business days). We may suspend or restrict access where necessary for security, abuse prevention, or legal compliance.</p>
   </section>
   <section aria-labelledby="liability">
-    <h2 id="liability">7. Availability and responsibility</h2>
-    <p>Services and AI features may be interrupted, changed or discontinued, and third-party services may fail. No uninterrupted operation or error-free output is promised. To the extent permitted by applicable law, software and service information are provided without additional warranties beyond those expressly offered and those required by law.</p>
-    <p>Responsibility for losses must be assessed under applicable law and the facts, including the parties' conduct and causation. Nothing here excludes or limits liability where unlawful, including non-excludable consumer guarantees, fraud, willful misconduct, gross negligence or personal injury where applicable law protects those claims. This draft creates no blanket liability waiver, fixed liability cap or obligation for you to indemnify all losses.</p>
+    <h2 id="liability">7. Disclaimers and limitation of liability</h2>
+    <p>To the maximum extent permitted by applicable law, Hoxi is provided "AS IS" and "AS AVAILABLE" without warranties of uninterrupted operation or error-free AI output. Nothing in these Terms excludes or limits liability that cannot be excluded under mandatory law, including statutory consumer rights, fraud, or willful misconduct.</p>
   </section>
-  <section aria-labelledby="changes">
-    <h2 id="changes">8. Changes and disputes</h2>
-    <p>Before effective terms are published, Fastix Limited must confirm operator disclosures, applicable law and dispute-handling requirements with counsel. No company address, governing jurisdiction, mandatory arbitration or language-precedence rule is invented in this draft. Mandatory local rights and competent authorities remain unaffected.</p>
-    <p>Final terms should identify their effective date, provide appropriate notice of material changes and obtain renewed consent where required. These English and Chinese drafts are intended to be equivalent. Contact support to raise a concern or seek resolution; doing so does not remove legal remedies.</p>
+  <section aria-labelledby="law">
+    <h2 id="law">8. Governing law and updates</h2>
+    <p>These Terms are governed by the laws of the Hong Kong Special Administrative Region, without prejudice to mandatory consumer or data protection rights applicable in your country of residence. Material updates will be posted on this page and on <a href="/terms">/terms</a> with an updated effective date. Both English and Chinese versions carry equal effect.</p>
   </section>
-  <footer><p>Support: <a href="mailto:support@hoxi.ai">support@hoxi.ai</a> · Fastix Limited</p></footer>
+  <footer><p>Support &amp; Legal: <a href="mailto:support@hoxi.ai">support@hoxi.ai</a> · Fastix Limited (Hong Kong)</p></footer>
 </main>
 </body>
 </html>

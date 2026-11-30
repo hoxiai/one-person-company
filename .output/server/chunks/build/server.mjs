@@ -1,6 +1,6 @@
 import process from 'node:process';globalThis._importMeta_=globalThis._importMeta_||{url:"file:///_entry.js",env:process.env};import * as vue from 'vue';
 import { computed, useSlots, useId as useId$1, useAttrs, unref, mergeProps, withCtx, openBlock, createBlock, createVNode, resolveDynamicComponent, renderSlot, createTextVNode, toDisplayString as toDisplayString$1, createCommentVNode, hasInjectionContext, inject, getCurrentInstance, ref, watch, nextTick, toValue, defineComponent, h, createElementBlock, Fragment, renderList, provide, watchPostEffect, customRef, shallowRef, toRefs, watchEffect, toRef as toRef$1, camelize as camelize$1, reactive, normalizeStyle, mergeDefaults, Teleport, useModel, mergeModels, markRaw, toHandlerKey, getCurrentScope, onScopeDispose, shallowReadonly, toHandlers, cloneVNode, isRef, normalizeProps, guardReactiveProps, readonly, useTemplateRef, withKeys, withModifiers, resolveComponent, Comment, withAsyncContext, onServerPrefetch, defineAsyncComponent, createSlots, resolveDirective, createElementVNode, effectScope, withDirectives, vModelCheckbox, useSSRContext, toRaw, shallowReactive, Suspense, createApp, Text, onErrorCaptured, isReadonly, isShallow, isReactive } from 'vue';
-import { gO as serialize, gP as defu, gQ as createPricingContext, eJ as setResponseStatus$1, E as getRequestURL, gR as isEqual$1, e as createError$1, gS as SEO_LOCALE_LANGUAGE, gT as getErrorRequestId, gU as resolveActiveTheme, gV as upperFirst, fc as quoteProductPrice, gW as defuFn, gX as REFUND_EFFECTS_COMPLETE, gY as resolveLocalizedSetting, gZ as parse$1, ex as getRequestHeader, g_ as errorRecord, g$ as errorData, h0 as appendResponseHeader, h1 as sanitizeStatusCode, h2 as getContext, e3 as setCookie, dI as getCookie, e1 as deleteCookie, cd as normalizeGeoKeySpecs, ce as normalizeGeoFaqs, cf as normalizeGeoRelatedLinks, fB as getRequestHeaders, h3 as htmlToCleanMarkdown, h4 as $fetch$1, h5 as baseURL, h6 as hash, h7 as createHooks, h8 as getRequestProtocol, h9 as executeAsync, ha as normalizeSiteOrigin, hb as filterSeoLocales, hc as stripLocalePrefix$1, ci as classifySeoRoute, cj as seoRouteRegistry, hd as localePathForSeo, he as isMarkdownMirrorPath, hf as safeJsonLd, hg as localeDomainUrl, hh as themeHostConfigs } from '../nitro/nitro.mjs';
+import { h1 as serialize, h2 as defu, h3 as createPricingContext, f0 as setResponseStatus$1, E as getRequestURL, h4 as isEqual$1, e as createError$1, h5 as SEO_LOCALE_LANGUAGE, h6 as getErrorRequestId, h7 as resolveActiveTheme, h8 as upperFirst, fu as quoteProductPrice, h9 as defuFn, ha as REFUND_EFFECTS_COMPLETE, hb as resolveLocalizedSetting, hc as parse$1, eQ as getRequestHeader, hd as errorRecord, he as errorData, hf as appendResponseHeader, hg as sanitizeStatusCode, hh as getContext, ea as setCookie, dP as getCookie, e8 as deleteCookie, ce as normalizeGeoKeySpecs, cf as normalizeGeoFaqs, cg as normalizeGeoRelatedLinks, fT as getRequestHeaders, hi as htmlToCleanMarkdown, hj as $fetch$1, hk as baseURL, hl as hash, hm as createHooks, hn as getRequestProtocol, ho as executeAsync, hp as normalizeSiteOrigin, hq as filterSeoLocales, hr as stripLocalePrefix$1, cj as classifySeoRoute, ck as seoRouteRegistry, hs as localePathForSeo, ht as isMarkdownMirrorPath, hu as safeJsonLd, hv as localeDomainUrl, hw as themeHostConfigs } from '../nitro/nitro.mjs';
 import { useRoute as useRoute$1, useRouter as useRouter$1, RouterView, isNavigationFailure, createMemoryHistory, createRouter, START_LOCATION } from 'vue-router';
 import { Icon, getIcon, loadIcon as loadIcon$1, _api, addAPIProvider, setCustomIconsLoader } from '@iconify/vue';
 import { getIconCSS } from '@iconify/utils/lib/css/icon';
@@ -915,37 +915,37 @@ const _routes = [
     name: "admin-settings-authorization",
     path: "/admin/settings/authorization",
     meta: __nuxt_page_meta$s || {},
-    component: () => import('./authorization-sCopyuEJ.mjs')
+    component: () => import('./authorization-DSSGZFp5.mjs')
   },
   {
     name: "admin-settings-extensions",
     path: "/admin/settings/extensions",
     meta: __nuxt_page_meta$r || {},
-    component: () => import('./extensions-BdITlEzL.mjs')
+    component: () => import('./extensions-RS81LWxT.mjs')
   },
   {
     name: "admin-settings-manages",
     path: "/admin/settings/manages",
     meta: __nuxt_page_meta$q || {},
-    component: () => import('./manages-CpPFZauM.mjs')
+    component: () => import('./manages-lptidESv.mjs')
   },
   {
     name: "admin-settings-product-presets",
     path: "/admin/settings/product-presets",
     meta: __nuxt_page_meta$p || {},
-    component: () => import('./product-presets-BTL5WXKu.mjs')
+    component: () => import('./product-presets-B_r2dscC.mjs')
   },
   {
     name: "admin-settings-releases",
     path: "/admin/settings/releases",
     meta: __nuxt_page_meta$o || {},
-    component: () => import('./releases-_66lOxFc.mjs')
+    component: () => import('./releases-CkDU1-Bt.mjs')
   },
   {
     name: "admin-settings-themes",
     path: "/admin/settings/themes",
     meta: __nuxt_page_meta$n || {},
-    component: () => import('./themes-kEZ7opFw.mjs')
+    component: () => import('./themes-D3B1cex0.mjs')
   },
   {
     name: "admin-posts-id",
@@ -1023,7 +1023,7 @@ const _routes = [
     name: "admin-login",
     path: "/admin/login",
     meta: __nuxt_page_meta$f || {},
-    component: () => import('./login-BSa4dBr6.mjs')
+    component: () => import('./login-BHSgpeXk.mjs')
   },
   {
     name: "admin-logs",
@@ -1083,7 +1083,7 @@ const _routes = [
     name: "admin-settings",
     path: "/admin/settings",
     meta: __nuxt_page_meta$5 || {},
-    component: () => import('./index-CkJqBYCz.mjs')
+    component: () => import('./index-DXbEBQkT.mjs')
   },
   {
     name: "admin-setup",
@@ -5637,7 +5637,7 @@ const cfg0 = defineAppConfig({
   }
 });
 const inlineConfig = {
-  "appVersion": "1.0.57",
+  "appVersion": "1.0.58",
   "nuxt": {},
   "ui": {
     "colors": {
@@ -16441,6 +16441,24 @@ const useCustomerAuth = () => {
       endWebSessionEstablishment();
     }
   };
+  const loginWithSms = async (credentials, appAuthorization) => {
+    beginWebSessionEstablishment();
+    try {
+      const result = await $fetch("/api/auth/sms-code/login", {
+        method: "POST",
+        body: credentials,
+        headers: appAuthorization ? { "x-app-authorization": appAuthorization } : void 0
+      });
+      if (result.appAuthorization) return true;
+      await fetch();
+      resetWebSessionReplacementNotice();
+      return true;
+    } catch (error) {
+      throw error.data || error;
+    } finally {
+      endWebSessionEstablishment();
+    }
+  };
   const logout = async () => {
     let succeeded = true;
     try {
@@ -16460,6 +16478,7 @@ const useCustomerAuth = () => {
     user,
     session,
     login,
+    loginWithSms,
     register,
     logout,
     fetchSession: fetch
@@ -28745,7 +28764,7 @@ const corePageModules = Object.fromEntries(Object.entries(/* @__PURE__ */ Object
   "/core/pages/user/tokens/index.vue": __vite_glob_0_12
 })).map(([file, module]) => [file.replace("/", "../"), module]));
 const themePageModules = {
-  ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({ "/themes/hoxi/pages/about.vue": () => import('./about-k3kV1Ycu.mjs'), "/themes/hoxi/pages/account/delete.vue": () => import('./delete-UN1mGzut.mjs'), "/themes/hoxi/pages/auth/authorize-desktop/done.vue": () => import('./done-BrN-8sbO.mjs'), "/themes/hoxi/pages/auth/authorize-desktop/index.vue": () => import('./index-BZqu95Rk.mjs'), "/themes/hoxi/pages/auth/login.vue": () => import('./login-Dx5ueuQJ.mjs'), "/themes/hoxi/pages/auth/mobile-bridge.vue": () => import('./mobile-bridge-BCNfgtgP.mjs'), "/themes/hoxi/pages/auth/register.vue": () => import('./register-Cnj3Aqyx.mjs'), "/themes/hoxi/pages/blog/[slug].vue": () => import('./_slug_-qR0HY3mE.mjs'), "/themes/hoxi/pages/blog/category/[slug].vue": () => import('./_slug_-DFJDbM_9.mjs'), "/themes/hoxi/pages/blog/index.vue": () => import('./index-D-um9fSm.mjs'), "/themes/hoxi/pages/coding-plans/[slug].vue": () => import('./_slug_-BbtvWPsj.mjs'), "/themes/hoxi/pages/coding-plans/index.vue": () => import('./index-6Jogj0qU.mjs'), "/themes/hoxi/pages/compare.vue": () => import('./compare-D6COQIfx.mjs'), "/themes/hoxi/pages/download.vue": () => import('./download-BMjjQLKb.mjs'), "/themes/hoxi/pages/gateways/[slug].vue": () => import('./_slug_-TZAiP_-Z.mjs'), "/themes/hoxi/pages/gateways/index.vue": () => import('./index-hDtRMhQX.mjs'), "/themes/hoxi/pages/index.vue": () => import('./index-BZPqqb4V.mjs'), "/themes/hoxi/pages/models/[slug].vue": () => import('./_slug_-CF_YHo6f.mjs'), "/themes/hoxi/pages/models/index.vue": () => import('./index-Dkq3tp9s.mjs'), "/themes/hoxi/pages/one-person-company.vue": () => import('./one-person-company-BMsHqGsO.mjs'), "/themes/hoxi/pages/privacy.vue": () => import('./privacy-DwjmsX-w.mjs'), "/themes/hoxi/pages/projects/[slug].vue": () => import('./_slug_-DvYH7UaP.mjs'), "/themes/hoxi/pages/projects/index.vue": () => import('./index-DkziZLAu.mjs'), "/themes/hoxi/pages/readiness/[hash].vue": () => import('./_hash_-DuTr27Za.mjs'), "/themes/hoxi/pages/readiness/index.vue": () => import('./index-DNbaW76u.mjs'), "/themes/hoxi/pages/refactoring-the-self.vue": () => import('./refactoring-the-self-VQfJsJHR.mjs'), "/themes/hoxi/pages/savings.vue": () => import('./savings-DksigNKH.mjs'), "/themes/hoxi/pages/site-builder/index.vue": () => import('./index-Vf7DyK8v.mjs'), "/themes/hoxi/pages/site-builder/preview/[id].vue": () => import('./_id_-pEHseSQ4.mjs'), "/themes/hoxi/pages/skills.vue": () => import('./skills-DqeiMnGJ.mjs'), "/themes/hoxi/pages/terms.vue": () => import('./terms-9z5k6xcj.mjs'), "/themes/hoxi/pages/tools.vue": () => import('./tools-CUJUl0a0.mjs'), "/themes/hoxi/pages/user/account.vue": () => import('./account-C4jIxzbV.mjs'), "/themes/hoxi/pages/user/billing.vue": () => import('./billing-BjN7Kqgx.mjs'), "/themes/hoxi/pages/user/dashboard.vue": () => import('./dashboard-ChkGPZY0.mjs'), "/themes/hoxi/pages/user/index.vue": () => import('./index-CjkSoVF9.mjs'), "/themes/hoxi/pages/user/keys.vue": () => import('./keys-9Ty2iOoq.mjs'), "/themes/hoxi/pages/user/layout.vue": () => import('./layout-DldYCbvC.mjs').then((n) => n.l), "/themes/hoxi/pages/user/models.vue": () => import('./models-CZJmapZR.mjs'), "/themes/hoxi/pages/user/rewards.vue": () => import('./rewards-BO6n2vsP.mjs'), "/themes/hoxi/pages/user/tickets.vue": () => import('./tickets-9CXfbOZQ.mjs') })).map(([file, module]) => [file.replace("/", "../"), module]))
+  ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({ "/themes/hoxi/pages/about.vue": () => import('./about-DvLFYEyI.mjs'), "/themes/hoxi/pages/account/delete.vue": () => import('./delete-UN1mGzut.mjs'), "/themes/hoxi/pages/auth/authorize-desktop/done.vue": () => import('./done-BrN-8sbO.mjs'), "/themes/hoxi/pages/auth/authorize-desktop/index.vue": () => import('./index-BefCm7d8.mjs'), "/themes/hoxi/pages/auth/login.vue": () => import('./login-Dg5h5a5t.mjs'), "/themes/hoxi/pages/auth/mobile-bridge.vue": () => import('./mobile-bridge-BCNfgtgP.mjs'), "/themes/hoxi/pages/auth/register.vue": () => import('./register-DYqPdhs6.mjs'), "/themes/hoxi/pages/blog/[slug].vue": () => import('./_slug_-COuGQXa9.mjs'), "/themes/hoxi/pages/blog/category/[slug].vue": () => import('./_slug_-DFJDbM_9.mjs'), "/themes/hoxi/pages/blog/index.vue": () => import('./index-BCQmdoUL.mjs'), "/themes/hoxi/pages/coding-plans/[slug].vue": () => import('./_slug_-kc9ZcKDH.mjs'), "/themes/hoxi/pages/coding-plans/index.vue": () => import('./index-BFPuBzy5.mjs'), "/themes/hoxi/pages/compare.vue": () => import('./compare-C_-dR7Uz.mjs'), "/themes/hoxi/pages/download.vue": () => import('./download-BMjjQLKb.mjs'), "/themes/hoxi/pages/gateways/[slug].vue": () => import('./_slug_-XBkqlVPG.mjs'), "/themes/hoxi/pages/gateways/index.vue": () => import('./index-Dpf3-jO9.mjs'), "/themes/hoxi/pages/index.vue": () => import('./index-B667a-yC.mjs'), "/themes/hoxi/pages/models/[slug].vue": () => import('./_slug_-mZFEqfxp.mjs'), "/themes/hoxi/pages/models/index.vue": () => import('./index-CDjpPD9q.mjs'), "/themes/hoxi/pages/one-person-company.vue": () => import('./one-person-company-BDohWT2T.mjs'), "/themes/hoxi/pages/privacy.vue": () => import('./privacy-DwjmsX-w.mjs'), "/themes/hoxi/pages/projects/[slug].vue": () => import('./_slug_-D3gze4Y5.mjs'), "/themes/hoxi/pages/projects/index.vue": () => import('./index-sFUzFWtS.mjs'), "/themes/hoxi/pages/readiness/[hash].vue": () => import('./_hash_-C_QPg_jP.mjs'), "/themes/hoxi/pages/readiness/index.vue": () => import('./index-D_F01DFB.mjs'), "/themes/hoxi/pages/refactoring-the-self.vue": () => import('./refactoring-the-self-VQfJsJHR.mjs'), "/themes/hoxi/pages/savings.vue": () => import('./savings-2cNzVfBZ.mjs'), "/themes/hoxi/pages/site-builder/index.vue": () => import('./index-BtlEtw50.mjs'), "/themes/hoxi/pages/site-builder/preview/[id].vue": () => import('./_id_-D75Ck-Zn.mjs'), "/themes/hoxi/pages/skills.vue": () => import('./skills-DqeiMnGJ.mjs'), "/themes/hoxi/pages/terms.vue": () => import('./terms-9z5k6xcj.mjs'), "/themes/hoxi/pages/tools.vue": () => import('./tools--MfQMEV0.mjs'), "/themes/hoxi/pages/user/account.vue": () => import('./account-9faL6b-Z.mjs'), "/themes/hoxi/pages/user/billing.vue": () => import('./billing-BV9-pz7l.mjs'), "/themes/hoxi/pages/user/dashboard.vue": () => import('./dashboard-C-FEpBHf.mjs'), "/themes/hoxi/pages/user/index.vue": () => import('./index-C9B1mgP2.mjs'), "/themes/hoxi/pages/user/keys.vue": () => import('./keys-CuKPBBt2.mjs'), "/themes/hoxi/pages/user/layout.vue": () => import('./layout-BgpD6RdM.mjs').then((n) => n.l), "/themes/hoxi/pages/user/models.vue": () => import('./models-D5xO0aZ5.mjs'), "/themes/hoxi/pages/user/rewards.vue": () => import('./rewards-CLvpKP-g.mjs'), "/themes/hoxi/pages/user/tickets.vue": () => import('./tickets-CUxnsubL.mjs') })).map(([file, module]) => [file.replace("/", "../"), module]))
 };
 const themeAdminManifestModules = {
   ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({
@@ -28753,7 +28772,7 @@ const themeAdminManifestModules = {
   })).map(([file, module]) => [file.replace("/", "../"), module]))
 };
 const themeAdminPageModules = {
-  ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({ "/themes/hoxi/admin/pages/cheap.vue": () => import('./cheap-83ze2GyV.mjs'), "/themes/hoxi/admin/pages/clients.vue": () => import('./clients-DUO6F1mE.mjs'), "/themes/hoxi/admin/pages/coding-plans.vue": () => import('./coding-plans-CscdFoa5.mjs'), "/themes/hoxi/admin/pages/free-tiers.vue": () => import('./free-tiers-jGuScAEq.mjs'), "/themes/hoxi/admin/pages/models.vue": () => import('./models-DVZSBSxM.mjs'), "/themes/hoxi/admin/pages/projects.vue": () => import('./projects-jBwKFS5q.mjs'), "/themes/hoxi/admin/pages/rewards.vue": () => import('./rewards-D460TosA.mjs'), "/themes/hoxi/admin/pages/skills.vue": () => import('./skills-DKXOUHrj.mjs'), "/themes/hoxi/admin/pages/tools.vue": () => import('./tools-CRvusnst.mjs'), "/themes/hoxi/admin/pages/work-apps.vue": () => import('./work-apps-BTptSmEr.mjs'), "/themes/hoxi/admin/pages/work-relay.vue": () => import('./work-relay-D_cJQCrk.mjs') })).map(([file, module]) => [file.replace("/", "../"), module]))
+  ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({ "/themes/hoxi/admin/pages/cheap.vue": () => import('./cheap-Db0i9B-X.mjs'), "/themes/hoxi/admin/pages/clients.vue": () => import('./clients-DUO6F1mE.mjs'), "/themes/hoxi/admin/pages/coding-plans.vue": () => import('./coding-plans-DA-w7U5c.mjs'), "/themes/hoxi/admin/pages/free-tiers.vue": () => import('./free-tiers-jGuScAEq.mjs'), "/themes/hoxi/admin/pages/models.vue": () => import('./models-DVZSBSxM.mjs'), "/themes/hoxi/admin/pages/projects.vue": () => import('./projects-CSHZmxyv.mjs'), "/themes/hoxi/admin/pages/rewards.vue": () => import('./rewards-DDQPm24P.mjs'), "/themes/hoxi/admin/pages/skills.vue": () => import('./skills-DKXOUHrj.mjs'), "/themes/hoxi/admin/pages/tools.vue": () => import('./tools-IUkyKjn1.mjs'), "/themes/hoxi/admin/pages/work-apps.vue": () => import('./work-apps-BTptSmEr.mjs'), "/themes/hoxi/admin/pages/work-relay.vue": () => import('./work-relay-D_cJQCrk.mjs') })).map(([file, module]) => [file.replace("/", "../"), module]))
 };
 const themeAdminLocaleEnModules = {
   ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({
@@ -28766,7 +28785,7 @@ const themeAdminLocaleZhModules = {
   })).map(([file, module]) => [file.replace("/", "../"), module]))
 };
 const themeLayoutLoaders = {
-  "hoxi": () => import('./default-BsSu0Qs0.mjs')
+  "hoxi": () => import('./default-C_bAe8fW.mjs')
 };
 const pageLayoutMeta = { "../core/pages/payment/[order_id].vue": { "layout": false }, "../core/pages/user/mcp-authorize/index.vue": { "directoryLayout": false } };
 const useActiveTheme = (options = {}) => {
@@ -45773,39 +45792,39 @@ const plugin_MeUvTuoKUi51yb_kBguab6hdcExVXeTtZtTg9TZZBB8 = /* @__PURE__ */ defin
   // For type portability
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
 });
-const LazyHoxiComment = defineAsyncComponent(() => import('./HoxiComment-BgozWRKB.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiComment = defineAsyncComponent(() => import('./HoxiComment-CNnl1qSL.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiCommunityModal = defineAsyncComponent(() => import('./HoxiCommunityModal-C24dd-Al.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiContainer = defineAsyncComponent(() => import('./HoxiContainer-DDAEb0_Y.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiDownloadCard = defineAsyncComponent(() => import('./HoxiDownloadCard-CEQb9NmB.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiHairlineLink = defineAsyncComponent(() => import('./HoxiHairlineLink-DxzXNpvl.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiHomeReadiness = defineAsyncComponent(() => import('./HoxiHomeReadiness-Bl0pPF4g.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiHomeSavingsCard = defineAsyncComponent(() => import('./HoxiHomeSavingsCard-BzY-j9au.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiHomeTools = defineAsyncComponent(() => import('./HoxiHomeTools-CxHEUxIF.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiHomeWorkspaceShowcase = defineAsyncComponent(() => import('./HoxiHomeWorkspaceShowcase-DvNJODys.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiHomeSavingsCard = defineAsyncComponent(() => import('./HoxiHomeSavingsCard-Bwv59D6v.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiHomeTools = defineAsyncComponent(() => import('./HoxiHomeTools-Snnn-ilq.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiHomeWorkspaceShowcase = defineAsyncComponent(() => import('./HoxiHomeWorkspaceShowcase-DoqU0nTt.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiLogoIcon = defineAsyncComponent(() => import('./HoxiLogoIcon-Cbv0VH_d.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiMeta = defineAsyncComponent(() => import('./HoxiMeta-BgAl7LvM.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiModelCard = defineAsyncComponent(() => import('./HoxiModelCard-D9tT9u3N.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiModelFilters = defineAsyncComponent(() => import('./HoxiModelFilters-Ko2hPiXe.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiModelMini = defineAsyncComponent(() => import('./HoxiModelMini-Dx97-2FT.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiModelMini = defineAsyncComponent(() => import('./HoxiModelMini-CQ7qmFoH.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiModelTable = defineAsyncComponent(() => import('./HoxiModelTable-DmpQsl9m.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiNewsletterBox = defineAsyncComponent(() => import('./HoxiNewsletterBox-CgEB6Sa0.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiPageHeader = defineAsyncComponent(() => import('./HoxiPageHeader-BFh30DFm.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiParticleCanvas = defineAsyncComponent(() => import('./HoxiParticleCanvas-nW4jOTm4.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiParticleHero = defineAsyncComponent(() => import('./HoxiParticleHero-C65EeQIv.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiPostItem = defineAsyncComponent(() => import('./HoxiPostItem-8SlDi9At.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiPostItem = defineAsyncComponent(() => import('./HoxiPostItem-BehuGUJi.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiReadinessProgress = defineAsyncComponent(() => import('./HoxiReadinessProgress-BZl9C8v0.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiReadinessQuestion = defineAsyncComponent(() => import('./HoxiReadinessQuestion-jsKusGyA.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiReadinessQuestion = defineAsyncComponent(() => import('./HoxiReadinessQuestion-QoPInL03.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiReadinessRadar = defineAsyncComponent(() => import('./HoxiReadinessRadar-Bkw4--UY.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiReadinessReport = defineAsyncComponent(() => import('./HoxiReadinessReport-QaLjNdN9.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiSectionLabel = defineAsyncComponent(() => import('./HoxiSectionLabel-Cv4g6RWU.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiSiteBuilderStorePreview = defineAsyncComponent(() => import('./HoxiSiteBuilderStorePreview-BYp7IIA_.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiTag = defineAsyncComponent(() => import('./HoxiTag-BKjedtA0.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiToolBrandMark = defineAsyncComponent(() => import('./HoxiToolBrandMark-B-TM4MOQ.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiToolDetailModal = defineAsyncComponent(() => import('./HoxiToolDetailModal-D-7gug7J.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiToolBrandMark = defineAsyncComponent(() => import('./HoxiToolBrandMark-BoZ32GCp.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiToolDetailModal = defineAsyncComponent(() => import('./HoxiToolDetailModal-lLT2Goep.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiValueBar = defineAsyncComponent(() => import('./HoxiValueBar-nKN9Q0nQ.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiVendorDot = defineAsyncComponent(() => import('./HoxiVendorDot-BLwK_ZsG.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiWordmark = defineAsyncComponent(() => import('./HoxiWordmark-DuDKSELP.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiProjectRunPanel = defineAsyncComponent(() => import('./HoxiProjectRunPanel-3UBSqov2.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiProjectRunPanel = defineAsyncComponent(() => import('./HoxiProjectRunPanel-nlgSujGw.mjs').then((r) => r["default"] || r.default || r));
 const LazyProseA = defineAsyncComponent(() => import('./A-DSYHt3qv.mjs').then((r) => r["default"] || r.default || r));
 const LazyProseAccordion = defineAsyncComponent(() => import('./Accordion-BAUKZwxJ.mjs').then((r) => r["default"] || r.default || r));
 const LazyProseAccordionItem = defineAsyncComponent(() => import('./AccordionItem-CMAEUMi4.mjs').then((r) => r["default"] || r.default || r));
@@ -49696,8 +49715,8 @@ const __nuxt_component_1 = defineComponent({
   }
 });
 const layouts = {
-  admin: defineAsyncComponent(() => import('./admin-C546uvVx.mjs').then((m) => m.default || m)),
-  default: defineAsyncComponent(() => import('./default-DY3x1OyJ.mjs').then((m) => m.default || m)),
+  admin: defineAsyncComponent(() => import('./admin-Cci1Hthw.mjs').then((m) => m.default || m)),
+  default: defineAsyncComponent(() => import('./default-D1eza2KE.mjs').then((m) => m.default || m)),
   empty: defineAsyncComponent(() => import('./empty-LXGN-TMV.mjs').then((m) => m.default || m))
 };
 const routeRulesMatcher = _routeRulesMatcher;

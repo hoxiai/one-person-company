@@ -15,7 +15,6 @@
     h1, h2 { line-height: 1.3; color: #132735; }
     h1 { font-size: clamp(1.8rem, 5vw, 2.5rem); }
     h2 { margin-top: 2rem; font-size: 1.25rem; }
-    .notice { padding: 1rem; border-left: 4px solid #805700; background: #fff5d9; }
     code { overflow-wrap: anywhere; }
     li + li { margin-top: .5rem; }
     footer { margin-top: 3rem; border-top: 1px solid #ccd5dc; padding-top: 1rem; }
@@ -26,57 +25,48 @@
 <main id="main">
   <nav aria-label="Legal documents">
     <a href="privacy-zh.html" lang="zh-CN" hreflang="zh-CN">简体中文</a>
-    <a href="terms-en.html">Terms of Use</a>
-    <a href="https://hoxi.ai">Hoxi website</a>
+    <a href="terms-en.html">Terms of Service</a>
+    <a href="/privacy">Web Privacy Policy</a>
+    <a href="/account/delete">Delete Account</a>
   </nav>
   <header>
-    <h1>Privacy Notice</h1>
-    <p>Fastix Limited · Hoxi desktop and related services<br>Effective Date: <time datetime="2026-11-18">2026-11-18</time></p>
+    <h1>Hoxi Privacy Policy</h1>
+    <p>Fastix Limited · Hoxi Desktop, Hoxi Mobile, hoxi.ai &amp; hoxi.work<br>Effective Date: <time datetime="2026-11-30">2026-11-30</time></p>
   </header>
   <section aria-labelledby="scope">
-    <h2 id="scope">1. Who and what this covers</h2>
-    <p>Fastix Limited operates Hoxi. Contact us for privacy or support at <a href="mailto:support@hoxi.ai">support@hoxi.ai</a>; our website is <a href="https://hoxi.ai">https://hoxi.ai</a>. This notice describes the desktop application's data flows and related Hoxi services. Intended service territories include mainland China, Hong Kong, Taiwan, the United States and other permitted regions; availability is subject to local law and provider restrictions, not a statement of regulatory approval.</p>
-    <p><strong>Hoxi is a bring-your-own-key/account (BYOK) tool, not an official AI inference service.</strong> You connect your own AI providers, custom endpoints or external command-line tools (CLIs). Fastix Limited is not your inference provider and does not automatically receive your prompts or host your AI conversations merely because you use Hoxi. Optional Hoxi account, update and discovery requests are separate from inference requests.</p>
-    <p>Selected AI providers, gateway operators, external CLIs and websites have their own practices and terms. Their actual operators and roles must be verified; a listing or recommendation does not make them a Fastix inference service.</p>
+    <h2 id="scope">1. Operator and scope</h2>
+    <p>Hoxi is operated by Fastix Limited (Hong Kong). For privacy or support inquiries, contact <a href="mailto:support@hoxi.ai">support@hoxi.ai</a>. This policy applies to Hoxi Desktop, Hoxi Mobile, our websites (<a href="https://hoxi.ai">https://hoxi.ai</a> and <code>hoxi.work</code>, including optional relay subdomains under <code>*.node.hoxi.work</code>), and optional Hoxi account services.</p>
+    <p>Hoxi is local-first and supports bring-your-own-key/account (BYOK) providers, local runtimes (such as Ollama or vLLM), and external CLIs without requiring a Hoxi account. When you sign in to a Hoxi account, you may additionally use optional Connection Sync, member points, and Hoxi-managed model/tool gateway endpoints.</p>
   </section>
   <section aria-labelledby="local">
-    <h2 id="local">2. Data on your device</h2>
-    <p>Hoxi and its local runtimes read and store project paths, files, code, Git worktrees and diffs, conversations, tool inputs and outputs, structured memory, preferences, browser session data and operational records as features require. Local provider performance records can include model identifiers, latency, errors and audit results. External CLIs and OpenCode maintain additional files under their own storage conventions.</p>
-    <p>Hoxi login credentials and profile information are stored in a local filesystem file, normally <code>~/.hoxi/auth.json</code>. Provider settings and credentials can also be stored in local configuration files, including <code>~/.hoxi/models.json</code> and runtime/CLI configuration. Hoxi's credential storage is not a macOS Keychain vault; filesystem permissions are not a promise of encryption at rest. Other tools may independently use their own credential stores. Protect your device, backups and configuration files; do not commit secrets to a repository.</p>
+    <h2 id="local">2. Data stored on your device</h2>
+    <p>Hoxi Desktop and local runtimes read and store project paths, source files, Git worktrees and diffs, conversations, tool outputs, memory, preferences, and local diagnostics on your machine. On mobile, server and desktop connection profiles remain in your device's system secure storage by default and are not uploaded unless you explicitly enable Connection Sync.</p>
+    <p>Desktop login credentials and local provider settings are stored in local configuration files (such as <code>~/.hoxi/auth.json</code> and <code>~/.hoxi/models.json</code>) protected by OS filesystem permissions. Protect your device and backups, and do not commit secret credentials to Git repositories.</p>
   </section>
   <section aria-labelledby="transmission">
-    <h2 id="transmission">3. Content sent to providers and tools</h2>
-    <p>When you use AI or agent features, prompts, conversation context, relevant code and files, diffs, memory, attachments and tool results may be sent to the selected model provider, configured gateway or external CLI and its services. Features such as session titles, commit-message generation, memory reflection and model-based review may also send relevant context. Transmission is not limited to text you manually paste.</p>
-    <p>Browser tools can read page text and DOM snapshots and capture screenshots; these may contain personal information, logged-in content or secrets and may become model/tool context. Visiting websites also sends requests to those sites. Terminal commands, plugins, MCP servers and external tools can contact additional services and access data within their permissions.</p>
-    <p>You can configure provider endpoints and, where supported, the Hoxi service endpoint. Depending on the model or gateway you select (including OpenAI, Anthropic, Google, xAI, DeepSeek, Alibaba Cloud Bailian, Zhipu AI, or your custom endpoint), submitted prompts and read-only device status summaries are transmitted solely to generate responses. Verify the endpoint, permissions, provider terms, retention and training settings before sending confidential or personal data. We do not promise that all processing is local or that every recipient refrains from collection or model training.</p>
-  </section>
-  <section aria-labelledby="services">
-    <h2 id="services">4. Hoxi account, discovery, updates and support</h2>
+    <h2 id="transmission">3. Information processed and third-party AI providers</h2>
     <ul>
-      <li><strong>Account authorization:</strong> the desktop opens a website authorization flow and exchanges or polls using authorization state, handoff credentials and operating-system/architecture information. Device tokens are used for verification and attempted revocation on logout. Returned profiles can include account ID, email, nickname, avatar and role.</li>
-      <li><strong>Updates and discovery:</strong> update checks send desktop package type, OS, architecture and installed version. Model rankings and gateway discovery send query choices such as language, ranking dimension and result limit. Downloads contact the selected distribution host or mirror.</li>
-      <li><strong>Network and support:</strong> receiving services can see network metadata such as IP address, request time, path and headers. If you contact support, we receive your message and anything you choose to attach. Redact tokens and unnecessary project or personal data.</li>
+      <li><strong>Account &amp; Sync Data:</strong> Email address, optional username/nickname, optional avatar URL, federated sign-in identifier (Apple, Google, or GitHub), and—only when Connection Sync is enabled—server-side encrypted connection metadata.</li>
+      <li><strong>User-Submitted AI Content:</strong> Prompts, attached images, code context, tool outputs, or voice inputs that you actively submit are transmitted to the upstream AI provider or custom endpoint you choose (such as OpenAI, Anthropic, Google, xAI, DeepSeek, Alibaba Cloud Bailian, Zhipu AI, or your configured endpoint) solely to generate responses. Before your first AI conversation or voice request in the app, Hoxi presents an outbound data disclosure notice.</li>
+      <li><strong>Points, Keys, Site Builder &amp; Service Metadata:</strong> Check-in records, points ledger entries, API key metadata, update check telemetry (package, OS, architecture, version), and optional in-app AI content reports. When you voluntarily use Site Builder to deploy to your own Cloudflare account, your temporary Cloudflare API token is encrypted with AES-256-GCM solely for queued deployment execution and automatically wiped once deployment finishes or fails. When you invoke an optional metered endpoint via the approved Tools Gateway, only the request payload you submit is forwarded to the selected upstream tool provider.</li>
+      <li><strong>Website Analytics:</strong> Public pages on <code>hoxi.ai</code> load lightweight aggregate traffic analytics via <code>svgstat.com</code> to measure page visits and site reliability. Hoxi does not sell personal information and does not use advertising identifiers for cross-app tracking.</li>
     </ul>
-    <p>These separate service flows support authentication, compatibility, discovery, troubleshooting and security; they are not a Hoxi inference or cloud-chat service. They do not establish what the website actually logs, its cookies/analytics, hosting locations, subprocessors, legal bases or retention. Those backend facts and any additional uses or disclosures require operator verification and disclosure before publication. Fastix is not an automatic recipient of AI content, but this is not a blanket no-collection promise: content you send to support, or to an endpoint you explicitly configure, depends on the actual recipient and configuration.</p>
   </section>
   <section aria-labelledby="retention">
-    <h2 id="retention">5. Retention, deletion and your choices</h2>
-    <p>Local records can remain until removed through available controls or from the relevant application/runtime storage. Removing a session, workspace or application may leave worktrees, memory files, runtime/CLI records, backups or other copies. Local deletion does not delete Hoxi server records or copies held by providers, gateways, websites or CLIs. Logout clears Hoxi's local login file and attempts token revocation; it is not account deletion and does not guarantee successful revocation if the service is unreachable.</p>
-    <p>To request account deletion, access, correction, export or other applicable privacy rights, email <a href="mailto:support@hoxi.ai">support@hoxi.ai</a>. You can initiate permanent account deletion directly inside Hoxi Mobile (Me -> Account -> Delete Account) or on the web without reinstalling the app at <a href="/account/delete">/account/delete</a>. Active sessions, gateway keys, synced connection records, and Sign in with Apple grants are revoked immediately upon verification (accounts with paid order history complete final archival within 7 business days).</p>
-    <p>Third parties set their own retention, deletion and training practices under their terms and your arrangements. Contact them for data already sent to them. No third-party retention duration is asserted here. You can stop further use, disconnect integrations and remove local credentials, but these steps do not recall transmitted data.</p>
+    <h2 id="retention">4. Account deletion, retention, and your choices</h2>
+    <p>You can permanently delete your Hoxi account and associated cloud records directly inside Hoxi Mobile (Me -&gt; Account -&gt; Delete Account) or on the web without reinstalling the app at <a href="/account/delete">/account/delete</a>. Once verified, Hoxi immediately revokes active sessions, gateway keys, synced connection records, and Sign in with Apple grants. Accounts with no paid order history are permanently archived immediately; accounts with historical paid orders complete final archival within 7 business days, retaining only anonymized accounting records required by tax and statutory law.</p>
+    <p>Local files on your own computer, self-hosted GoPanel servers, or data already transmitted to third-party AI providers are governed by your local storage and the respective third party's privacy policy.</p>
   </section>
   <section aria-labelledby="regional">
-    <h2 id="regional">6. Regional rights, international transfers and minors</h2>
-    <p>Depending on your location and applicable law, you may have rights to access, correct, delete or obtain a copy of personal information, withdraw consent, object to or restrict processing, and complain to the competent authority. Contact support to make a request; mandatory rights are not waived by this notice.</p>
-    <p>Configured providers, Hoxi services and their infrastructure may process data outside your region, including transfers between mainland China, Hong Kong, Taiwan, the US and other locations. Actual destinations, recipients and any required notices, separate consents, contracts or other transfer safeguards must be verified before launch. Use of an endpoint is not, by itself, proof of lawful cross-border transfer.</p>
-    <p>Hoxi is an engineering workspace, not a child-directed service. Age eligibility, age-assurance measures and any parental consent process remain subject to operator and local legal review; this draft does not claim a verified minors-protection program. Contact support if you believe a child's data was submitted.</p>
+    <h2 id="regional">5. Regional privacy rights, international transfers, and minors</h2>
+    <p>Depending on your jurisdiction (including GDPR, CCPA/CPRA, Hong Kong PDPO, and PIPL), you may request access, correction, export, restriction, or erasure of your personal data and withdraw consent at any time by contacting <a href="mailto:support@hoxi.ai">support@hoxi.ai</a>. Data may be processed across regions where our infrastructure or your chosen AI providers operate, subject to applicable transfer safeguards.</p>
+    <p>Hoxi is designed for adult and professional developers and is not directed to children under 16 (or the minimum digital consent age in your jurisdiction). Contact support immediately if you believe a minor's data was submitted.</p>
   </section>
   <section aria-labelledby="security">
-    <h2 id="security">7. Security and changes</h2>
-    <p>Local permissions and authorization controls reduce some risks but cannot guarantee security. Review tool approvals, limit access to sensitive repositories and rotate credentials if exposed. Operator security, incident-response and legally required notification procedures must be verified before publication.</p>
-    <p>The final notice should identify its effective date and explain material changes through appropriate website or product notices. Both language drafts are intended to convey the same meaning; no language-precedence rule or governing jurisdiction is selected in this draft.</p>
+    <h2 id="security">6. Security and updates</h2>
+    <p>We apply access controls, TLS encryption in transit, and server-side encryption at rest for synced credentials. Material updates to this policy will be posted on this page and on <a href="/privacy">/privacy</a> with an updated effective date. Both English and Chinese versions carry equal effect.</p>
   </section>
-  <footer><p>Privacy and support: <a href="mailto:support@hoxi.ai">support@hoxi.ai</a> · Fastix Limited</p></footer>
+  <footer><p>Privacy &amp; Support: <a href="mailto:support@hoxi.ai">support@hoxi.ai</a> · Fastix Limited (Hong Kong)</p></footer>
 </main>
 </body>
 </html>

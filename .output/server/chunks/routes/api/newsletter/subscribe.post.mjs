@@ -1,4 +1,4 @@
-import { d as defineEventHandler, an as resolveClientIp, ao as checkIpRateLimit, e as createError, r as readBody, eO as normalizeSubscriberChannel, eP as normalizeSubscriberTopic, c as getRequestLocale, eQ as validateAndNormalizeTarget, aj as subscribeNewsletter } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, an as resolveClientIp, ao as checkIpRateLimit, e as createError, r as readBody, f4 as normalizeSubscriberChannel, f5 as normalizeSubscriberTopic, c as getRequestLocale, f6 as validateAndNormalizeTarget, aj as subscribeNewsletter } from '../../../nitro/nitro.mjs';
 import 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

@@ -1,4 +1,4 @@
-import { d as defineEventHandler, eH as applyMcpPublicCors, eI as resolveMcpServerOrigin, aP as getUserSession, eJ as setResponseStatus, eK as setResponseHeader, ex as getRequestHeader, e as createError, r as readBody, eL as getActiveThemeName, eM as dispatchMcpJsonRpcRequest, eN as buildMcpWwwAuthenticateHeader } from '../../nitro/nitro.mjs';
+import { d as defineEventHandler, e_ as applyMcpPublicCors, e$ as resolveMcpServerOrigin, aP as getUserSession, f0 as setResponseStatus, eK as setResponseHeader, eQ as getRequestHeader, e as createError, r as readBody, f1 as getActiveThemeName, f2 as dispatchMcpJsonRpcRequest, f3 as buildMcpWwwAuthenticateHeader } from '../../nitro/nitro.mjs';
 import 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

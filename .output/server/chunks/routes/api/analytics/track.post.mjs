@@ -1,4 +1,4 @@
-import { d as defineEventHandler, c as getRequestLocale, r as readBody, e as createError, dG as isTrackableVisitorPath, dH as isBotRequest, an as resolveClientIp, ao as checkIpRateLimit, aP as getUserSession, dI as getCookie, dJ as VISITOR_ID_PATTERN, dK as verifyVisitorTicket, dL as trackVisitorEvent, dM as VISITOR_ID_COOKIE, dN as VISITOR_SIG_COOKIE, d0 as getHeader, E as getRequestURL } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, c as getRequestLocale, r as readBody, e as createError, dN as isTrackableVisitorPath, dO as isBotRequest, an as resolveClientIp, ao as checkIpRateLimit, aP as getUserSession, dP as getCookie, dQ as VISITOR_ID_PATTERN, dR as verifyVisitorTicket, dS as trackVisitorEvent, dT as VISITOR_ID_COOKIE, dU as VISITOR_SIG_COOKIE, d7 as getHeader, E as getRequestURL } from '../../../nitro/nitro.mjs';
 import 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

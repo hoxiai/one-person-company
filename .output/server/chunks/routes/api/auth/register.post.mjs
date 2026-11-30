@@ -1,4 +1,4 @@
-import { d as defineEventHandler, ea as validateLoginAuthorization, aU as requireTrustedRequestOrigin, c as getRequestLocale, an as resolveClientIp, ao as checkIpRateLimit, e as createError, r as readBody, ek as mergePromoTracking, el as capturePromoTracking, em as readPromoTracking, dq as PASSWORD_MIN_LENGTH, ds as validateEmail, dV as validateUsername, dW as getUsernameErrorMessage, b as db, w as users, dr as isUserStatusArchived, l as hashPassword, cw as isUniqueViolation, aV as ensurePromoMember, en as bindInviteRelation, eo as requestPromoAgentJoin, aK as emitEvent, ep as promoAgentRelations, W as promoInviteRelations, bk as promoMembers, ee as issueLoginSession, dL as trackVisitorEvent, ef as ensureVisitorId, dl as userTokens, dv as EMAIL_VERIFY_TOKEN_NAME, ak as getLocalizedSettingValue, F as sendEmail, eq as ACCOUNT_ARCHIVED_CODE } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, eh as validateLoginAuthorization, aU as requireTrustedRequestOrigin, c as getRequestLocale, er as getExactRequestLocale, an as resolveClientIp, ao as checkIpRateLimit, e as createError, r as readBody, es as mergePromoTracking, et as capturePromoTracking, eu as readPromoTracking, dx as PASSWORD_MIN_LENGTH, dz as validateEmail, e0 as validateUsername, e1 as getUsernameErrorMessage, ev as isSmsAuthEnabled, cx as validateCnPhone, cy as getPhoneErrorMessage, b as db, w as users, dy as isUserStatusArchived, ew as verifySmsOtpCode, l as hashPassword, cD as isUniqueViolation, aV as ensurePromoMember, ex as bindInviteRelation, ey as requestPromoAgentJoin, aK as emitEvent, ez as promoAgentRelations, W as promoInviteRelations, bk as promoMembers, el as issueLoginSession, dS as trackVisitorEvent, em as ensureVisitorId, dt as userTokens, dC as EMAIL_VERIFY_TOKEN_NAME, ak as getLocalizedSettingValue, F as sendEmail, eA as ACCOUNT_ARCHIVED_CODE } from '../../../nitro/nitro.mjs';
 import { eq } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
@@ -39,6 +39,7 @@ const register_post = defineEventHandler(async (event) => {
   await validateLoginAuthorization(event);
   const siteUrl = requireTrustedRequestOrigin(event);
   const locale = getRequestLocale(event);
+  const exactLocale = getExactRequestLocale(event);
   const messages = locale === "zh" ? {
     tooManyRequests: "\u6CE8\u518C\u8BF7\u6C42\u8FC7\u4E8E\u9891\u7E41\uFF0C\u8BF7\u7A0D\u540E\u518D\u8BD5",
     emailPasswordRequired: "\u90AE\u7BB1\u548C\u5BC6\u7801\u4E0D\u80FD\u4E3A\u7A7A",
@@ -63,7 +64,7 @@ const register_post = defineEventHandler(async (event) => {
     });
   }
   const body = await readBody(event);
-  const { email: rawEmail, password, nickname, username: rawUsername, inviteCode } = body;
+  const { email: rawEmail, password, nickname, username: rawUsername, phone: rawPhone, smsCode: rawSmsCode, inviteCode } = body;
   const promoTracking = mergePromoTracking(
     readPromoTracking(event),
     await capturePromoTracking(event)
@@ -100,6 +101,33 @@ const register_post = defineEventHandler(async (event) => {
     }
     normalizedUsername = usernameValidation.normalizedUsername;
   }
+  let normalizedPhone = null;
+  let phoneVerifiedAt = null;
+  const hasPhoneInput = rawPhone !== void 0 && rawPhone !== null && String(rawPhone).trim() !== "";
+  const hasSmsCodeInput = rawSmsCode !== void 0 && rawSmsCode !== null && String(rawSmsCode).trim() !== "";
+  if (hasPhoneInput || hasSmsCodeInput) {
+    if (!await isSmsAuthEnabled()) {
+      throw createError({
+        statusCode: 503,
+        message: locale === "zh" ? "\u77ED\u4FE1\u9A8C\u8BC1\u670D\u52A1\u6682\u672A\u5F00\u542F" : "SMS verification service is not enabled"
+      });
+    }
+    const phoneCheck = validateCnPhone(rawPhone);
+    if (!phoneCheck.valid || !phoneCheck.normalizedPhone) {
+      throw createError({
+        statusCode: 400,
+        message: getPhoneErrorMessage(phoneCheck.errorKey, locale)
+      });
+    }
+    const cleanSmsCode = String(rawSmsCode || "").trim();
+    if (!/^\d{6}$/.test(cleanSmsCode)) {
+      throw createError({
+        statusCode: 400,
+        message: locale === "zh" ? "\u8BF7\u8F93\u5165 6 \u4F4D\u77ED\u4FE1\u9A8C\u8BC1\u7801" : "Please enter the 6-digit SMS code"
+      });
+    }
+    normalizedPhone = phoneCheck.normalizedPhone;
+  }
   const existingUser = await db.select().from(users).where(eq(users.email, email)).limit(1);
   if (existingUser.length > 0) {
     if (isUserStatusArchived(existingUser[0].status)) {
@@ -124,12 +152,37 @@ const register_post = defineEventHandler(async (event) => {
       });
     }
   }
+  if (normalizedPhone) {
+    const existingByPhone = await db.select({ id: users.id, status: users.status }).from(users).where(eq(users.phone, normalizedPhone)).limit(1);
+    if (existingByPhone[0]) {
+      if (isUserStatusArchived(existingByPhone[0].status)) {
+        throw createError({
+          statusCode: 403,
+          statusMessage: ACCOUNT_ARCHIVED_CODE,
+          message: locale === "zh" ? "\u8BE5\u624B\u673A\u53F7\u5173\u8054\u7684\u8D26\u53F7\u5DF2\u6CE8\u9500\u5C01\u5B58\uFF0C\u4E0D\u53EF\u91CD\u65B0\u6CE8\u518C" : "This phone number belongs to a permanently archived account and cannot be re-registered",
+          data: { code: ACCOUNT_ARCHIVED_CODE }
+        });
+      }
+      throw createError({
+        statusCode: 409,
+        message: getPhoneErrorMessage("phone_taken", locale)
+      });
+    }
+    const smsVerify = verifySmsOtpCode(normalizedPhone, "register", String(rawSmsCode || "").trim());
+    if (!smsVerify.ok) {
+      const smsErrMsg = smsVerify.reason === "too_many_attempts" ? locale === "zh" ? "\u77ED\u4FE1\u9A8C\u8BC1\u7801\u9519\u8BEF\u6B21\u6570\u8FC7\u591A\uFF0C\u8BF7\u91CD\u65B0\u83B7\u53D6" : "Too many invalid SMS attempts. Please request a new code." : smsVerify.reason === "expired" ? locale === "zh" ? "\u77ED\u4FE1\u9A8C\u8BC1\u7801\u5DF2\u8FC7\u671F\uFF0C\u8BF7\u91CD\u65B0\u83B7\u53D6" : "SMS verification code expired. Please request a new one." : locale === "zh" ? "\u77ED\u4FE1\u9A8C\u8BC1\u7801\u4E0D\u6B63\u786E" : "Invalid SMS verification code";
+      throw createError({ statusCode: 400, message: smsErrMsg });
+    }
+    phoneVerifiedAt = /* @__PURE__ */ new Date();
+  }
   const passwordHash = await hashPassword(password);
   let newUser;
   try {
     newUser = await db.insert(users).values({
       email,
       username: normalizedUsername,
+      phone: normalizedPhone,
+      phoneVerifiedAt,
       passwordHash,
       nickname: nickname || normalizedUsername || email.split("@")[0]
     }).returning();
@@ -141,6 +194,15 @@ const register_post = defineEventHandler(async (event) => {
           throw createError({
             statusCode: 409,
             message: getUsernameErrorMessage("username_taken", locale)
+          });
+        }
+      }
+      if (normalizedPhone) {
+        const takenByPhone = await db.select({ id: users.id }).from(users).where(eq(users.phone, normalizedPhone)).limit(1);
+        if (takenByPhone.length > 0) {
+          throw createError({
+            statusCode: 409,
+            message: getPhoneErrorMessage("phone_taken", locale)
           });
         }
       }
@@ -178,7 +240,11 @@ const register_post = defineEventHandler(async (event) => {
       userId: user.id,
       email: user.email,
       nickname: user.nickname,
-      inviteCode
+      phone: user.phone || null,
+      phoneVerified: Boolean(user.phoneVerifiedAt),
+      inviteCode,
+      ip: clientIp,
+      locale: exactLocale
     });
   } catch (err) {
     console.error("[Register] user.registered sync rule failed, rolling back user:", err);
@@ -210,7 +276,7 @@ const register_post = defineEventHandler(async (event) => {
     name: EMAIL_VERIFY_TOKEN_NAME,
     expiresAt: new Date(verifyExpiresAt * 1e3)
   });
-  const verifyLink = `${siteUrl}/api/auth/verify-email?token=${verifyToken}&lang=${locale}`;
+  const verifyLink = `${siteUrl}/api/auth/verify-email?token=${verifyToken}&lang=${exactLocale}`;
   const siteName = await getLocalizedSettingValue("site_name", locale, "APay");
   const emailPromise = sendEmail({
     to: user.email,
@@ -233,9 +299,12 @@ const register_post = defineEventHandler(async (event) => {
       id: user.id,
       email: user.email,
       username: user.username || null,
+      phone: user.phone || null,
       nickname: user.nickname,
       emailVerified: false,
-      emailVerifiedAt: null
+      emailVerifiedAt: null,
+      phoneVerified: Boolean(user.phoneVerifiedAt),
+      phoneVerifiedAt: user.phoneVerifiedAt || null
     }
   };
 });

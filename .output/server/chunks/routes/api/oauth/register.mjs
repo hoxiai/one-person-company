@@ -1,4 +1,4 @@
-import { d as defineEventHandler, eH as applyMcpPublicCors, e as createError, an as resolveClientIp, ao as checkIpRateLimit, r as readBody, e_ as registerDynamicMcpClient, eJ as setResponseStatus } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, e_ as applyMcpPublicCors, e as createError, an as resolveClientIp, ao as checkIpRateLimit, r as readBody, fg as registerDynamicMcpClient, f0 as setResponseStatus } from '../../../nitro/nitro.mjs';
 import 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

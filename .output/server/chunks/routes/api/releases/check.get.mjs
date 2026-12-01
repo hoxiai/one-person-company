@@ -45,7 +45,7 @@ const check_get = defineEventHandler(async (event) => {
   const appKey = normalizeAppKey(query.app || query.appKey || query.scope || "default", "default");
   const channel = normalizeReleaseChannel(query.channel);
   const lang = normalizeReleaseLang(
-    typeof query.lang === "string" ? query.lang : typeof query.locale === "string" ? query.locale : "zh"
+    typeof query.lang === "string" ? query.lang : typeof query.locale === "string" ? query.locale : "en"
   );
   const currentVersion = typeof query.version === "string" ? query.version.trim() : typeof query.currentVersion === "string" ? query.currentVersion.trim() : null;
   const pkg = typeof query.package === "string" ? query.package.trim() : null;

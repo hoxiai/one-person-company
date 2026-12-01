@@ -40,7 +40,7 @@ const appcastHandler = defineEventHandler(async (event) => {
   const appKey = normalizeAppKey(query.app || query.appKey || query.scope || "default", "default");
   const channel = normalizeReleaseChannel(query.channel);
   const lang = normalizeReleaseLang(
-    typeof query.lang === "string" ? query.lang : typeof query.locale === "string" ? query.locale : "zh"
+    typeof query.lang === "string" ? query.lang : typeof query.locale === "string" ? query.locale : "en"
   );
   const pkg = typeof query.package === "string" ? query.package.trim() : null;
   const platform = typeof query.platform === "string" ? query.platform.trim() : typeof query.os === "string" ? query.os.trim() : null;

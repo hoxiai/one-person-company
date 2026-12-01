@@ -1,4 +1,4 @@
-import { d as defineEventHandler, eg as useRuntimeConfig, d7 as getHeader, e as createError, L as runAutoCommentSync } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, eh as useRuntimeConfig, d7 as getHeader, e as createError, L as runAutoCommentSync } from '../../../nitro/nitro.mjs';
 import 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

@@ -1,4 +1,4 @@
-import { fU as defineCachedEventHandler, g as getQuery, fV as resolvePostRequestLocaleHint, b9 as posts, fW as resolvePostLocaleContext, b as db, bf as postCategories, fX as localizePostCategory } from '../../nitro/nitro.mjs';
+import { fU as defineCachedEventHandler, g as getQuery, fV as resolvePostRequestLocaleHint, b9 as posts, fW as resolvePostLocaleContext, b as db, bf as postCategories, fX as localizePostCategory, fY as localizePostRecord } from '../../nitro/nitro.mjs';
 import { eq, or, isNull, like, and, count, desc, asc, inArray } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
@@ -116,18 +116,21 @@ const index_get = defineCachedEventHandler(async (event) => {
     selectFields.content = posts.content;
   }
   const result = await db.select(selectFields).from(posts).where(whereClause).orderBy(orderClause).limit(pageSize).offset(offset);
+  const effectiveLocale = (localeContext == null ? void 0 : localeContext.locale) || ((_e = await resolvePostLocaleContext(event, query.locale)) == null ? void 0 : _e.locale) || "en";
   const categoryIds = Array.from(new Set(result.map((row) => row.categoryId).filter((id) => typeof id === "number")));
   let categoryMap = /* @__PURE__ */ new Map();
   if (categoryIds.length) {
-    const locale = (localeContext == null ? void 0 : localeContext.locale) || ((_e = await resolvePostLocaleContext(event)) == null ? void 0 : _e.locale) || "en";
     const rows = await db.select().from(postCategories).where(inArray(postCategories.id, categoryIds));
-    categoryMap = new Map(rows.map((row) => [row.id, localizePostCategory(row, locale)]));
+    categoryMap = new Map(rows.map((row) => [row.id, localizePostCategory(row, effectiveLocale)]));
   }
   return {
-    data: result.map((row) => ({
-      ...row,
-      category: row.categoryId != null ? categoryMap.get(row.categoryId) || null : null
-    })),
+    data: result.map((row) => {
+      const localizedRow = localizePostRecord(row, effectiveLocale, { includeContent });
+      return {
+        ...localizedRow,
+        category: row.categoryId != null ? categoryMap.get(row.categoryId) || null : null
+      };
+    }),
     total,
     page,
     pageSize

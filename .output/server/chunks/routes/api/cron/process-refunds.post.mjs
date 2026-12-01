@@ -1,4 +1,4 @@
-import { d as defineEventHandler, eg as useRuntimeConfig, d7 as getHeader, e as createError, eR as sweepRefunds } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, eh as useRuntimeConfig, d7 as getHeader, e as createError, eR as sweepRefunds } from '../../../nitro/nitro.mjs';
 import { timingSafeEqual } from 'node:crypto';
 import 'drizzle-orm';
 import 'node:http2';

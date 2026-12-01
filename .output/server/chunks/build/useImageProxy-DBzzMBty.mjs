@@ -1,4 +1,4 @@
-import { hy as themeImageProxyDirectHostIncludes } from '../nitro/nitro.mjs';
+import { hz as themeImageProxyDirectHostIncludes } from '../nitro/nitro.mjs';
 
 const PROXY_ENDPOINT = "/api/proxy/image";
 const PROXIED_IMAGE_HOSTS = [

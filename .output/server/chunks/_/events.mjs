@@ -1,4 +1,4 @@
-import { b as db, gR as purgeHoxiUserOwnedData, gS as createDrizzleAccountDeletionStore, gT as ensureHoxiWorkMcpToolsRegistered, gU as ensureRewardOutboxWorkerStarted, gV as startAaDailySyncWorker, gW as startProjectDailySyncWorker, gX as stopRewardOutboxWorker, gY as stopAaDailySyncWorker, gZ as stopProjectDailySyncWorker } from '../nitro/nitro.mjs';
+import { b as db, gS as purgeHoxiUserOwnedData, gT as createDrizzleAccountDeletionStore, gU as ensureHoxiWorkMcpToolsRegistered, gV as ensureRewardOutboxWorkerStarted, gW as startAaDailySyncWorker, gX as startProjectDailySyncWorker, gY as stopRewardOutboxWorker, gZ as stopAaDailySyncWorker, g_ as stopProjectDailySyncWorker } from '../nitro/nitro.mjs';
 import 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

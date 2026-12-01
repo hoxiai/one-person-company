@@ -1,4 +1,4 @@
-import { d as defineEventHandler, c as getRequestLocale, eg as useRuntimeConfig, d7 as getHeader, e6 as logger, e as createError, P as getConfiguredTimezone, a9 as resolveRollupSiteHost, S as getRequestHost, eU as runVisitorRollupMaintenance } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, c as getRequestLocale, eh as useRuntimeConfig, d7 as getHeader, e7 as logger, e as createError, P as getConfiguredTimezone, a9 as resolveRollupSiteHost, S as getRequestHost, eU as runVisitorRollupMaintenance } from '../../../nitro/nitro.mjs';
 import 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

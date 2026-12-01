@@ -93,21 +93,26 @@ const detail_get = defineEventHandler(async (event) => {
     const registeredUserRows = !isAnonymous ? await db.select({
       id: users.id,
       email: users.email,
+      phone: users.phone,
+      phoneVerifiedAt: users.phoneVerifiedAt,
       nickname: users.nickname,
       avatarUrl: users.avatarUrl,
       createdAt: users.createdAt,
       status: users.status
     }).from(users).where(eq(sql`lower(trim(${users.email}))`, normalizedEmail)).limit(1) : [];
+    const registeredUser = registeredUserRows[0] || null;
     const responseOrders = typedOrderRows.map(({ metaData: _metaData, ...order }) => order);
     return {
       identity: {
         email: isAnonymous ? null : email,
+        phone: (registeredUser == null ? void 0 : registeredUser.phone) || null,
+        phoneVerifiedAt: (registeredUser == null ? void 0 : registeredUser.phoneVerifiedAt) || null,
         visitorId: attributionVisitorId || null,
         isAnonymous
       },
       stats,
       profile: profileRows[0] || null,
-      registeredUser: registeredUserRows[0] || null,
+      registeredUser,
       orders: responseOrders
     };
   } catch (error) {

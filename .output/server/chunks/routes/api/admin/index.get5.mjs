@@ -1,4 +1,4 @@
-import { d as defineEventHandler, c as getRequestLocale, g as getQuery, M as orders, b as db, t as toIsoTimestamp, N as aggregateOrderAccountingTotals, e as createError } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, c as getRequestLocale, g as getQuery, M as orders, w as users, b as db, t as toIsoTimestamp, N as aggregateOrderAccountingTotals, e as createError } from '../../../nitro/nitro.mjs';
 import { sql, inArray, and, or, isNull, eq } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
@@ -47,7 +47,12 @@ const index_get = defineEventHandler(async (event) => {
     const normalizedEmailExpr = sql`lower(trim(${orders.contactEmail}))`;
     let namedWhere = sql`${orders.contactEmail} IS NOT NULL AND trim(${orders.contactEmail}) != '' AND ${orders.payStatus} != 'deleted' AND ${orders.status} != 'deleted'`;
     if (search) {
-      namedWhere = sql`${orders.contactEmail} IS NOT NULL AND trim(${orders.contactEmail}) != '' AND ${orders.payStatus} != 'deleted' AND ${orders.status} != 'deleted' AND (${normalizedEmailExpr} LIKE ${searchPattern} OR lower(coalesce(${orders.visitorId}, '')) LIKE ${searchPattern})`;
+      const userPhoneMatchSql = sql`EXISTS (
+        SELECT 1 FROM ${users}
+        WHERE lower(trim(${users.email})) = ${normalizedEmailExpr}
+          AND lower(coalesce(${users.phone}, '')) LIKE ${searchPattern}
+      )`;
+      namedWhere = sql`${orders.contactEmail} IS NOT NULL AND trim(${orders.contactEmail}) != '' AND ${orders.payStatus} != 'deleted' AND ${orders.status} != 'deleted' AND (${normalizedEmailExpr} LIKE ${searchPattern} OR lower(coalesce(${orders.visitorId}, '')) LIKE ${searchPattern} OR ${userPhoneMatchSql})`;
     }
     const namedGroups = await db.select({
       email: normalizedEmailExpr,
@@ -89,17 +94,33 @@ const index_get = defineEventHandler(async (event) => {
         inArray(orders.visitorId, anonymousVisitorIds)
       ));
     }
-    const paidOrderRows = identityConditions.length ? await db.select({
-      email: orders.contactEmail,
-      visitorId: orders.visitorId,
-      amount: orders.amount,
-      currency: orders.currency,
-      metaData: orders.metaData
-    }).from(orders).where(and(
-      eq(orders.payStatus, "paid"),
-      sql`${orders.status} != 'deleted'`,
-      or(...identityConditions)
-    )) : [];
+    const [paidOrderRows, matchedUsers] = await Promise.all([
+      identityConditions.length ? db.select({
+        email: orders.contactEmail,
+        visitorId: orders.visitorId,
+        amount: orders.amount,
+        currency: orders.currency,
+        metaData: orders.metaData
+      }).from(orders).where(and(
+        eq(orders.payStatus, "paid"),
+        sql`${orders.status} != 'deleted'`,
+        or(...identityConditions)
+      )) : Promise.resolve([]),
+      namedEmails.length ? db.select({
+        email: sql`lower(trim(${users.email}))`,
+        phone: users.phone,
+        phoneVerifiedAt: users.phoneVerifiedAt
+      }).from(users).where(inArray(sql`lower(trim(${users.email}))`, namedEmails)) : Promise.resolve([])
+    ]);
+    const userPhoneByEmail = /* @__PURE__ */ new Map();
+    for (const userRow of matchedUsers) {
+      const emailKey = String(userRow.email || "").trim().toLowerCase();
+      if (!emailKey) continue;
+      userPhoneByEmail.set(emailKey, {
+        phone: userRow.phone || null,
+        phoneVerifiedAt: toIsoTimestamp(userRow.phoneVerifiedAt) || null
+      });
+    }
     const totalsByIdentity = /* @__PURE__ */ new Map();
     for (const group of paginatedGroups) {
       const email = String(group.email || "").trim().toLowerCase();
@@ -112,8 +133,11 @@ const index_get = defineEventHandler(async (event) => {
       const email = String(group.email || "").trim().toLowerCase();
       const key = group.isAnonymous ? `visitor:${group.visitorId}` : `email:${email}`;
       const totalSpentByCurrency = totalsByIdentity.get(key) || [];
+      const userContact = group.isAnonymous ? null : userPhoneByEmail.get(email) || null;
       return {
         email: group.email,
+        phone: (userContact == null ? void 0 : userContact.phone) || null,
+        phoneVerifiedAt: (userContact == null ? void 0 : userContact.phoneVerifiedAt) || null,
         visitorId: group.visitorId,
         totalOrders: group.totalOrders,
         firstOrderAt: group.firstOrderAt,

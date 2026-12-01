@@ -1,4 +1,4 @@
-import { d as defineEventHandler, c as getRequestLocale, g as getQuery, w as users, M as orders, d4 as userWallets, b as db, dv as accountDeletionRequests, dJ as getTopupRules, N as aggregateOrderAccountingTotals, dK as compareCurrencySpendTotals, e as createError, dL as normalizeAccountingCurrency, x as settings, a4 as getCurrencyTotal } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, c as getRequestLocale, g as getQuery, w as users, M as orders, d4 as userWallets, b as db, dv as accountDeletionRequests, dK as getTopupRules, N as aggregateOrderAccountingTotals, dL as compareCurrencySpendTotals, e as createError, dM as normalizeAccountingCurrency, x as settings, a4 as getCurrencyTotal } from '../../../nitro/nitro.mjs';
 import { sql, or, like, eq, isNotNull, isNull, and, count, desc, asc, inArray } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
@@ -96,11 +96,13 @@ function formatUserResponseRow(user, metrics, pendingDeletionRequestId = null) {
     id: user.id,
     username: user.username,
     email: user.email,
+    phone: user.phone || null,
     nickname: user.nickname,
     createdAt: user.createdAt,
     status: user.status,
     lastLoginAt: user.lastLoginAt,
     emailVerifiedAt: user.emailVerifiedAt,
+    phoneVerifiedAt: user.phoneVerifiedAt || null,
     pendingDeletionRequestId,
     cashBalance,
     grantBalance,
@@ -129,6 +131,7 @@ const index_get = defineEventHandler(async (event) => {
   const likePattern = keyword ? `%${keyword.toLowerCase()}%` : "";
   const emailLower = sql`lower(${users.email})`;
   const nicknameLower = sql`lower(coalesce(${users.nickname}, ''))`;
+  const phoneLower = sql`lower(coalesce(${users.phone}, ''))`;
   const idLower = sql`lower(cast(${users.id} as text))`;
   const userHasPaidSpendSql = sql`exists (
     select 1 from ${orders}
@@ -142,6 +145,7 @@ const index_get = defineEventHandler(async (event) => {
     conditions.push(or(
       like(emailLower, likePattern),
       like(nicknameLower, likePattern),
+      like(phoneLower, likePattern),
       like(idLower, likePattern)
     ));
   }
@@ -240,21 +244,25 @@ const index_get = defineEventHandler(async (event) => {
         id: users.id,
         username: users.email,
         email: users.email,
+        phone: users.phone,
         nickname: users.nickname,
         createdAt: users.createdAt,
         status: users.status,
         lastLoginAt: users.lastLoginAt,
         emailVerifiedAt: users.emailVerifiedAt,
+        phoneVerifiedAt: users.phoneVerifiedAt,
         cashBalance: cashSumExpr,
         grantBalance: grantSumExpr
       }).from(users).leftJoin(userWallets, eq(userWallets.userId, users.id)).where(whereClause).groupBy(
         users.id,
         users.email,
+        users.phone,
         users.nickname,
         users.createdAt,
         users.status,
         users.lastLoginAt,
-        users.emailVerifiedAt
+        users.emailVerifiedAt,
+        users.phoneVerifiedAt
       ).orderBy(...orderByClauses).limit(pageSize).offset(offset) : [];
       const userIds = paginatedUsers.map((u) => u.id);
       const orderRows = userIds.length > 0 ? await db.select({
@@ -352,21 +360,25 @@ const index_get = defineEventHandler(async (event) => {
         id: users.id,
         username: users.email,
         email: users.email,
+        phone: users.phone,
         nickname: users.nickname,
         createdAt: users.createdAt,
         status: users.status,
         lastLoginAt: users.lastLoginAt,
         emailVerifiedAt: users.emailVerifiedAt,
+        phoneVerifiedAt: users.phoneVerifiedAt,
         cashBalance: cashSumExpr,
         grantBalance: grantSumExpr
       }).from(users).leftJoin(userWallets, eq(userWallets.userId, users.id)).where(inArray(users.id, sortedIds)).groupBy(
         users.id,
         users.email,
+        users.phone,
         users.nickname,
         users.createdAt,
         users.status,
         users.lastLoginAt,
-        users.emailVerifiedAt
+        users.emailVerifiedAt,
+        users.phoneVerifiedAt
       ),
       db.select({
         userId: orders.userId,

@@ -1,4 +1,4 @@
-import { d as defineEventHandler, eg as useRuntimeConfig, d7 as getHeader, e as createError, g as getQuery, eS as generateRenewalInvoices, eT as RENEWAL_LEAD_DAYS } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, eh as useRuntimeConfig, d7 as getHeader, e as createError, g as getQuery, eS as generateRenewalInvoices, eT as RENEWAL_LEAD_DAYS } from '../../../nitro/nitro.mjs';
 import 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

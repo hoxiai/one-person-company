@@ -1,7 +1,7 @@
 import { a as useToast, H as _sfc_main$q, k as _sfc_main$F, h as _sfc_main$E, d as _sfc_main$X, g as _sfc_main$D, p as _sfc_main$u, j as _sfc_main$10, _ as _sfc_main$R, f as _sfc_main$L } from './server.mjs';
 import { defineComponent, ref, computed, mergeProps, withCtx, createVNode, createTextVNode, openBlock, createBlock, Fragment, renderList, toDisplayString, createCommentVNode, useSSRContext } from 'vue';
 import { ssrRenderComponent, ssrRenderList, ssrInterpolate, ssrRenderClass } from 'vue/server-renderer';
-import { ce as normalizeGeoKeySpecs, cf as normalizeGeoFaqs, cg as normalizeGeoRelatedLinks, ch as evaluateGeoSeoReadiness, hx as renderMarkdownDocument } from '../nitro/nitro.mjs';
+import { ce as normalizeGeoKeySpecs, cf as normalizeGeoFaqs, cg as normalizeGeoRelatedLinks, ch as evaluateGeoSeoReadiness, hy as renderMarkdownDocument } from '../nitro/nitro.mjs';
 
 const _sfc_main$1 = /* @__PURE__ */ defineComponent({
   __name: "GeoCitationFieldsCard",

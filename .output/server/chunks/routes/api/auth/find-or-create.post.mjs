@@ -1,4 +1,4 @@
-import { d as defineEventHandler, c as getRequestLocale, an as resolveClientIp, ao as checkIpRateLimit, e as createError, r as readBody, dz as validateEmail, b as db, w as users, e2 as isUserStatusActive, e3 as createAccountUnavailableError, l as hashPassword, aK as emitEvent, e4 as getIntegrationToken, x as settings } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, c as getRequestLocale, an as resolveClientIp, ao as checkIpRateLimit, e as createError, r as readBody, dz as validateEmail, b as db, w as users, e3 as isUserStatusActive, e4 as createAccountUnavailableError, l as hashPassword, aK as emitEvent, e5 as getIntegrationToken, x as settings } from '../../../nitro/nitro.mjs';
 import { timingSafeEqual } from 'node:crypto';
 import { eq, like } from 'drizzle-orm';
 import 'node:http2';

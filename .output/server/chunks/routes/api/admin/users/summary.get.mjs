@@ -1,4 +1,4 @@
-import { d as defineEventHandler, c as getRequestLocale, g as getQuery, w as users, M as orders, d4 as userWallets, dJ as getTopupRules, b as db, dt as userTokens, dM as activeApiTokenConditions, N as aggregateOrderAccountingTotals, a4 as getCurrencyTotal, e as createError, dL as normalizeAccountingCurrency, x as settings } from '../../../../nitro/nitro.mjs';
+import { d as defineEventHandler, c as getRequestLocale, g as getQuery, w as users, M as orders, d4 as userWallets, dK as getTopupRules, b as db, dt as userTokens, dN as activeApiTokenConditions, N as aggregateOrderAccountingTotals, a4 as getCurrencyTotal, e as createError, dM as normalizeAccountingCurrency, x as settings } from '../../../../nitro/nitro.mjs';
 import { sql, or, like, isNotNull, isNull, and, count, inArray, eq } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
@@ -62,6 +62,7 @@ const summary_get = defineEventHandler(async (event) => {
     const likePattern = keyword ? `%${keyword.toLowerCase()}%` : "";
     const emailLower = sql`lower(${users.email})`;
     const nicknameLower = sql`lower(coalesce(${users.nickname}, ''))`;
+    const phoneLower = sql`lower(coalesce(${users.phone}, ''))`;
     const idLower = sql`lower(cast(${users.id} as text))`;
     const userHasPaidSpendSql = sql`exists (
       select 1 from ${orders}
@@ -79,6 +80,7 @@ const summary_get = defineEventHandler(async (event) => {
       conditions.push(or(
         like(emailLower, likePattern),
         like(nicknameLower, likePattern),
+        like(phoneLower, likePattern),
         like(idLower, likePattern)
       ));
     }

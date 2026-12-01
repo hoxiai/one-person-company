@@ -1,4 +1,4 @@
-import { d as defineEventHandler, aU as requireTrustedRequestOrigin, c as getRequestLocale, ep as requireUserSession, e as createError, b as db, w as users, e2 as isUserStatusActive, e3 as createAccountUnavailableError, eB as getEmailVerifySendCooldown, dB as revokeEmailVerifyTokens, eC as issueEmailVerification, eD as EMAIL_VERIFY_SEND_COOLDOWN_SECONDS } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, aU as requireTrustedRequestOrigin, c as getRequestLocale, dC as getExactRequestLocale, eq as requireUserSession, e as createError, b as db, w as users, e3 as isUserStatusActive, e4 as createAccountUnavailableError, eB as getEmailVerifySendCooldown, dB as revokeEmailVerifyTokens, eC as issueEmailVerification, eD as EMAIL_VERIFY_SEND_COOLDOWN_SECONDS } from '../../../nitro/nitro.mjs';
 import { eq } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
@@ -39,6 +39,7 @@ const resendVerification_post = defineEventHandler(async (event) => {
   var _a;
   const siteUrl = requireTrustedRequestOrigin(event);
   const locale = getRequestLocale(event);
+  const exactLocale = getExactRequestLocale(event);
   const messages = locale === "zh" ? {
     unauthorized: "\u8BF7\u5148\u767B\u5F55\u540E\u518D\u53D1\u9001\u9A8C\u8BC1\u90AE\u4EF6",
     userNotFound: "\u672A\u627E\u5230\u5F53\u524D\u767B\u5F55\u8D26\u53F7",
@@ -92,6 +93,7 @@ const resendVerification_post = defineEventHandler(async (event) => {
   await issueEmailVerification({
     event,
     locale,
+    exactLocale,
     siteUrl,
     user: userRecord
   });

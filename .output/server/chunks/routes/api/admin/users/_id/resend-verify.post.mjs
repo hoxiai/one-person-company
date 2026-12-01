@@ -1,4 +1,4 @@
-import { d as defineEventHandler, aU as requireTrustedRequestOrigin, c as getRequestLocale, f as getRouterParam, e as createError, b as db, w as users, dt as userTokens, dC as EMAIL_VERIFY_TOKEN_NAME, ak as getLocalizedSettingValue, F as sendEmail } from '../../../../../nitro/nitro.mjs';
+import { d as defineEventHandler, aU as requireTrustedRequestOrigin, c as getRequestLocale, dC as getExactRequestLocale, f as getRouterParam, e as createError, b as db, w as users, dt as userTokens, dD as EMAIL_VERIFY_TOKEN_NAME, ak as getLocalizedSettingValue, F as sendEmail } from '../../../../../nitro/nitro.mjs';
 import { eq } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
@@ -38,6 +38,7 @@ import 'node:child_process';
 const resendVerify_post = defineEventHandler(async (event) => {
   const siteUrl = requireTrustedRequestOrigin(event);
   const locale = getRequestLocale(event);
+  const exactLocale = getExactRequestLocale(event);
   const id = getRouterParam(event, "id");
   if (!id) {
     throw createError({ statusCode: 400, message: locale === "zh" ? "\u7528\u6237 ID \u4E0D\u80FD\u4E3A\u7A7A" : "User ID is required" });
@@ -57,7 +58,7 @@ const resendVerify_post = defineEventHandler(async (event) => {
     expiresAt: new Date(verifyExpiresAt * 1e3),
     createdAt: /* @__PURE__ */ new Date()
   });
-  const verifyLink = `${siteUrl}/api/auth/verify-email?token=${verifyToken}`;
+  const verifyLink = `${siteUrl}/api/auth/verify-email?token=${verifyToken}&lang=${exactLocale}`;
   const siteName = await getLocalizedSettingValue("site_name", locale, "APay");
   const emailPromise = sendEmail({
     to: user.email,

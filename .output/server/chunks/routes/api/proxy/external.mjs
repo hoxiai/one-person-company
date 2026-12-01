@@ -1,4 +1,4 @@
-import { d as defineEventHandler, fY as proxyExternalRequest } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, fZ as proxyExternalRequest } from '../../../nitro/nitro.mjs';
 import 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

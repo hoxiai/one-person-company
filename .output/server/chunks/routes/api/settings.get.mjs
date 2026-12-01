@@ -1,4 +1,4 @@
-import { d as defineEventHandler, g8 as readPublicSettingRows } from '../../nitro/nitro.mjs';
+import { d as defineEventHandler, g9 as readPublicSettingRows } from '../../nitro/nitro.mjs';
 import 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

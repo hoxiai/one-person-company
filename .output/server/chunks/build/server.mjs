@@ -1,6 +1,6 @@
 import process from 'node:process';globalThis._importMeta_=globalThis._importMeta_||{url:"file:///_entry.js",env:process.env};import * as vue from 'vue';
-import { computed, useSlots, useId as useId$1, useAttrs, unref, mergeProps, withCtx, openBlock, createBlock, createVNode, resolveDynamicComponent, renderSlot, createTextVNode, toDisplayString as toDisplayString$1, createCommentVNode, hasInjectionContext, inject, getCurrentInstance, ref, watch, nextTick, toValue, defineComponent, h, createElementBlock, Fragment, renderList, provide, watchPostEffect, customRef, shallowRef, toRefs, watchEffect, toRef as toRef$1, camelize as camelize$1, reactive, normalizeStyle, mergeDefaults, Teleport, useModel, mergeModels, markRaw, toHandlerKey, getCurrentScope, onScopeDispose, shallowReadonly, toHandlers, cloneVNode, isRef, normalizeProps, guardReactiveProps, readonly, useTemplateRef, withKeys, withModifiers, resolveComponent, Comment, withAsyncContext, onServerPrefetch, defineAsyncComponent, createSlots, resolveDirective, createElementVNode, effectScope, withDirectives, vModelCheckbox, useSSRContext, toRaw, shallowReactive, Suspense, createApp, Text, onErrorCaptured, isReadonly, isShallow, isReactive } from 'vue';
-import { h2 as serialize, h3 as defu, h4 as createPricingContext, f0 as setResponseStatus$1, E as getRequestURL, h5 as isEqual$1, e as createError$1, h6 as SEO_LOCALE_LANGUAGE, h7 as getErrorRequestId, h8 as resolveActiveTheme, h9 as upperFirst, fu as quoteProductPrice, ha as defuFn, hb as REFUND_EFFECTS_COMPLETE, hc as resolveLocalizedSetting, hd as parse$1, eQ as getRequestHeader, he as errorRecord, hf as errorData, hg as appendResponseHeader, hh as sanitizeStatusCode, hi as getContext, eb as setCookie, dQ as getCookie, e9 as deleteCookie, ce as normalizeGeoKeySpecs, cf as normalizeGeoFaqs, cg as normalizeGeoRelatedLinks, fT as getRequestHeaders, hj as htmlToCleanMarkdown, hk as $fetch$1, hl as baseURL, hm as hash, hn as createHooks, ho as getRequestProtocol, hp as executeAsync, hq as normalizeSiteOrigin, hr as filterSeoLocales, hs as stripLocalePrefix$1, cj as classifySeoRoute, ck as seoRouteRegistry, ht as localePathForSeo, hu as isMarkdownMirrorPath, hv as safeJsonLd, hw as localeDomainUrl, hx as themeHostConfigs } from '../nitro/nitro.mjs';
+import { useSlots, useId as useId$1, useAttrs, computed, unref, mergeProps, withCtx, openBlock, createBlock, createVNode, resolveDynamicComponent, renderSlot, createTextVNode, toDisplayString as toDisplayString$1, createCommentVNode, hasInjectionContext, inject, getCurrentInstance, ref, watch, nextTick, toValue, defineComponent, h, createElementBlock, Fragment, renderList, provide, watchPostEffect, watchEffect, shallowRef, toRefs, toRef as toRef$1, camelize as camelize$1, reactive, normalizeStyle, mergeDefaults, Teleport, useModel, mergeModels, markRaw, customRef, toHandlerKey, getCurrentScope, onScopeDispose, shallowReadonly, toHandlers, cloneVNode, isRef, normalizeProps, guardReactiveProps, readonly, useTemplateRef, withKeys, withModifiers, resolveComponent, Comment, withAsyncContext, onServerPrefetch, defineAsyncComponent, createSlots, resolveDirective, createElementVNode, effectScope, withDirectives, vModelCheckbox, useSSRContext, toRaw, shallowReactive, Suspense, createApp, Text, onErrorCaptured, isReadonly, isShallow, isReactive } from 'vue';
+import { h2 as serialize, h3 as createPricingContext, f0 as setResponseStatus$1, h4 as defu, E as getRequestURL, h5 as isEqual$1, e as createError$1, h6 as SEO_LOCALE_LANGUAGE, h7 as getErrorRequestId, h8 as resolveActiveTheme, h9 as upperFirst, fu as quoteProductPrice, ha as defuFn, hb as REFUND_EFFECTS_COMPLETE, hc as resolveLocalizedSetting, hd as parse$1, eQ as getRequestHeader, he as errorRecord, hf as errorData, hg as appendResponseHeader, hh as sanitizeStatusCode, hi as getContext, eb as setCookie, dQ as getCookie, e9 as deleteCookie, ce as normalizeGeoKeySpecs, cf as normalizeGeoFaqs, cg as normalizeGeoRelatedLinks, fT as getRequestHeaders, hj as htmlToCleanMarkdown, hk as $fetch$1, hl as baseURL, hm as hash, hn as createHooks, ho as getRequestProtocol, hp as executeAsync, hq as normalizeSiteOrigin, hr as filterSeoLocales, hs as stripLocalePrefix$1, cj as classifySeoRoute, ck as seoRouteRegistry, ht as localePathForSeo, hu as isMarkdownMirrorPath, hv as safeJsonLd, hw as localeDomainUrl, hx as themeHostConfigs } from '../nitro/nitro.mjs';
 import { useRoute as useRoute$1, useRouter as useRouter$1, RouterView, isNavigationFailure, createMemoryHistory, createRouter, START_LOCATION } from 'vue-router';
 import { Icon, getIcon, loadIcon as loadIcon$1, _api, addAPIProvider, setCustomIconsLoader } from '@iconify/vue';
 import { getIconCSS } from '@iconify/utils/lib/css/icon';
@@ -897,13 +897,13 @@ const _routes = [
     name: "admin-posts-categories",
     path: "/admin/posts/categories",
     meta: __nuxt_page_meta$v || {},
-    component: () => import('./categories-BVe6dk63.mjs')
+    component: () => import('./categories-BTABQRbC.mjs')
   },
   {
     name: "admin-posts-create",
     path: "/admin/posts/create",
     meta: __nuxt_page_meta$u || {},
-    component: () => import('./create-CpQ6nwq_.mjs')
+    component: () => import('./create-Bapbomcz.mjs')
   },
   {
     name: "admin-products-create",
@@ -921,7 +921,7 @@ const _routes = [
     name: "admin-settings-extensions",
     path: "/admin/settings/extensions",
     meta: __nuxt_page_meta$r || {},
-    component: () => import('./extensions-RS81LWxT.mjs')
+    component: () => import('./extensions-BNikBsfm.mjs')
   },
   {
     name: "admin-settings-manages",
@@ -951,7 +951,7 @@ const _routes = [
     name: "admin-posts-id",
     path: "/admin/posts/:id()",
     meta: __nuxt_page_meta$m || {},
-    component: () => import('./_id_-f90p5BuE.mjs')
+    component: () => import('./_id_-CgefvsnU.mjs')
   },
   {
     name: "admin-products-id",
@@ -1005,13 +1005,13 @@ const _routes = [
     name: "admin-comments",
     path: "/admin/comments",
     meta: __nuxt_page_meta$i || {},
-    component: () => import('./comments-B66HBi3o.mjs')
+    component: () => import('./comments-BRJUj6o8.mjs')
   },
   {
     name: "admin-customers",
     path: "/admin/customers",
     meta: __nuxt_page_meta$h || {},
-    component: () => import('./customers-CJaqg93I.mjs')
+    component: () => import('./customers-CGzj88d2.mjs')
   },
   {
     name: "admin-dashboard",
@@ -1023,13 +1023,13 @@ const _routes = [
     name: "admin-login",
     path: "/admin/login",
     meta: __nuxt_page_meta$f || {},
-    component: () => import('./login-BHSgpeXk.mjs')
+    component: () => import('./login-sWWilN-H.mjs')
   },
   {
     name: "admin-logs",
     path: "/admin/logs",
     meta: __nuxt_page_meta$e || {},
-    component: () => import('./logs-C2acQIhx.mjs')
+    component: () => import('./logs-DFiQS_au.mjs')
   },
   {
     name: "admin-newsletter",
@@ -1047,31 +1047,31 @@ const _routes = [
     name: "admin-payments",
     path: "/admin/payments",
     meta: __nuxt_page_meta$b || {},
-    component: () => import('./payments-CuFBRVca.mjs')
+    component: () => import('./payments-BSXfSdh9.mjs')
   },
   {
     name: "admin-posts",
     path: "/admin/posts",
     meta: __nuxt_page_meta$a || {},
-    component: () => import('./index-CZHhXaoA.mjs')
+    component: () => import('./index-tpBjALZJ.mjs')
   },
   {
     name: "admin-products",
     path: "/admin/products",
     meta: __nuxt_page_meta$9 || {},
-    component: () => import('./index-CPZoCSYw.mjs')
+    component: () => import('./index-BFuD5YN8.mjs')
   },
   {
     name: "admin-profile",
     path: "/admin/profile",
     meta: __nuxt_page_meta$8 || {},
-    component: () => import('./profile-BQL-vT8J.mjs')
+    component: () => import('./profile-DviD3yDc.mjs')
   },
   {
     name: "admin-promo",
     path: "/admin/promo",
     meta: __nuxt_page_meta$7 || {},
-    component: () => import('./promo-NdpnSTWk.mjs')
+    component: () => import('./promo-u-vli665.mjs')
   },
   {
     name: "admin-releases",
@@ -1083,7 +1083,7 @@ const _routes = [
     name: "admin-settings",
     path: "/admin/settings",
     meta: __nuxt_page_meta$5 || {},
-    component: () => import('./index-DXbEBQkT.mjs')
+    component: () => import('./index-C3-syaHL.mjs')
   },
   {
     name: "admin-setup",
@@ -1095,7 +1095,7 @@ const _routes = [
     name: "admin-stats",
     path: "/admin/stats",
     meta: __nuxt_page_meta$3 || {},
-    component: () => import('./stats-D7lEBe82.mjs')
+    component: () => import('./stats-CJeafdyf.mjs')
   },
   {
     name: "admin-subscriptions",
@@ -1118,7 +1118,7 @@ const _routes = [
     path: "/admin/stats/visitors",
     meta: __nuxt_page_meta$1 || {},
     alias: ["/admin/visitors"],
-    component: () => import('./visitors-iPu9Lt7N.mjs')
+    component: () => import('./visitors-ChRMYNeK.mjs')
   },
   {
     name: "admin",
@@ -5637,7 +5637,7 @@ const cfg0 = defineAppConfig({
   }
 });
 const inlineConfig = {
-  "appVersion": "1.0.68",
+  "appVersion": "1.0.69",
   "nuxt": {},
   "ui": {
     "colors": {
@@ -28659,12 +28659,107 @@ const __vite_glob_4_0 = {
   },
   rewards: {
     title: "Hoxi Points & AINode Wallet Settings",
-    subtitle: "Configure Hoxi tenant AINode credentials, daily check-in reward policy, monthly caps, and outbox reconciliation",
+    subtitle: "Configure Hoxi tenant AINode credentials, daily check-in reward policy, streak milestones, monthly caps, and outbox reconciliation",
     retryPendingBtn: "Replay Pending Events",
     saveBtn: "Save Configuration",
     ainodeTitle: "AINode Tenant Connection",
+    statusConnected: "Connected",
+    statusUnreachable: "Unreachable / Unconfigured",
+    baseUrlLabel: "AINode Base URL",
+    tenantTokenLabel: "Tenant Token",
+    tokenNotSet: "not set",
+    tenantTokenPlaceholder: "Leave blank to keep existing token",
+    keyGroupSummary: "KeyGroup: {name} (#{id}, x{multiplier})",
+    callableModelsSummary: "Callable Models: {count}",
     policyTitle: "Check-in & Monthly Budget Policy",
-    outboxTitle: "Reward Delivery Outbox",
+    randomModeLabel: "Random Points Range",
+    randomModeActiveHint: "Random mode is active: daily check-in awards Random Min~Max pts plus Streak Milestone bonus. Base / Streak Step / Max Daily only take effect when Random mode is disabled.",
+    fixedModeActiveHint: "Fixed ladder mode is active: daily check-in starts at Base Points, adds Streak Step per consecutive day up to Max Daily Points, plus Streak Milestone bonus.",
+    modeBadgeActive: "Active",
+    modeBadgeInactive: "Standby",
+    randomMinPointsLabel: "Random Min Points",
+    randomMaxPointsLabel: "Random Max Points",
+    basePointsLabel: "Base Points",
+    streakStepLabel: "Streak Step",
+    maxDailyPointsLabel: "Max Daily Points",
+    userMonthlyCapLabel: "User Monthly Cap",
+    globalMonthlyCapLabel: "Global Monthly Cap",
+    ruleVersionLabel: "Rule Version",
+    milestonesTitle: "Streak Milestones",
+    milestonesHint: "One-time bonus points added on top of the daily check-in reward when a member reaches the exact consecutive day.",
+    milestonesAddBtn: "Add Milestone",
+    milestonesResetBtn: "Reset Defaults",
+    milestonesDayCol: "Consecutive Days",
+    milestonesPointsCol: "Bonus Points",
+    milestonesUsdCol: "Est. Value",
+    milestonesRemoveBtn: "Remove",
+    milestonesDayUnit: "days",
+    milestonesEmpty: "No streak milestones configured. Daily check-ins will not grant extra milestone bonuses.",
+    milestonesDuplicateWarning: "Duplicate streak days detected ({days}); only the last row for each day will be saved.",
+    milestonesInvalidWarning: "Rows with day ≤ 0 or points ≤ 0 will be ignored when saving.",
+    clientModelsTitle: "Client Model Categories & Default Routing (Hoxi Desktop / Mobile)",
+    clientModelsSubtitle: "Assign functional categories (chat, coding, TTS, Realtime, image, video) to gateway models and set default models and voices for clients.",
+    clientModelsAutoHint: "Leave blank to auto-select the first available model in that category",
+    defaultChatLabel: "Default Chat Model",
+    defaultChatPlaceholder: "Auto-select first chat model",
+    defaultCodingLabel: "Default Coding / Agent Model",
+    defaultCodingPlaceholder: "Auto-select first coding/chat model",
+    defaultTtsLabel: "Default TTS Model",
+    defaultTtsPlaceholder: "e.g. cosyvoice-v3-flash",
+    defaultTtsVoiceLabel: "Default TTS Voice",
+    defaultRealtimeLabel: "Default Realtime Voice Model",
+    defaultRealtimePlaceholder: "e.g. qwen-omni-turbo-realtime",
+    defaultRealtimeVoiceLabel: "Default Realtime Voice",
+    defaultImageLabel: "Default Image Model",
+    defaultImagePlaceholder: "e.g. gpt-image-1",
+    defaultVideoLabel: "Default Video Model",
+    defaultVideoPlaceholder: "e.g. seedance-1.0-pro",
+    modelTableTitle: "Gateway Model Category Table ({count} models, manual category overrides supported)",
+    modelFilterPlaceholder: "Filter by model name or category...",
+    modelColName: "Model ID (modelName)",
+    modelColModality: "Modality",
+    modelColInferred: "Auto Category",
+    modelColEffective: "Effective Category",
+    modelColAction: "Quick Default",
+    modelCurrentDefault: "Current Default",
+    modelSetDefault: "Set as Default",
+    catChat: "Chat & Reasoning",
+    catCoding: "Coding & Agent",
+    catTts: "Text-to-Speech (TTS)",
+    catRealtime: "Realtime Voice",
+    catAsr: "Speech-to-Text (ASR)",
+    catImage: "Image Generation",
+    catVideo: "Video Generation",
+    catEmbedding: "Embedding & Rerank",
+    outboxTitle: "Check-in & Reward Delivery Outbox",
+    outboxSummary: "Succeeded: {succeeded} · RetryWait: {retryWait} · Blocked: {blocked}",
+    eventsSearchPlaceholder: "Search email, nickname, user ID, or op ID...",
+    eventsAllSources: "All Sources",
+    eventsSourceCheckin: "Daily Check-in",
+    eventsSourceAdminGrant: "Admin Grant",
+    eventsAllStatuses: "All Statuses",
+    eventsFilterBtn: "Search",
+    eventsResetFilterBtn: "Reset",
+    eventsEmpty: "No matching reward events",
+    eventsTotal: "Showing {shown} of {total}",
+    colUser: "Member",
+    colSource: "Source & Details",
+    colPoints: "Points",
+    colStatus: "Status",
+    colTime: "Created At",
+    colError: "Last Error",
+    colAction: "Action",
+    colOperationId: "Operation ID",
+    checkinStreakBadge: "Day {days} streak",
+    checkinBonusBadge: "incl. +{points} milestone",
+    emailUnverifiedTag: "Unverified",
+    noEmailFallback: "No email",
+    statusSucceeded: "Succeeded",
+    statusPending: "Pending",
+    statusProcessing: "Processing",
+    statusRetryWait: "Retry Wait",
+    statusBlocked: "Blocked",
+    replayBtn: "Replay",
     grantTitle: "Grant Points to a Member",
     grantSubtitle: "Find a member by email or user ID and credit points manually. Every grant is written to the reward outbox and can be replayed and audited",
     grantRateHint: "10,000 points = $1",
@@ -28686,7 +28781,10 @@ const __vite_glob_4_0 = {
     grantPending: "Grant recorded but not yet confirmed; replay {operationId} from the outbox",
     grantTimeout: "The grant request timed out and the result is unconfirmed; check the outbox below before retrying",
     loading: "Loading...",
-    saved: "Changes saved"
+    saved: "Changes saved",
+    saveFailed: "Save failed",
+    searchFailed: "Search failed",
+    grantFailed: "Grant failed"
   }
 };
 const __vite_glob_5_0 = {
@@ -28716,12 +28814,107 @@ const __vite_glob_5_0 = {
   },
   rewards: {
     title: "Hoxi 积分与 AINode 钱包配置",
-    subtitle: "管理 Hoxi 租户 AINode 凭证、每日签到积分策略、月度防刷上限与奖励发放对账盒",
+    subtitle: "管理 Hoxi 租户 AINode 凭证、每日签到积分策略、连续签到里程碑、月度防刷上限与奖励发放对账盒",
     retryPendingBtn: "立即重放待补发流水",
     saveBtn: "保存配置",
     ainodeTitle: "AINode 租户连接配置",
+    statusConnected: "已连接",
+    statusUnreachable: "不可达 / 未配置",
+    baseUrlLabel: "AINode 网关地址",
+    tenantTokenLabel: "租户令牌 (Tenant Token)",
+    tokenNotSet: "未设置",
+    tenantTokenPlaceholder: "留空则保留现有令牌",
+    keyGroupSummary: "分组：{name} (#{id}, x{multiplier})",
+    callableModelsSummary: "可调用模型数：{count}",
     policyTitle: "每日签到与预算风控策略",
-    outboxTitle: "奖励发放对账盒 (Outbox)",
+    randomModeLabel: "随机积分盲盒模式",
+    randomModeActiveHint: "当前为随机模式：每日签到发放「随机最小~最大积分」并叠加里程碑加赠；下方的固定基础分、连签步长与固定单日上限仅在关闭随机模式后生效",
+    fixedModeActiveHint: "当前为固定阶梯模式：首日发放基础积分，每连续 1 天增加连签步长直至固定单日上限，达到里程碑天数额外叠加里程碑加赠",
+    modeBadgeActive: "当前生效",
+    modeBadgeInactive: "未启用",
+    randomMinPointsLabel: "随机最小积分",
+    randomMaxPointsLabel: "随机最大积分",
+    basePointsLabel: "基础积分",
+    streakStepLabel: "连签递增步长",
+    maxDailyPointsLabel: "固定单日上限",
+    userMonthlyCapLabel: "单用户月度上限",
+    globalMonthlyCapLabel: "全站月度总预算",
+    ruleVersionLabel: "规则版本号",
+    milestonesTitle: "连续签到里程碑 (Streak Milestones)",
+    milestonesHint: "用户连续签到刚好达到指定天数时，在当日基础/随机积分之上一次性叠加发放对应奖励",
+    milestonesAddBtn: "新增档位",
+    milestonesResetBtn: "恢复默认档位",
+    milestonesDayCol: "连续天数",
+    milestonesPointsCol: "额外奖励积分",
+    milestonesUsdCol: "折算参考",
+    milestonesRemoveBtn: "删除",
+    milestonesDayUnit: "天",
+    milestonesEmpty: "当前未配置连续签到里程碑，每日签到将不会额外发放里程碑加赠",
+    milestonesDuplicateWarning: "检测到重复天数（{days}），保存时同天数仅保留最后一条",
+    milestonesInvalidWarning: "天数 ≤ 0 或积分 ≤ 0 的行在保存时会被忽略",
+    clientModelsTitle: "客户端模型分类与默认模型配置（Hoxi 桌面端 / 移动端对号入座）",
+    clientModelsSubtitle: "统一为网关下发模型标记功能分类（对话、编程、TTS、Realtime、图像、视频），并指定各端首次连接或未手动选型时的默认模型与音色",
+    clientModelsAutoHint: "留空则自动选用对应分类下的首个可用模型",
+    defaultChatLabel: "默认日常对话模型",
+    defaultChatPlaceholder: "自动选择首个对话模型",
+    defaultCodingLabel: "默认编程 / Agent 模型",
+    defaultCodingPlaceholder: "自动选择首个编程/对话模型",
+    defaultTtsLabel: "默认语音合成模型",
+    defaultTtsPlaceholder: "如 cosyvoice-v3-flash",
+    defaultTtsVoiceLabel: "默认 TTS 音色",
+    defaultRealtimeLabel: "默认实时语音模型",
+    defaultRealtimePlaceholder: "如 qwen-omni-turbo-realtime",
+    defaultRealtimeVoiceLabel: "默认 Realtime 音色",
+    defaultImageLabel: "默认图像生成模型",
+    defaultImagePlaceholder: "如 gpt-image-1",
+    defaultVideoLabel: "默认视频生成模型",
+    defaultVideoPlaceholder: "如 seedance-1.0-pro",
+    modelTableTitle: "网关模型分类对号入座表（共 {count} 款模型，可手动调整分类覆盖）",
+    modelFilterPlaceholder: "过滤模型名或分类...",
+    modelColName: "模型标识 (modelName)",
+    modelColModality: "网关模态",
+    modelColInferred: "自动识别分类",
+    modelColEffective: "客户端生效分类",
+    modelColAction: "快捷设为默认",
+    modelCurrentDefault: "当前默认",
+    modelSetDefault: "设为该类默认",
+    catChat: "日常对话与推理",
+    catCoding: "编程与 Agent",
+    catTts: "语音合成 (TTS)",
+    catRealtime: "实时语音 (Realtime)",
+    catAsr: "语音识别 (ASR)",
+    catImage: "图像生成",
+    catVideo: "视频生成",
+    catEmbedding: "向量与重排",
+    outboxTitle: "签到与奖励发放对账盒 (Outbox)",
+    outboxSummary: "已入账：{succeeded} · 待重试：{retryWait} · 已阻断：{blocked}",
+    eventsSearchPlaceholder: "按邮箱、昵称、用户 ID 或流水号搜索...",
+    eventsAllSources: "全部来源",
+    eventsSourceCheckin: "每日签到",
+    eventsSourceAdminGrant: "人工赠送",
+    eventsAllStatuses: "全部状态",
+    eventsFilterBtn: "筛选",
+    eventsResetFilterBtn: "重置",
+    eventsEmpty: "暂无匹配的积分发放记录",
+    eventsTotal: "当前展示 {shown} / 共 {total} 条",
+    colUser: "签到 / 受赠用户",
+    colSource: "来源与详情",
+    colPoints: "积分",
+    colStatus: "状态",
+    colTime: "时间",
+    colError: "失败原因",
+    colAction: "操作",
+    colOperationId: "流水号",
+    checkinStreakBadge: "连签 {days} 天",
+    checkinBonusBadge: "含里程碑 +{points}",
+    emailUnverifiedTag: "未验证",
+    noEmailFallback: "无邮箱",
+    statusSucceeded: "已入账",
+    statusPending: "待发放",
+    statusProcessing: "处理中",
+    statusRetryWait: "待重试",
+    statusBlocked: "已阻断",
+    replayBtn: "重放",
     grantTitle: "定向赠送积分",
     grantSubtitle: "按邮箱或用户 ID 找到用户，手动发放积分；每次赠送都记入奖励流水，可补发、可审计",
     grantRateHint: "10000 积分 = $1",
@@ -28743,7 +28936,10 @@ const __vite_glob_5_0 = {
     grantPending: "赠送流水已记录但尚未确认到账，请在对账盒重放 {operationId}",
     grantTimeout: "赠送请求超时，尚未确认结果；请先在下方流水里确认，如需重试请沿用同一笔记录",
     loading: "正在加载...",
-    saved: "已保存更新"
+    saved: "已保存更新",
+    saveFailed: "保存失败",
+    searchFailed: "查找失败",
+    grantFailed: "赠送失败"
   }
 };
 const publishedOptionalThemes = ["hoxi"];
@@ -28764,7 +28960,7 @@ const corePageModules = Object.fromEntries(Object.entries(/* @__PURE__ */ Object
   "/core/pages/user/tokens/index.vue": __vite_glob_0_12
 })).map(([file, module]) => [file.replace("/", "../"), module]));
 const themePageModules = {
-  ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({ "/themes/hoxi/pages/about.vue": () => import('./about-BC-z_rX0.mjs'), "/themes/hoxi/pages/account/delete.vue": () => import('./delete-UN1mGzut.mjs'), "/themes/hoxi/pages/auth/authorize-desktop/done.vue": () => import('./done-BrN-8sbO.mjs'), "/themes/hoxi/pages/auth/authorize-desktop/index.vue": () => import('./index-z5b15r_F.mjs'), "/themes/hoxi/pages/auth/login.vue": () => import('./login-BZ9Nvhs4.mjs'), "/themes/hoxi/pages/auth/mobile-bridge.vue": () => import('./mobile-bridge-BCNfgtgP.mjs'), "/themes/hoxi/pages/auth/register.vue": () => import('./register-BWk3MFT7.mjs'), "/themes/hoxi/pages/blog/[slug].vue": () => import('./_slug_-CyimxGBw.mjs'), "/themes/hoxi/pages/blog/category/[slug].vue": () => import('./_slug_-jmirnV3R.mjs'), "/themes/hoxi/pages/blog/index.vue": () => import('./index-DTzh8L4h.mjs'), "/themes/hoxi/pages/coding-plans/[slug].vue": () => import('./_slug_-kc9ZcKDH.mjs'), "/themes/hoxi/pages/coding-plans/index.vue": () => import('./index-BFPuBzy5.mjs'), "/themes/hoxi/pages/compare.vue": () => import('./compare-Ck84CBcf.mjs'), "/themes/hoxi/pages/download.vue": () => import('./download-aT741GG0.mjs'), "/themes/hoxi/pages/gateways/[slug].vue": () => import('./_slug_-XBkqlVPG.mjs'), "/themes/hoxi/pages/gateways/index.vue": () => import('./index-Dpf3-jO9.mjs'), "/themes/hoxi/pages/index.vue": () => import('./index-Bf9RM7fQ.mjs'), "/themes/hoxi/pages/models/[slug].vue": () => import('./_slug_-BHyJgSC0.mjs'), "/themes/hoxi/pages/models/index.vue": () => import('./index-CntiROxr.mjs'), "/themes/hoxi/pages/one-person-company.vue": () => import('./one-person-company-BE-cGkFI.mjs'), "/themes/hoxi/pages/privacy.vue": () => import('./privacy-BZafJAWx.mjs'), "/themes/hoxi/pages/projects/[slug].vue": () => import('./_slug_-xAMVHMZ-.mjs'), "/themes/hoxi/pages/projects/index.vue": () => import('./index--3auLBzO.mjs'), "/themes/hoxi/pages/readiness/[hash].vue": () => import('./_hash_-vXw8VV_Q.mjs'), "/themes/hoxi/pages/readiness/index.vue": () => import('./index-8r933_yo.mjs'), "/themes/hoxi/pages/refactoring-the-self.vue": () => import('./refactoring-the-self-DFyF5HDN.mjs'), "/themes/hoxi/pages/savings.vue": () => import('./savings-2cNzVfBZ.mjs'), "/themes/hoxi/pages/site-builder/index.vue": () => import('./index-DquCJx8l.mjs'), "/themes/hoxi/pages/site-builder/preview/[id].vue": () => import('./_id_-TG3r_DfQ.mjs'), "/themes/hoxi/pages/skills.vue": () => import('./skills-DqeiMnGJ.mjs'), "/themes/hoxi/pages/terms.vue": () => import('./terms-DZ6gvoeq.mjs'), "/themes/hoxi/pages/tools.vue": () => import('./tools-Bse7_Zj-.mjs'), "/themes/hoxi/pages/user/account.vue": () => import('./account-ndO4nJl2.mjs'), "/themes/hoxi/pages/user/billing.vue": () => import('./billing-BV9-pz7l.mjs'), "/themes/hoxi/pages/user/dashboard.vue": () => import('./dashboard-C-FEpBHf.mjs'), "/themes/hoxi/pages/user/index.vue": () => import('./index-C9B1mgP2.mjs'), "/themes/hoxi/pages/user/keys.vue": () => import('./keys-CuKPBBt2.mjs'), "/themes/hoxi/pages/user/layout.vue": () => import('./layout-BgpD6RdM.mjs').then((n) => n.l), "/themes/hoxi/pages/user/models.vue": () => import('./models-D5xO0aZ5.mjs'), "/themes/hoxi/pages/user/rewards.vue": () => import('./rewards-CLvpKP-g.mjs'), "/themes/hoxi/pages/user/tickets.vue": () => import('./tickets-CCsQaSYt.mjs') })).map(([file, module]) => [file.replace("/", "../"), module]))
+  ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({ "/themes/hoxi/pages/about.vue": () => import('./about-BC-z_rX0.mjs'), "/themes/hoxi/pages/account/delete.vue": () => import('./delete-UN1mGzut.mjs'), "/themes/hoxi/pages/auth/authorize-desktop/done.vue": () => import('./done-BrN-8sbO.mjs'), "/themes/hoxi/pages/auth/authorize-desktop/index.vue": () => import('./index-z5b15r_F.mjs'), "/themes/hoxi/pages/auth/login.vue": () => import('./login-BZ9Nvhs4.mjs'), "/themes/hoxi/pages/auth/mobile-bridge.vue": () => import('./mobile-bridge-BCNfgtgP.mjs'), "/themes/hoxi/pages/auth/register.vue": () => import('./register-BWk3MFT7.mjs'), "/themes/hoxi/pages/blog/[slug].vue": () => import('./_slug_-CyimxGBw.mjs'), "/themes/hoxi/pages/blog/category/[slug].vue": () => import('./_slug_-jmirnV3R.mjs'), "/themes/hoxi/pages/blog/index.vue": () => import('./index-DTzh8L4h.mjs'), "/themes/hoxi/pages/coding-plans/[slug].vue": () => import('./_slug_-kc9ZcKDH.mjs'), "/themes/hoxi/pages/coding-plans/index.vue": () => import('./index-BFPuBzy5.mjs'), "/themes/hoxi/pages/compare.vue": () => import('./compare-Ck84CBcf.mjs'), "/themes/hoxi/pages/download.vue": () => import('./download-aT741GG0.mjs'), "/themes/hoxi/pages/gateways/[slug].vue": () => import('./_slug_-XBkqlVPG.mjs'), "/themes/hoxi/pages/gateways/index.vue": () => import('./index-Dpf3-jO9.mjs'), "/themes/hoxi/pages/index.vue": () => import('./index-RiGdDr3c.mjs'), "/themes/hoxi/pages/models/[slug].vue": () => import('./_slug_-BHyJgSC0.mjs'), "/themes/hoxi/pages/models/index.vue": () => import('./index-CntiROxr.mjs'), "/themes/hoxi/pages/one-person-company.vue": () => import('./one-person-company-BE-cGkFI.mjs'), "/themes/hoxi/pages/privacy.vue": () => import('./privacy-BZafJAWx.mjs'), "/themes/hoxi/pages/projects/[slug].vue": () => import('./_slug_-xAMVHMZ-.mjs'), "/themes/hoxi/pages/projects/index.vue": () => import('./index--3auLBzO.mjs'), "/themes/hoxi/pages/readiness/[hash].vue": () => import('./_hash_-vXw8VV_Q.mjs'), "/themes/hoxi/pages/readiness/index.vue": () => import('./index-8r933_yo.mjs'), "/themes/hoxi/pages/refactoring-the-self.vue": () => import('./refactoring-the-self-DFyF5HDN.mjs'), "/themes/hoxi/pages/savings.vue": () => import('./savings-2cNzVfBZ.mjs'), "/themes/hoxi/pages/site-builder/index.vue": () => import('./index-DquCJx8l.mjs'), "/themes/hoxi/pages/site-builder/preview/[id].vue": () => import('./_id_-TG3r_DfQ.mjs'), "/themes/hoxi/pages/skills.vue": () => import('./skills-DqeiMnGJ.mjs'), "/themes/hoxi/pages/terms.vue": () => import('./terms-DZ6gvoeq.mjs'), "/themes/hoxi/pages/tools.vue": () => import('./tools-Bse7_Zj-.mjs'), "/themes/hoxi/pages/user/account.vue": () => import('./account-DxsD3XWr.mjs'), "/themes/hoxi/pages/user/billing.vue": () => import('./billing-CzYEMZrp.mjs'), "/themes/hoxi/pages/user/dashboard.vue": () => import('./dashboard-CEGhKJ9p.mjs'), "/themes/hoxi/pages/user/index.vue": () => import('./index-C9B1mgP2.mjs'), "/themes/hoxi/pages/user/keys.vue": () => import('./keys-ClkeKpMA.mjs'), "/themes/hoxi/pages/user/layout.vue": () => import('./layout-COx10xo3.mjs'), "/themes/hoxi/pages/user/models.vue": () => import('./models-DaIMc3sy.mjs'), "/themes/hoxi/pages/user/rewards.vue": () => import('./rewards-XgkFvEKV.mjs'), "/themes/hoxi/pages/user/tickets.vue": () => import('./tickets-C0UFR9y3.mjs') })).map(([file, module]) => [file.replace("/", "../"), module]))
 };
 const themeAdminManifestModules = {
   ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({
@@ -28772,7 +28968,7 @@ const themeAdminManifestModules = {
   })).map(([file, module]) => [file.replace("/", "../"), module]))
 };
 const themeAdminPageModules = {
-  ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({ "/themes/hoxi/admin/pages/cheap.vue": () => import('./cheap-Db0i9B-X.mjs'), "/themes/hoxi/admin/pages/clients.vue": () => import('./clients-DUO6F1mE.mjs'), "/themes/hoxi/admin/pages/coding-plans.vue": () => import('./coding-plans-DA-w7U5c.mjs'), "/themes/hoxi/admin/pages/free-tiers.vue": () => import('./free-tiers-jGuScAEq.mjs'), "/themes/hoxi/admin/pages/models.vue": () => import('./models-DVZSBSxM.mjs'), "/themes/hoxi/admin/pages/projects.vue": () => import('./projects-BjA09X-3.mjs'), "/themes/hoxi/admin/pages/rewards.vue": () => import('./rewards-D460TosA.mjs'), "/themes/hoxi/admin/pages/skills.vue": () => import('./skills-DKXOUHrj.mjs'), "/themes/hoxi/admin/pages/tools.vue": () => import('./tools-DZoxef4P.mjs'), "/themes/hoxi/admin/pages/work-apps.vue": () => import('./work-apps-BTptSmEr.mjs'), "/themes/hoxi/admin/pages/work-relay.vue": () => import('./work-relay-D_cJQCrk.mjs') })).map(([file, module]) => [file.replace("/", "../"), module]))
+  ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({ "/themes/hoxi/admin/pages/cheap.vue": () => import('./cheap-Db0i9B-X.mjs'), "/themes/hoxi/admin/pages/clients.vue": () => import('./clients-DUO6F1mE.mjs'), "/themes/hoxi/admin/pages/coding-plans.vue": () => import('./coding-plans-DA-w7U5c.mjs'), "/themes/hoxi/admin/pages/free-tiers.vue": () => import('./free-tiers-jGuScAEq.mjs'), "/themes/hoxi/admin/pages/models.vue": () => import('./models-DVZSBSxM.mjs'), "/themes/hoxi/admin/pages/projects.vue": () => import('./projects-BjA09X-3.mjs'), "/themes/hoxi/admin/pages/rewards.vue": () => import('./rewards-C_0Ch4RO.mjs'), "/themes/hoxi/admin/pages/skills.vue": () => import('./skills-DKXOUHrj.mjs'), "/themes/hoxi/admin/pages/tools.vue": () => import('./tools-DZoxef4P.mjs'), "/themes/hoxi/admin/pages/work-apps.vue": () => import('./work-apps-BTptSmEr.mjs'), "/themes/hoxi/admin/pages/work-relay.vue": () => import('./work-relay-D_cJQCrk.mjs') })).map(([file, module]) => [file.replace("/", "../"), module]))
 };
 const themeAdminLocaleEnModules = {
   ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({
@@ -28785,7 +28981,7 @@ const themeAdminLocaleZhModules = {
   })).map(([file, module]) => [file.replace("/", "../"), module]))
 };
 const themeLayoutLoaders = {
-  "hoxi": () => import('./default-BAu2vgi8.mjs')
+  "hoxi": () => import('./default-DyM3X82-.mjs')
 };
 const pageLayoutMeta = { "../core/pages/payment/[order_id].vue": { "layout": false }, "../core/pages/user/mcp-authorize/index.vue": { "directoryLayout": false } };
 const useActiveTheme = (options = {}) => {
@@ -45828,52 +46024,52 @@ const LazyHoxiValueBar = defineAsyncComponent(() => import('./HoxiValueBar-nKN9Q
 const LazyHoxiVendorDot = defineAsyncComponent(() => import('./HoxiVendorDot-fxt3AAn5.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiWordmark = defineAsyncComponent(() => import('./HoxiWordmark-DuDKSELP.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiProjectRunPanel = defineAsyncComponent(() => import('./HoxiProjectRunPanel-bh7YZ4n-.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseA = defineAsyncComponent(() => import('./A-DSYHt3qv.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseAccordion = defineAsyncComponent(() => import('./Accordion-BAUKZwxJ.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseAccordionItem = defineAsyncComponent(() => import('./AccordionItem-CMAEUMi4.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseBadge = defineAsyncComponent(() => import('./Badge-CC_jn9ys.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseBlockquote = defineAsyncComponent(() => import('./Blockquote-COisHlCg.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCallout = defineAsyncComponent(() => import('./Callout-C9iPUTaV.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCard = defineAsyncComponent(() => import('./Card-zFJYdgI3.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCardGroup = defineAsyncComponent(() => import('./CardGroup-Caxi_lNA.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCode = defineAsyncComponent(() => import('./Code-Bc6TTzoy.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCodeCollapse = defineAsyncComponent(() => import('./CodeCollapse-C48ggSHV.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCodeGroup = defineAsyncComponent(() => import('./CodeGroup-Cb82Sy4Q.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCodeIcon = defineAsyncComponent(() => import('./CodeIcon-DwBXC4ls.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCodePreview = defineAsyncComponent(() => import('./CodePreview-DCkQb9Hk.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCodeTree = defineAsyncComponent(() => import('./CodeTree-DGgao6mv.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCollapsible = defineAsyncComponent(() => import('./Collapsible-DtVaJYub.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseEm = defineAsyncComponent(() => import('./Em-DrqJkS8q.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseField = defineAsyncComponent(() => import('./Field-3zk6RUjR.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseFieldGroup = defineAsyncComponent(() => import('./FieldGroup-BDz2CSTO.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseH1 = defineAsyncComponent(() => import('./H1-BSQwQHwS.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseH2 = defineAsyncComponent(() => import('./H2-Pt_Xmhei.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseH3 = defineAsyncComponent(() => import('./H3-m8m9yOwU.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseH4 = defineAsyncComponent(() => import('./H4-BklW-Pcs.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseHr = defineAsyncComponent(() => import('./Hr-BtsmCI4j.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseIcon = defineAsyncComponent(() => import('./Icon-DdRxviD-.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseImg = defineAsyncComponent(() => import('./Img-BCYAS3az.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseKbd = defineAsyncComponent(() => import('./Kbd-jZQ_q8Of.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseLi = defineAsyncComponent(() => import('./Li-DJnTCVVY.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseOl = defineAsyncComponent(() => import('./Ol-CBX-Fqwc.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseP = defineAsyncComponent(() => import('./P-CsrIrfqc.mjs').then((r) => r["default"] || r.default || r));
-const LazyProsePre = defineAsyncComponent(() => import('./Pre-MIFEFQdO.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseA = defineAsyncComponent(() => import('./A-j8dmsxgk.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseAccordion = defineAsyncComponent(() => import('./Accordion-Cv0r3oCs.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseAccordionItem = defineAsyncComponent(() => import('./AccordionItem-Bn5eWKC1.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseBadge = defineAsyncComponent(() => import('./Badge-Bika81nU.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseBlockquote = defineAsyncComponent(() => import('./Blockquote-BoVq5WeG.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCallout = defineAsyncComponent(() => import('./Callout-b9BozhzG.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCard = defineAsyncComponent(() => import('./Card-DvTj_3Et.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCardGroup = defineAsyncComponent(() => import('./CardGroup-Cv6M9UyZ.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCode = defineAsyncComponent(() => import('./Code-sYVAj7Zd.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCodeCollapse = defineAsyncComponent(() => import('./CodeCollapse-59IU3A2w.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCodeGroup = defineAsyncComponent(() => import('./CodeGroup-BBilv5Ke.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCodeIcon = defineAsyncComponent(() => import('./CodeIcon-D1YsZRV6.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCodePreview = defineAsyncComponent(() => import('./CodePreview-DP-fRAkq.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCodeTree = defineAsyncComponent(() => import('./CodeTree-g9WBUUs-.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCollapsible = defineAsyncComponent(() => import('./Collapsible-DodT-jcZ.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseEm = defineAsyncComponent(() => import('./Em-COaFm2kU.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseField = defineAsyncComponent(() => import('./Field-NqPBO2PS.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseFieldGroup = defineAsyncComponent(() => import('./FieldGroup-nEWF8HXl.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseH1 = defineAsyncComponent(() => import('./H1-73zuKbBD.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseH2 = defineAsyncComponent(() => import('./H2-4cCRB7Wy.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseH3 = defineAsyncComponent(() => import('./H3-D5UCWPHI.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseH4 = defineAsyncComponent(() => import('./H4-DYNe9EYl.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseHr = defineAsyncComponent(() => import('./Hr-BVndVhT7.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseIcon = defineAsyncComponent(() => import('./Icon-BQSYxddL.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseImg = defineAsyncComponent(() => import('./Img-ByKUmjBa.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseKbd = defineAsyncComponent(() => import('./Kbd-DBEBUS-J.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseLi = defineAsyncComponent(() => import('./Li-CQNNYtt4.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseOl = defineAsyncComponent(() => import('./Ol-DQaUVfSw.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseP = defineAsyncComponent(() => import('./P-D42QCCm3.mjs').then((r) => r["default"] || r.default || r));
+const LazyProsePre = defineAsyncComponent(() => import('./Pre-VANv2ZEO.mjs').then((r) => r["default"] || r.default || r));
 const LazyProseScript = defineAsyncComponent(() => import('./Script-BOX32BRp.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseSteps = defineAsyncComponent(() => import('./Steps-Uwh2ZRVf.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseStrong = defineAsyncComponent(() => import('./Strong-BHkDw5ag.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTable = defineAsyncComponent(() => import('./Table-DvC3O_yX.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTabs = defineAsyncComponent(() => import('./Tabs-C-OEDf8j.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTabsItem = defineAsyncComponent(() => import('./TabsItem-B_DJEbHK.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTbody = defineAsyncComponent(() => import('./Tbody-DUcudIh4.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTd = defineAsyncComponent(() => import('./Td-DBiBHvUo.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTh = defineAsyncComponent(() => import('./Th-BEzU8EMA.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseThead = defineAsyncComponent(() => import('./Thead-CEsWNnk8.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTr = defineAsyncComponent(() => import('./Tr-ClUFQMya.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseUl = defineAsyncComponent(() => import('./Ul-D5xe69Xa.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCaution = defineAsyncComponent(() => import('./Caution-CdevKI9w.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseNote = defineAsyncComponent(() => import('./Note-Brfz26WI.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTip = defineAsyncComponent(() => import('./Tip-G0QI8D9v.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseWarning = defineAsyncComponent(() => import('./Warning-DwCUP7t_.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseSteps = defineAsyncComponent(() => import('./Steps-FFQTIQcU.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseStrong = defineAsyncComponent(() => import('./Strong-DmnEhwf3.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTable = defineAsyncComponent(() => import('./Table-D7hKW_59.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTabs = defineAsyncComponent(() => import('./Tabs-VgHzZ09U.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTabsItem = defineAsyncComponent(() => import('./TabsItem-BIBB5g0g.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTbody = defineAsyncComponent(() => import('./Tbody-Si_1Rppi.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTd = defineAsyncComponent(() => import('./Td-E1TenujJ.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTh = defineAsyncComponent(() => import('./Th-Dpp_gp7P.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseThead = defineAsyncComponent(() => import('./Thead-DY-5wpa_.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTr = defineAsyncComponent(() => import('./Tr-CI59X9I4.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseUl = defineAsyncComponent(() => import('./Ul-UaaNEkrd.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCaution = defineAsyncComponent(() => import('./Caution-B1J6jTog.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseNote = defineAsyncComponent(() => import('./Note-Dt6bRLpu.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTip = defineAsyncComponent(() => import('./Tip-DJgwyu9T.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseWarning = defineAsyncComponent(() => import('./Warning-DYjyzc2A.mjs').then((r) => r["default"] || r.default || r));
 const LazyProseH5 = defineAsyncComponent(() => import('./ProseH5-DyakESxA.mjs').then((r) => r["default"] || r.default || r));
 const LazyProseH6 = defineAsyncComponent(() => import('./ProseH6-DxsuWark.mjs').then((r) => r["default"] || r.default || r));
 const LazyIcon = defineAsyncComponent(() => Promise.resolve().then(() => index).then((r) => r["default"] || r.default || r));
@@ -49719,7 +49915,7 @@ const __nuxt_component_1 = defineComponent({
   }
 });
 const layouts = {
-  admin: defineAsyncComponent(() => import('./admin-Cci1Hthw.mjs').then((m) => m.default || m)),
+  admin: defineAsyncComponent(() => import('./admin-BI65h011.mjs').then((m) => m.default || m)),
   default: defineAsyncComponent(() => import('./default-D1eza2KE.mjs').then((m) => m.default || m)),
   empty: defineAsyncComponent(() => import('./empty-LXGN-TMV.mjs').then((m) => m.default || m))
 };
@@ -50842,5 +51038,5 @@ let entry;
 }
 const entry_default = ((ssrContext) => entry(ssrContext));
 
-export { useComponentUI as $, ADMIN_PERMISSIONS as A, hasAllPermissions as B, _sfc_main$m as C, publishedOptionalThemes as D, useLocaleRouter as E, useProductPricing as F, useCurrencyFormat as G, _sfc_main$q as H, useRoute as I, stripLocalePrefix as J, themeAdminLocaleEnModules as K, themeAdminLocaleZhModules as L, useHead as M, useExtensions as N, setResponseStatus as O, __nuxt_component_3$4 as P, _export_sfc as Q, useAdminSession as R, firstAllowedAdminRoute as S, useVModel as T, useForwardExpose as U, useFormControl as V, Primitive as W, VisuallyHiddenInput_default as X, createContext as Y, useAppConfig as Z, _sfc_main$R as _, useToast as a, reactiveOmit as a$, useForwardPropsEmits as a0, reactivePick as a1, useFormField as a2, tv as a3, Label_default as a4, usePrimitiveElement as a5, useDirection as a6, PopperRoot_default as a7, createEventHook as a8, PopperAnchor_default as a9, refAutoReset as aA, handleAndDispatchCustomEvent$1 as aB, useParentElement as aC, MAP_KEY_TO_FOCUS_INTENT as aD, getActiveElement as aE, getNextMatch as aF, useResizeObserver as aG, RovingFocusGroup_default as aH, RovingFocusItem_default as aI, useNuxtApp as aJ, PageRequestError as aK, useRefundLabels as aL, __nuxt_component_10 as aM, useRequestURL as aN, useLocaleCurrency as aO, createSharedComposable as aP, getOpenState as aQ, PopperContentPropsDefaultValue as aR, isPointerInGraceArea as aS, isMouseEvent as aT, FIRST_LAST_KEYS as aU, LAST_KEYS as aV, focusFirst$1 as aW, SELECTION_KEYS$1 as aX, ITEM_SELECT as aY, isIndeterminate$1 as aZ, getCheckedState as a_, useBodyScrollLock as aa, useFocusGuards as ab, useHideOthers as ac, useForwardProps as ad, FocusScope_default as ae, DismissableLayer_default as af, PopperContent_default as ag, PopperArrow_default as ah, useId as ai, Presence_default as aj, Teleport_default as ak, useLocale as al, usePortal as am, useFieldGroup as an, useComponentIcons as ao, createReusableTemplate as ap, isArrayOfArray as aq, compare as ar, get as as, _sfc_main$_ as at, _sfc_main$$ as au, looseToNumber as av, getDisplayValue as aw, useCollection as ax, useTypeahead as ay, getFocusIntent as az, useAdminPermissions as b, SUB_CLOSE_KEYS as b0, SUB_OPEN_KEYS as b1, useEmitAsProps as b2, _sfc_main$Y as b3, pickLinkProps as b4, _sfc_main$Z as b5, omit as b6, tryOnScopeDispose$1 as b7, injectTooltipProviderContext as b8, useTimeoutFn as b9, useJsonLd as bA, useCustomerAuth as bB, usePageResourceState as bC, __nuxt_component_3$3 as bD, createError as bE, useCollectionPageJsonLd as bF, useSupportChat as bG, useSwitchLocalePath as bH, refThrottled as bI, useDebounceFn as bJ, useActiveElement as bK, _sfc_main$o as bL, useLocalizedSettings as bM, __nuxt_component_1$2 as bN, useCookie as bO, _sfc_main$g as bP, themeLayoutLoaders as bQ, VisuallyHidden_default as ba, runtimeExtensionSettingPrefixes as bb, runtimeExtensionSettingKeys as bc, __nuxt_component_0$1 as bd, usePageFailureLog as be, useRequestEvent as bf, useActiveTheme as bg, __nuxt_component_4$1 as bh, isPathLocaleAllowed as bi, themePageModules as bj, corePageModules as bk, pageLayoutMeta as bl, useUserSession as bm, __nuxt_component_2$2 as bn, useState as bo, isValueEqualOrExist as bp, transformUI as bq, useEventListener$1 as br, useRuntimeConfig as bs, resolveBaseURL as bt, ImageComponent as bu, DialogRoot_default as bv, DialogTrigger_default as bw, DialogPortal_default as bx, useClipboard as by, useSeoMeta as bz, useSettings as c, _sfc_main$X as d, entry_default as default, _sfc_main$s as e, _sfc_main$L as f, _sfc_main$D as g, _sfc_main$E as h, useConfirm as i, _sfc_main$10 as j, _sfc_main$F as k, useFormatTime as l, useAdminExtensions as m, moduleViewCode as n, moduleEditCode as o, _sfc_main$u as p, navigateTo as q, useRouter as r, useRequestFetch as s, useAsyncData as t, useI18n as u, _sfc_main$z as v, themeExtensionPermissionCode as w, usePagination as x, useFetch as y, _sfc_main$w as z };
+export { reactivePick as $, ADMIN_PERMISSIONS as A, hasAllPermissions as B, _sfc_main$m as C, publishedOptionalThemes as D, useLocaleRouter as E, useProductPricing as F, useCurrencyFormat as G, _sfc_main$q as H, useRoute as I, stripLocalePrefix as J, themeAdminLocaleEnModules as K, themeAdminLocaleZhModules as L, useHead as M, useExtensions as N, setResponseStatus as O, __nuxt_component_3$4 as P, _export_sfc as Q, useVModel as R, useForwardExpose as S, useFormControl as T, Primitive as U, VisuallyHiddenInput_default as V, createContext as W, useAppConfig as X, useComponentUI as Y, useForwardPropsEmits as Z, _sfc_main$R as _, useToast as a, reactiveOmit as a$, useFormField as a0, tv as a1, Label_default as a2, usePrimitiveElement as a3, useDirection as a4, PopperRoot_default as a5, createEventHook as a6, PopperAnchor_default as a7, useBodyScrollLock as a8, useFocusGuards as a9, useParentElement as aA, MAP_KEY_TO_FOCUS_INTENT as aB, getActiveElement as aC, getNextMatch as aD, useResizeObserver as aE, RovingFocusGroup_default as aF, RovingFocusItem_default as aG, useAdminSession as aH, firstAllowedAdminRoute as aI, useNuxtApp as aJ, PageRequestError as aK, useRefundLabels as aL, __nuxt_component_10 as aM, useRequestURL as aN, useLocaleCurrency as aO, createSharedComposable as aP, getOpenState as aQ, PopperContentPropsDefaultValue as aR, isPointerInGraceArea as aS, isMouseEvent as aT, FIRST_LAST_KEYS as aU, LAST_KEYS as aV, focusFirst$1 as aW, SELECTION_KEYS$1 as aX, ITEM_SELECT as aY, isIndeterminate$1 as aZ, getCheckedState as a_, useHideOthers as aa, useForwardProps as ab, FocusScope_default as ac, DismissableLayer_default as ad, PopperContent_default as ae, PopperArrow_default as af, useId as ag, Presence_default as ah, Teleport_default as ai, useLocale as aj, usePortal as ak, useFieldGroup as al, useComponentIcons as am, createReusableTemplate as an, isArrayOfArray as ao, compare as ap, get as aq, _sfc_main$_ as ar, _sfc_main$$ as as, looseToNumber as at, getDisplayValue as au, useCollection as av, useTypeahead as aw, getFocusIntent as ax, refAutoReset as ay, handleAndDispatchCustomEvent$1 as az, useAdminPermissions as b, SUB_CLOSE_KEYS as b0, SUB_OPEN_KEYS as b1, useEmitAsProps as b2, _sfc_main$Y as b3, pickLinkProps as b4, _sfc_main$Z as b5, omit as b6, tryOnScopeDispose$1 as b7, injectTooltipProviderContext as b8, useTimeoutFn as b9, useJsonLd as bA, useCustomerAuth as bB, usePageResourceState as bC, __nuxt_component_3$3 as bD, createError as bE, useCollectionPageJsonLd as bF, useSupportChat as bG, useSwitchLocalePath as bH, refThrottled as bI, useDebounceFn as bJ, useActiveElement as bK, _sfc_main$o as bL, useLocalizedSettings as bM, __nuxt_component_1$2 as bN, useCookie as bO, _sfc_main$g as bP, themeLayoutLoaders as bQ, VisuallyHidden_default as ba, runtimeExtensionSettingPrefixes as bb, runtimeExtensionSettingKeys as bc, __nuxt_component_0$1 as bd, usePageFailureLog as be, useRequestEvent as bf, useActiveTheme as bg, __nuxt_component_4$1 as bh, isPathLocaleAllowed as bi, themePageModules as bj, corePageModules as bk, pageLayoutMeta as bl, useUserSession as bm, __nuxt_component_2$2 as bn, useState as bo, isValueEqualOrExist as bp, transformUI as bq, useEventListener$1 as br, useRuntimeConfig as bs, resolveBaseURL as bt, ImageComponent as bu, DialogRoot_default as bv, DialogTrigger_default as bw, DialogPortal_default as bx, useClipboard as by, useSeoMeta as bz, useSettings as c, _sfc_main$X as d, entry_default as default, _sfc_main$s as e, _sfc_main$L as f, _sfc_main$D as g, _sfc_main$E as h, useConfirm as i, _sfc_main$10 as j, _sfc_main$F as k, useFormatTime as l, useAdminExtensions as m, moduleViewCode as n, moduleEditCode as o, _sfc_main$u as p, navigateTo as q, useRouter as r, useRequestFetch as s, useAsyncData as t, useI18n as u, _sfc_main$z as v, themeExtensionPermissionCode as w, usePagination as x, useFetch as y, _sfc_main$w as z };
 //# sourceMappingURL=server.mjs.map

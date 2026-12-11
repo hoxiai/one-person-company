@@ -1,11 +1,12 @@
-import { d as defineEventHandler, r as readBody, b as db, q as products, b9 as posts, x as settings, cc as resolveServerSeoContext, cl as generateEntityGeoCitations, bc as notifyIndexNowEntityChange, ba as assertPostMutable, ce as normalizeGeoKeySpecs, cf as normalizeGeoFaqs, cg as normalizeGeoRelatedLinks, ci as isPostFrozen, cm as submitIndexNowUrls, cj as classifySeoRoute, cn as localeSeoUrl, ck as seoRouteRegistry } from '../../../../nitro/nitro.mjs';
+import { d as defineEventHandler, r as readBody, b as db, q as products, bp as posts, y as settings, cs as resolveServerSeoContext, cB as generateEntityGeoCitations, bs as notifyIndexNowEntityChange, bq as assertPostMutable, cu as normalizeGeoKeySpecs, cv as normalizeGeoFaqs, cw as normalizeGeoRelatedLinks, cy as isPostFrozen, cC as submitIndexNowUrls, cz as classifySeoRoute, cD as filterPostTargetLocales, cE as localeSeoUrl, cA as seoRouteRegistry } from '../../../../nitro/nitro.mjs';
 import { and, eq, desc } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
 import 'node:fs';
 import 'zod';
-import 'crypto';
+import 'node:fs/promises';
 import 'node:path';
+import 'crypto';
 import '@nuxthub/blob';
 import 'node:http';
 import 'node:https';
@@ -23,7 +24,6 @@ import 'drizzle-orm/sqlite-core';
 import 'drizzle-orm/mysql-core';
 import 'maxmind';
 import 'node:os';
-import 'node:fs/promises';
 import 'fs';
 import 'path';
 import 'node:url';
@@ -49,7 +49,7 @@ const parseMetaObject = (raw) => {
   return {};
 };
 const seoAutofill_post = defineEventHandler(async (event) => {
-  var _a, _b, _c;
+  var _a, _b, _c, _d;
   const body = await readBody(event).catch(() => ({}));
   const mode = String((body == null ? void 0 : body.mode) || "preview").trim();
   const [activeProducts, activePosts, settingRows, seoCtx] = await Promise.all([
@@ -278,7 +278,7 @@ const seoAutofill_post = defineEventHandler(async (event) => {
         void 0,
         generated.relatedLinks
       );
-      notifyIndexNowEntityChange(event, { entityType: "post", slug: post.slug, locale: post.locale });
+      notifyIndexNowEntityChange(event, { entityType: "post", slug: post.slug, locale: post.locale, metaData: post.metaData });
       return {
         code: 0,
         message: `\u5DF2\u4E3A\u6587\u7AE0\u300C${post.title}\u300D\u81EA\u52A8\u8865\u9F50 GEO \u7ED3\u6784\u5316\u5F15\u8BED\u4E0E\u53CC\u5411\u5185\u94FE`,
@@ -292,14 +292,20 @@ const seoAutofill_post = defineEventHandler(async (event) => {
     const touchedUrls = [];
     const effectiveDefaultLocale = seoCtx.defaultLocale || defaultLocale;
     const localeList = seoCtx.locales.length ? seoCtx.locales : supportedLocales.map((code) => ({ code, language: code }));
-    const pushLocalizedEntityUrls = (basePath, boundLocale) => {
+    const allowedOrigins = /* @__PURE__ */ new Set([
+      ...seoCtx.origin ? [seoCtx.origin] : [],
+      ...Object.values(((_c = seoCtx.seoOptions) == null ? void 0 : _c.localeOrigins) || {}).map((entry) => entry.origin).filter(Boolean)
+    ]);
+    const pushLocalizedEntityUrls = (basePath, boundLocale, metaData) => {
       if (!seoCtx.origin || !isPublicRoute(basePath)) return;
       const cleanBound = boundLocale ? String(boundLocale).trim() : "";
-      const targetLocales = cleanBound ? localeList.filter((l) => l.code.toLowerCase() === cleanBound.toLowerCase()) : localeList;
-      for (const loc of targetLocales.length ? targetLocales : [{ code: effectiveDefaultLocale }]) {
+      const targetLocales = cleanBound ? filterPostTargetLocales(localeList, cleanBound, metaData) : localeList;
+      const effectiveLocales = targetLocales.length ? targetLocales : !cleanBound ? [{ code: effectiveDefaultLocale }] : [];
+      for (const loc of effectiveLocales) {
         const canonical = localeSeoUrl(basePath, loc.code, seoCtx.origin, effectiveDefaultLocale, seoCtx.seoOptions);
-        if (new URL(canonical).origin === seoCtx.origin) {
-          touchedUrls.push(canonical, `${canonical}.md`);
+        const canonicalOrigin = new URL(canonical).origin;
+        if (allowedOrigins.has(canonicalOrigin)) {
+          touchedUrls.push(canonical);
         }
       }
     };
@@ -316,7 +322,7 @@ const seoAutofill_post = defineEventHandler(async (event) => {
         `/products/${prod.slug}`,
         prod.name,
         "product",
-        `${baseCurrency} ${(_c = prod.price) != null ? _c : 0}`,
+        `${baseCurrency} ${(_d = prod.price) != null ? _d : 0}`,
         generated.relatedLinks
       );
       updatedProductsCount += 1;
@@ -339,10 +345,9 @@ const seoAutofill_post = defineEventHandler(async (event) => {
         generated.relatedLinks
       );
       updatedPostsCount += 1;
-      pushLocalizedEntityUrls(`/blog/${post.slug}`, post.locale);
+      pushLocalizedEntityUrls(`/blog/${post.slug}`, post.locale, post.metaData);
     }
     if (touchedUrls.length > 0 && seoCtx.origin) {
-      touchedUrls.push(`${seoCtx.origin}/llms.txt`, `${seoCtx.origin}/llms-full.txt`);
       void submitIndexNowUrls(event, touchedUrls, { reason: "batch_geo_autofill" }).catch(() => {
       });
     }

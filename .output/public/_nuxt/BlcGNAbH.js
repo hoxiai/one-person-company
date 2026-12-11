@@ -1,0 +1,1 @@
+import{p as a}from"./dlqlNOWU.js";import{m as r,aK as o,o as s,c as n}from"./CTTch6IO.js";import"./nr3ZW0GE.js";import"./DpSqjn9J.js";import"./CfYFMnge.js";const d=r({__name:"releases",async setup(m){let e,t;return[e,t]=o(()=>a("/admin/settings/releases",{replace:!0})),await e,t(),(p,i)=>(s(),n("div"))}});export{d as default};

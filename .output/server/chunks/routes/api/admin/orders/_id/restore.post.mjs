@@ -1,11 +1,12 @@
-import { d as defineEventHandler, c as getRequestLocale, f as getRouterParam, e as createError, b as db, M as orders, a2 as ORDER_PAY_STATUS, aM as ORDER_STATUS, s as setAuditMeta } from '../../../../../nitro/nitro.mjs';
-import { eq } from 'drizzle-orm';
+import { d as defineEventHandler, c as getRequestLocale, f as getRouterParam, e as createError, b as db, Q as orders, a7 as ORDER_PAY_STATUS, aT as ORDER_STATUS, b3 as orderMetaPathRemove, aE as getAffectedRows, s as setAuditMeta } from '../../../../../nitro/nitro.mjs';
+import { eq, and } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
 import 'node:fs';
 import 'zod';
-import 'crypto';
+import 'node:fs/promises';
 import 'node:path';
+import 'crypto';
 import '@nuxthub/blob';
 import 'node:http';
 import 'node:https';
@@ -23,7 +24,6 @@ import 'drizzle-orm/sqlite-core';
 import 'drizzle-orm/mysql-core';
 import 'maxmind';
 import 'node:os';
-import 'node:fs/promises';
 import 'fs';
 import 'path';
 import 'node:url';
@@ -73,12 +73,14 @@ const restore_post = defineEventHandler(async (event) => {
   if (targetPayStatus === "deleted") {
     targetPayStatus = (deletedMeta == null ? void 0 : deletedMeta.previous_pay_status) && deletedMeta.previous_pay_status !== "deleted" ? deletedMeta.previous_pay_status : ORDER_PAY_STATUS.PENDING;
   }
-  delete meta.deleted_meta;
-  await db.update(orders).set({
+  const restored = await db.update(orders).set({
     status: targetStatus,
     payStatus: targetPayStatus,
-    metaData: meta
-  }).where(eq(orders.id, id));
+    metaData: orderMetaPathRemove(["deleted_meta"])
+  }).where(and(eq(orders.id, id), eq(orders.status, order.status), eq(orders.payStatus, order.payStatus)));
+  if (!getAffectedRows(restored)) {
+    throw createError({ statusCode: 409, message: locale === "zh" ? "\u8BA2\u5355\u72B6\u6001\u5DF2\u53D8\u5316\uFF0C\u8BF7\u5237\u65B0\u540E\u91CD\u8BD5" : "Order changed; refresh before retrying" });
+  }
   setAuditMeta(event, {
     summary: `Restored order ${id} from trash`,
     details: {

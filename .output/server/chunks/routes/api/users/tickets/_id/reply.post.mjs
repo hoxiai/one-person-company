@@ -1,11 +1,12 @@
-import { d as defineEventHandler, aP as getUserSession, e as createError, f as getRouterParam, v as tickets, b as db, r as readBody, z as normalizeTicketAttachments, y as ticketMessages, eW as notifyCustomerMessage } from '../../../../../nitro/nitro.mjs';
+import { d as defineEventHandler, aZ as getUserSession, e as createError, f as getRouterParam, v as tickets, b as db, r as readBody, A as normalizeTicketAttachments, z as ticketMessages, fh as resolveTicketStatusOnCustomerReply, fi as notifyCustomerMessage } from '../../../../../nitro/nitro.mjs';
 import { or, eq, and } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
 import 'node:fs';
 import 'zod';
-import 'crypto';
+import 'node:fs/promises';
 import 'node:path';
+import 'crypto';
 import '@nuxthub/blob';
 import 'node:http';
 import 'node:https';
@@ -23,7 +24,6 @@ import 'drizzle-orm/sqlite-core';
 import 'drizzle-orm/mysql-core';
 import 'maxmind';
 import 'node:os';
-import 'node:fs/promises';
 import 'fs';
 import 'path';
 import 'node:url';
@@ -73,7 +73,7 @@ const reply_post = defineEventHandler(async (event) => {
     attachments,
     createdAt: /* @__PURE__ */ new Date()
   }).returning();
-  const newStatus = ticket.status === "resolved" || ticket.status === "auto_resolved" ? "in_progress" : ticket.status;
+  const newStatus = resolveTicketStatusOnCustomerReply(ticket.status);
   await db.update(tickets).set({
     ...ticket.userId ? {} : { userId },
     status: newStatus,

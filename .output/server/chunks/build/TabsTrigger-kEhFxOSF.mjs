@@ -1,4 +1,4 @@
-import { a4 as useDirection, S as useForwardExpose, R as useVModel, ag as useId, U as Primitive, aF as RovingFocusGroup_default, aE as useResizeObserver, aG as RovingFocusItem_default, ah as Presence_default, W as createContext } from './server.mjs';
+import { J as useDirection, p as useForwardExpose, o as useVModel, H as useId, P as Primitive, aF as RovingFocusGroup_default, aG as useResizeObserver, aH as RovingFocusItem_default, Q as Presence_default, s as createContext } from './server.mjs';
 import { defineComponent, toRefs, ref, shallowRef, openBlock, createBlock, unref, withCtx, renderSlot, createVNode, watch, watchPostEffect, computed, mergeProps, createCommentVNode, withKeys, withModifiers, normalizeStyle } from 'vue';
 
 const [injectTabsRootContext, provideTabsRootContext] = createContext("TabsRoot");

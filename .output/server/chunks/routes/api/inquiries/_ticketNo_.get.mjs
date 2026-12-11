@@ -1,11 +1,12 @@
-import { d as defineEventHandler, f as getRouterParam, e as createError, g as getQuery, aP as getUserSession, b as db, v as tickets, y as ticketMessages, A as ticketUnreadCounts, B as serializeTicketReadState } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, f as getRouterParam, e as createError, g as getQuery, aZ as getUserSession, b as db, v as tickets, D as fetchTicketMessagesPage, B as ticketUnreadCounts, C as serializeTicketReadState } from '../../../nitro/nitro.mjs';
 import crypto from 'node:crypto';
-import { eq, asc } from 'drizzle-orm';
+import { eq } from 'drizzle-orm';
 import 'node:http2';
 import 'node:fs';
 import 'zod';
-import 'crypto';
+import 'node:fs/promises';
 import 'node:path';
+import 'crypto';
 import '@nuxthub/blob';
 import 'node:http';
 import 'node:https';
@@ -23,7 +24,6 @@ import 'drizzle-orm/sqlite-core';
 import 'drizzle-orm/mysql-core';
 import 'maxmind';
 import 'node:os';
-import 'node:fs/promises';
 import 'fs';
 import 'path';
 import 'node:url';
@@ -64,14 +64,15 @@ const _ticketNo__get = defineEventHandler(async (event) => {
   if (!isOwnerBySession && !isOwnerByToken) {
     throw createError({ statusCode: 403, statusMessage: "\u65E0\u6743\u67E5\u770B\u8BE5\u54A8\u8BE2\u8BB0\u5F55" });
   }
-  const messages = await db.select().from(ticketMessages).where(eq(ticketMessages.ticketId, ticket.id)).orderBy(asc(ticketMessages.createdAt));
+  const { messages, messagesMeta } = await fetchTicketMessagesPage(ticket.id, query);
   const { accessToken: _omit, ...safeTicket } = ticket;
   const unreadCounts = await ticketUnreadCounts([ticket.id], "user");
   return {
     code: 200,
     data: {
       ticket: { ...safeTicket, readState: serializeTicketReadState(ticket), unreadCount: unreadCounts.get(ticket.id) || 0 },
-      messages
+      messages,
+      messagesMeta
     }
   };
 });

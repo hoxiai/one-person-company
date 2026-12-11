@@ -1,11 +1,12 @@
-import { d as defineEventHandler, c as getRequestLocale, f as getRouterParam, e as createError, r as readBody, b as db, b9 as posts, ba as assertPostMutable, bc as notifyIndexNowEntityChange } from '../../../../../nitro/nitro.mjs';
+import { d as defineEventHandler, c as getRequestLocale, f as getRouterParam, e as createError, r as readBody, b as db, bp as posts, bq as assertPostMutable, bs as notifyIndexNowEntityChange } from '../../../../../nitro/nitro.mjs';
 import { eq } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
 import 'node:fs';
 import 'zod';
-import 'crypto';
+import 'node:fs/promises';
 import 'node:path';
+import 'crypto';
 import '@nuxthub/blob';
 import 'node:http';
 import 'node:https';
@@ -23,7 +24,6 @@ import 'drizzle-orm/sqlite-core';
 import 'drizzle-orm/mysql-core';
 import 'maxmind';
 import 'node:os';
-import 'node:fs/promises';
 import 'fs';
 import 'path';
 import 'node:url';
@@ -61,7 +61,8 @@ const status_patch = defineEventHandler(async (event) => {
     notifyIndexNowEntityChange(event, {
       entityType: "post",
       slug: updatedPost.slug,
-      locale: updatedPost.locale
+      locale: updatedPost.locale,
+      metaData: updatedPost.metaData
     });
   }
   return {

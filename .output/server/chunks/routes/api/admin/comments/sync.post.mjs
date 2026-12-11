@@ -1,11 +1,12 @@
-import { d as defineEventHandler, r as readBody, e as createError, K as syncExternalComments } from '../../../../nitro/nitro.mjs';
+import { d as defineEventHandler, r as readBody, e as createError, O as syncExternalComments } from '../../../../nitro/nitro.mjs';
 import 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
 import 'node:fs';
 import 'zod';
-import 'crypto';
+import 'node:fs/promises';
 import 'node:path';
+import 'crypto';
 import '@nuxthub/blob';
 import 'node:http';
 import 'node:https';
@@ -23,7 +24,6 @@ import 'drizzle-orm/sqlite-core';
 import 'drizzle-orm/mysql-core';
 import 'maxmind';
 import 'node:os';
-import 'node:fs/promises';
 import 'fs';
 import 'path';
 import 'node:url';
@@ -85,9 +85,13 @@ const sync_post = defineEventHandler(async (event) => {
       message: `\u6210\u529F\u6293\u53D6 ${sourceName} \u8BC4\u8BBA ${result.totalFetched} \u6761\uFF0C\u65B0\u589E\u5BFC\u5165 ${result.insertedCount} \u6761\uFF0C\u8DF3\u8FC7\u5DF2\u5B58\u5728 ${result.skippedCount} \u6761`
     };
   } catch (err) {
+    const rawCode = Number(err == null ? void 0 : err.statusCode);
+    const statusCode = Number.isInteger(rawCode) && rawCode >= 400 && rawCode < 600 ? rawCode : 500;
+    const detail = (err == null ? void 0 : err.message) || (err == null ? void 0 : err.statusMessage) || "\u540C\u6B65\u5916\u90E8\u8BC4\u8BBA\u5931\u8D25";
     throw createError({
-      statusCode: 500,
-      statusMessage: (err == null ? void 0 : err.message) || `\u540C\u6B65\u5916\u90E8\u8BC4\u8BBA\u5931\u8D25`
+      statusCode,
+      statusMessage: typeof (err == null ? void 0 : err.statusMessage) === "string" && /^[\x20-\x7E]{1,80}$/.test(err.statusMessage) ? err.statusMessage : "External Comment Sync Failed",
+      message: detail
     });
   }
 });

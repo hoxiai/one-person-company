@@ -1,11 +1,12 @@
-import { d as defineEventHandler, c as getRequestLocale, f as getRouterParam, e as createError, r as readBody, b as db, b9 as posts, ba as assertPostMutable, bb as normalizePostLocale, bc as notifyIndexNowEntityChange, bd as notifySubscribersOnPostPublished, be as findUniqueViolation } from '../../../../nitro/nitro.mjs';
+import { d as defineEventHandler, c as getRequestLocale, f as getRouterParam, e as createError, r as readBody, b as db, bp as posts, bq as assertPostMutable, br as normalizePostLocale, bs as notifyIndexNowEntityChange, bt as notifySubscribersOnPostPublished, bu as findUniqueViolation } from '../../../../nitro/nitro.mjs';
 import { eq } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
 import 'node:fs';
 import 'zod';
-import 'crypto';
+import 'node:fs/promises';
 import 'node:path';
+import 'crypto';
 import '@nuxthub/blob';
 import 'node:http';
 import 'node:https';
@@ -23,7 +24,6 @@ import 'drizzle-orm/sqlite-core';
 import 'drizzle-orm/mysql-core';
 import 'maxmind';
 import 'node:os';
-import 'node:fs/promises';
 import 'fs';
 import 'path';
 import 'node:url';
@@ -92,7 +92,8 @@ const _id__put = defineEventHandler(async (event) => {
       notifyIndexNowEntityChange(event, {
         entityType: "post",
         slug: updatedPost.slug,
-        locale: updatedPost.locale
+        locale: updatedPost.locale,
+        metaData: updatedPost.metaData
       });
     }
     let newsletterResult = null;

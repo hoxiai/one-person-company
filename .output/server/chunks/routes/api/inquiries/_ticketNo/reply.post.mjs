@@ -1,11 +1,12 @@
-import { d as defineEventHandler, an as resolveClientIp, ao as checkIpRateLimit, e as createError, f as getRouterParam, r as readBody, g as getQuery, z as normalizeTicketAttachments, aP as getUserSession, b as db, v as tickets, y as ticketMessages, eW as notifyCustomerMessage } from '../../../../nitro/nitro.mjs';
+import { d as defineEventHandler, as as resolveClientIp, at as checkIpRateLimit, e as createError, f as getRouterParam, r as readBody, g as getQuery, A as normalizeTicketAttachments, aZ as getUserSession, b as db, v as tickets, z as ticketMessages, fh as resolveTicketStatusOnCustomerReply, fi as notifyCustomerMessage } from '../../../../nitro/nitro.mjs';
 import crypto from 'node:crypto';
 import { eq } from 'drizzle-orm';
 import 'node:http2';
 import 'node:fs';
 import 'zod';
-import 'crypto';
+import 'node:fs/promises';
 import 'node:path';
+import 'crypto';
 import '@nuxthub/blob';
 import 'node:http';
 import 'node:https';
@@ -23,7 +24,6 @@ import 'drizzle-orm/sqlite-core';
 import 'drizzle-orm/mysql-core';
 import 'maxmind';
 import 'node:os';
-import 'node:fs/promises';
 import 'fs';
 import 'path';
 import 'node:url';
@@ -94,7 +94,7 @@ const reply_post = defineEventHandler(async (event) => {
     attachments,
     createdAt: /* @__PURE__ */ new Date()
   }).returning();
-  const nextStatus = ticket.status === "resolved" || ticket.status === "auto_resolved" ? "in_progress" : ticket.status;
+  const nextStatus = resolveTicketStatusOnCustomerReply(ticket.status);
   const mergedContext = incomingContext ? {
     ...ticket.context && typeof ticket.context === "object" ? ticket.context : {},
     ...incomingContext

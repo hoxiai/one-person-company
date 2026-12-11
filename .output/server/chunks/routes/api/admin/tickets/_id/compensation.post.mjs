@@ -1,11 +1,12 @@
-import { d as defineEventHandler, f as getRouterParam, e as createError, b as db, v as tickets, r as readBody, d1 as usesExternalWallet, d7 as getHeader, d8 as creditExternalWalletCompensation, d9 as changeBalance, y as ticketMessages, D as notifications } from '../../../../../nitro/nitro.mjs';
+import { d as defineEventHandler, f as getRouterParam, e as createError, b as db, v as tickets, r as readBody, di as usesExternalWallet, dq as getHeader, dr as creditExternalWalletCompensation, ds as changeBalance, z as ticketMessages, dt as resolveTicketStatusOnCompensation, G as notifications } from '../../../../../nitro/nitro.mjs';
 import { eq } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
 import 'node:fs';
 import 'zod';
-import 'crypto';
+import 'node:fs/promises';
 import 'node:path';
+import 'crypto';
 import '@nuxthub/blob';
 import 'node:http';
 import 'node:https';
@@ -23,7 +24,6 @@ import 'drizzle-orm/sqlite-core';
 import 'drizzle-orm/mysql-core';
 import 'maxmind';
 import 'node:os';
-import 'node:fs/promises';
 import 'fs';
 import 'path';
 import 'node:url';
@@ -105,7 +105,9 @@ ${actionSummary}${balanceLine}`,
     attachments: null,
     createdAt: /* @__PURE__ */ new Date()
   }).returning();
+  const nextStatus = resolveTicketStatusOnCompensation(ticket.status);
   await db.update(tickets).set({
+    ...nextStatus ? { status: nextStatus } : {},
     lastRepliedAt: /* @__PURE__ */ new Date(),
     lastRepliedBy: "admin",
     updatedAt: /* @__PURE__ */ new Date()

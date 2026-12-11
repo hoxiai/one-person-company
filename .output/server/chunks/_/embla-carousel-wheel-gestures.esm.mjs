@@ -730,5 +730,5 @@ function WheelGesturesPlugin(userOptions) {
   return self;
 }
 
-export { WheelGesturesPlugin };
+export { WheelGesturesPlugin, WheelGesturesPlugin as default };
 //# sourceMappingURL=embla-carousel-wheel-gestures.esm.mjs.map

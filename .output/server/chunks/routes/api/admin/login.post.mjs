@@ -1,10 +1,11 @@
-import { d as defineEventHandler, c as getRequestLocale, an as resolveClientIp, ao as checkIpRateLimit, e as createError, r as readBody, ap as getAdminLoginSecurityState, aq as consumeCaptchaTicket, b as db, h as admins, ar as verifyPassword, as as clearAdminLoginFailure, m as setUserSession, i as isSuperAdmin, n as normalizePermissions, k as adminTokens, at as recordOperationFromEvent, au as recordAdminLoginFailure } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, c as getRequestLocale, as as resolveClientIp, at as checkIpRateLimit, e as createError, r as readBody, au as getAdminLoginSecurityState, av as consumeCaptchaTicket, b as db, h as admins, aw as verifyPassword, ax as clearAdminLoginFailure, m as replaceCleanUserSession, i as isSuperAdmin, n as normalizePermissions, k as adminTokens, ay as recordOperationFromEvent, az as recordAdminLoginFailure } from '../../../nitro/nitro.mjs';
 import crypto from 'crypto';
 import { eq, and, or, isNull, gt } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
 import 'node:fs';
 import 'zod';
+import 'node:fs/promises';
 import 'node:path';
 import '@nuxthub/blob';
 import 'node:http';
@@ -23,7 +24,6 @@ import 'drizzle-orm/sqlite-core';
 import 'drizzle-orm/mysql-core';
 import 'maxmind';
 import 'node:os';
-import 'node:fs/promises';
 import 'fs';
 import 'path';
 import 'node:url';
@@ -123,14 +123,13 @@ const login_post = defineEventHandler(async (event) => {
   clearAdminLoginFailure(ip, username);
   const permsRaw = user.permissions;
   const permissions = Array.isArray(permsRaw) ? permsRaw : void 0;
-  await setUserSession(event, {
+  await replaceCleanUserSession(event, {
     admin: {
       id: user.id,
       username: user.username,
       role: "admin",
       permissions
     },
-    user: void 0,
     loggedInAt: /* @__PURE__ */ new Date()
   });
   let issuedToken;

@@ -1,11 +1,12 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { d as defineEventHandler, e as createError, aO as setHeader, d7 as getHeader, f0 as setResponseStatus, gI as sendStream } from '../../nitro/nitro.mjs';
+import { d as defineEventHandler, aY as setHeader, dq as getHeader, e as createError, fp as setResponseStatus, hc as sendStream } from '../../nitro/nitro.mjs';
 import { blob } from '@nuxthub/blob';
 import 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
 import 'zod';
+import 'node:fs/promises';
 import 'crypto';
 import 'node:http';
 import 'node:https';
@@ -23,7 +24,6 @@ import 'drizzle-orm/sqlite-core';
 import 'drizzle-orm/mysql-core';
 import 'maxmind';
 import 'node:os';
-import 'node:fs/promises';
 import 'fs';
 import 'path';
 import 'node:url';
@@ -37,6 +37,7 @@ import 'node:child_process';
 
 const CONTENT_TYPES = {
   ".avif": "image/avif",
+  ".gif": "image/gif",
   ".ico": "image/vnd.microsoft.icon",
   ".jpeg": "image/jpeg",
   ".jpg": "image/jpeg",
@@ -49,11 +50,20 @@ const CONTENT_TYPES = {
 };
 const ____slug_ = defineEventHandler(async (event) => {
   var _a;
-  const slug = ((_a = event.context.params) == null ? void 0 : _a.slug) || "";
+  const notFound = () => createError({ statusCode: 404, statusMessage: "File Not Found" });
+  let slug;
+  try {
+    slug = decodeURIComponent(((_a = event.context.params) == null ? void 0 : _a.slug) || "");
+  } catch {
+    throw notFound();
+  }
+  if (/[\\%\u0000-\u001f\u007f]/.test(slug) || slug.split("/").some((segment) => !segment || segment.startsWith("."))) {
+    throw notFound();
+  }
   const uploadsRoot = path.resolve(process.cwd(), "uploads");
   const filePath = path.resolve(uploadsRoot, slug);
   if (filePath !== uploadsRoot && !filePath.startsWith(uploadsRoot + path.sep)) {
-    throw createError({ statusCode: 404, statusMessage: "File Not Found" });
+    throw notFound();
   }
   if (fs.existsSync(filePath) && fs.lstatSync(filePath).isFile()) {
     const size = fs.statSync(filePath).size;
@@ -83,13 +93,7 @@ const ____slug_ = defineEventHandler(async (event) => {
     setHeader(event, "Content-Length", String(size));
     return sendStream(event, fs.createReadStream(filePath));
   }
-  if (slug && filePath !== uploadsRoot) {
-    return blob.serve(event, `uploads/${slug}`);
-  }
-  throw createError({
-    statusCode: 404,
-    statusMessage: "File Not Found"
-  });
+  return blob.serve(event, `uploads/${slug}`);
 });
 
 export { ____slug_ as default };

@@ -1,5 +1,5 @@
 import { computed, unref } from 'vue';
-import { aq as get } from './server.mjs';
+import { D as get } from './server.mjs';
 
 function useFilter$1(options) {
   const computedOptions = computed(() => unref(options));

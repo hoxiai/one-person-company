@@ -1,11 +1,12 @@
-import { d as defineEventHandler, gy as collectGeoCorpus, gA as renderLlmsTxt, aO as setHeader, e as createError } from '../nitro/nitro.mjs';
+import { d as defineEventHandler, h2 as collectGeoCorpus, h4 as renderLlmsTxt, aY as setHeader, e as createError } from '../nitro/nitro.mjs';
 import 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
 import 'node:fs';
 import 'zod';
-import 'crypto';
+import 'node:fs/promises';
 import 'node:path';
+import 'crypto';
 import '@nuxthub/blob';
 import 'node:http';
 import 'node:https';
@@ -23,7 +24,6 @@ import 'drizzle-orm/sqlite-core';
 import 'drizzle-orm/mysql-core';
 import 'maxmind';
 import 'node:os';
-import 'node:fs/promises';
 import 'fs';
 import 'path';
 import 'node:url';
@@ -41,7 +41,7 @@ const llms_txt_get = defineEventHandler(async (event) => {
     const body = renderLlmsTxt(corpus);
     setHeader(event, "content-type", "text/plain; charset=utf-8");
     setHeader(event, "cache-control", "public, max-age=300, stale-while-revalidate=3600");
-    setHeader(event, "x-robots-tag", "index, follow");
+    setHeader(event, "x-robots-tag", "noindex, follow");
     return body;
   } catch (error) {
     console.error("Failed to generate llms.txt:", error);

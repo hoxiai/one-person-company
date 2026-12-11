@@ -1,11 +1,12 @@
-import { d as defineEventHandler, an as resolveClientIp, ao as checkIpRateLimit, e as createError, aP as getUserSession, dQ as getCookie, r as readBody, z as normalizeTicketAttachments, b as db, v as tickets, y as ticketMessages, eX as diagnoseTicketIssue, eW as notifyCustomerMessage } from '../../nitro/nitro.mjs';
+import { d as defineEventHandler, as as resolveClientIp, at as checkIpRateLimit, e as createError, aZ as getUserSession, eb as getCookie, r as readBody, A as normalizeTicketAttachments, b as db, v as tickets, fj as TICKET_RESUMABLE_STATUSES, z as ticketMessages, fk as diagnoseTicketIssue, fh as resolveTicketStatusOnCustomerReply, fi as notifyCustomerMessage } from '../../nitro/nitro.mjs';
 import crypto from 'node:crypto';
 import { eq, and, or, inArray, desc, asc } from 'drizzle-orm';
 import 'node:http2';
 import 'node:fs';
 import 'zod';
-import 'crypto';
+import 'node:fs/promises';
 import 'node:path';
+import 'crypto';
 import '@nuxthub/blob';
 import 'node:http';
 import 'node:https';
@@ -23,7 +24,6 @@ import 'drizzle-orm/sqlite-core';
 import 'drizzle-orm/mysql-core';
 import 'maxmind';
 import 'node:os';
-import 'node:fs/promises';
 import 'fs';
 import 'path';
 import 'node:url';
@@ -123,7 +123,7 @@ const index_post = defineEventHandler(async (event) => {
       const [candidate] = await db.select().from(tickets).where(
         and(
           userEmail ? or(eq(tickets.userId, userId), eq(tickets.contactEmail, userEmail)) : eq(tickets.userId, userId),
-          inArray(tickets.status, ["open", "in_progress", "auto_resolved"])
+          inArray(tickets.status, [...TICKET_RESUMABLE_STATUSES])
         )
       ).orderBy(desc(tickets.lastRepliedAt)).limit(1);
       if (candidate) existingTicket = candidate;
@@ -158,7 +158,7 @@ const index_post = defineEventHandler(async (event) => {
           createdAt: new Date(now.getTime() + 500)
         });
       }
-      const nextStatus = existingTicket.status === "resolved" || existingTicket.status === "auto_resolved" ? "in_progress" : existingTicket.status;
+      const nextStatus = resolveTicketStatusOnCustomerReply(existingTicket.status);
       const mergedContext = {
         ...existingTicket.context && typeof existingTicket.context === "object" ? existingTicket.context : {},
         ...context

@@ -1,11 +1,12 @@
-import { d as defineEventHandler, g as getQuery, P as getConfiguredTimezone, Q as getStartOfDayUtc, R as shiftZonedDay, S as getRequestHost, b as db, M as orders, q as products, T as subscriptions, w as users, U as topups, v as tickets, V as newsletterSubscribers, W as promoInviteRelations, G as comments, X as promoApplications, Y as emailLogs, Z as logs, _ as paymentFailures, $ as paymentMethods, a0 as emailProviders, a1 as buildLocaleCurrencyQuote, a2 as ORDER_PAY_STATUS, N as aggregateOrderAccountingTotals, a3 as resolveOrderCurrencyAmounts, a4 as getCurrencyTotal, p as cards, a5 as toZonedDateKey, a6 as getCurrentHour, a7 as buildApayDashboardTelemetry, a8 as isVisitorRollupEnabled, a9 as resolveRollupSiteHost, aa as ensureRollupRange, ab as loadRollupDashboardTraffic, ac as buildRawDashboardTraffic, ad as loadVisitorReport, ae as createRollupBackgroundScheduler } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, g as getQuery, T as getConfiguredTimezone, U as getStartOfDayUtc, V as shiftZonedDay, W as getRequestHost, b as db, Q as orders, q as products, X as subscriptions, x as users, Y as topups, v as tickets, Z as TICKET_STAFF_ATTENTION_STATUSES, _ as newsletterSubscribers, $ as promoInviteRelations, K as comments, a0 as promoApplications, a1 as emailLogs, a2 as logs, a3 as paymentFailures, a4 as paymentMethods, a5 as emailProviders, a6 as buildLocaleCurrencyQuote, a7 as ORDER_PAY_STATUS, R as aggregateOrderAccountingTotals, a8 as resolveOrderCurrencyAmounts, a9 as getCurrencyTotal, p as cards, aa as toZonedDateKey, ab as getCurrentHour, ac as buildApayDashboardTelemetry, ad as isVisitorRollupEnabled, ae as resolveRollupSiteHost, af as ensureRollupRange, ag as loadRollupDashboardTraffic, ah as buildRawDashboardTraffic, ai as loadVisitorReport, aj as createRollupBackgroundScheduler } from '../../../nitro/nitro.mjs';
 import { sql, eq, and, or, isNull, gt, inArray, gte, lt, desc } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
 import 'node:fs';
 import 'zod';
-import 'crypto';
+import 'node:fs/promises';
 import 'node:path';
+import 'crypto';
 import '@nuxthub/blob';
 import 'node:http';
 import 'node:https';
@@ -23,7 +24,6 @@ import 'drizzle-orm/sqlite-core';
 import 'drizzle-orm/mysql-core';
 import 'maxmind';
 import 'node:os';
-import 'node:fs/promises';
 import 'fs';
 import 'path';
 import 'node:url';
@@ -158,7 +158,7 @@ const dashboard_get = defineEventHandler(async (event) => {
     ))),
     safeCount(db.select({ count: sql`count(*)` }).from(users)),
     safeCount(db.select({ count: sql`count(*)` }).from(topups).where(and(isNull(topups.archivedAt), inArray(topups.status, ["paid", "crediting", "credit_failed", "review_required"])))),
-    safeCount(db.select({ count: sql`count(*)` }).from(tickets).where(inArray(tickets.status, ["open", "in_progress"]))),
+    safeCount(db.select({ count: sql`count(*)` }).from(tickets).where(inArray(tickets.status, [...TICKET_STAFF_ATTENTION_STATUSES]))),
     safeCount(db.select({ count: sql`count(*)` }).from(users).where(and(gte(users.createdAt, periodStart), lt(users.createdAt, now)))),
     safeCount(db.select({ count: sql`count(*)` }).from(newsletterSubscribers).where(eq(newsletterSubscribers.status, "active"))),
     safeCount(db.select({ count: sql`count(*)` }).from(promoInviteRelations)),

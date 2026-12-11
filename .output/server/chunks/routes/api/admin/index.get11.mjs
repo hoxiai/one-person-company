@@ -1,11 +1,12 @@
-import { d as defineEventHandler, g as getQuery, v as tickets, w as users, b as db, u as ticketReadColumns, y as ticketMessages, z as normalizeTicketAttachments, A as ticketUnreadCounts, B as serializeTicketReadState } from '../../../nitro/nitro.mjs';
-import { eq, or, like, and, desc, count, inArray } from 'drizzle-orm';
+import { d as defineEventHandler, g as getQuery, dw as ticketHasUnreadMessages, u as parseTicketStatusFilter, v as tickets, x as users, b as db, w as ticketReadColumns, z as ticketMessages, A as normalizeTicketAttachments, B as ticketUnreadCounts, C as serializeTicketReadState, dx as createEmptyTicketStatusSummary } from '../../../nitro/nitro.mjs';
+import { eq, inArray, or, like, and, desc, count } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
 import 'node:fs';
 import 'zod';
-import 'crypto';
+import 'node:fs/promises';
 import 'node:path';
+import 'crypto';
 import '@nuxthub/blob';
 import 'node:http';
 import 'node:https';
@@ -23,7 +24,6 @@ import 'drizzle-orm/sqlite-core';
 import 'drizzle-orm/mysql-core';
 import 'maxmind';
 import 'node:os';
-import 'node:fs/promises';
 import 'fs';
 import 'path';
 import 'node:url';
@@ -46,8 +46,16 @@ const index_get = defineEventHandler(async (event) => {
   const priority = typeof query.priority === "string" && query.priority.trim() ? query.priority.trim() : "";
   const keyword = typeof query.keyword === "string" && query.keyword.trim() ? query.keyword.trim() : "";
   const conditions = [];
+  if (query.unread === "1") conditions.push(ticketHasUnreadMessages("admin"));
   if (status) {
-    conditions.push(eq(tickets.status, status));
+    const parsedStatuses = parseTicketStatusFilter(status);
+    if (parsedStatuses.length === 1) {
+      conditions.push(eq(tickets.status, parsedStatuses[0]));
+    } else if (parsedStatuses.length > 1) {
+      conditions.push(inArray(tickets.status, parsedStatuses));
+    } else {
+      conditions.push(eq(tickets.status, status));
+    }
   }
   if (category) {
     conditions.push(eq(tickets.category, category));
@@ -138,14 +146,7 @@ const index_get = defineEventHandler(async (event) => {
     };
   });
   const total = Number(((_b = totalResult[0]) == null ? void 0 : _b.total) || 0);
-  const summary = {
-    all: 0,
-    open: 0,
-    in_progress: 0,
-    auto_resolved: 0,
-    resolved: 0,
-    closed: 0
-  };
+  const summary = createEmptyTicketStatusSummary();
   for (const item of statusCounts) {
     const cnt = Number(item.count || 0);
     summary.all += cnt;

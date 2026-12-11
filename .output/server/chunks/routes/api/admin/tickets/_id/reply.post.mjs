@@ -1,11 +1,12 @@
-import { d as defineEventHandler, f as getRouterParam, e as createError, b as db, v as tickets, r as readBody, z as normalizeTicketAttachments, y as ticketMessages, D as notifications, w as users, x as settings, E as getRequestURL, F as sendEmail } from '../../../../../nitro/nitro.mjs';
+import { d as defineEventHandler, f as getRouterParam, e as createError, b as db, v as tickets, r as readBody, A as normalizeTicketAttachments, F as resolveTicketStatusOnAdminReply, z as ticketMessages, G as notifications, x as users, y as settings, H as getRequestURL, I as sendEmail } from '../../../../../nitro/nitro.mjs';
 import { eq } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
 import 'node:fs';
 import 'zod';
-import 'crypto';
+import 'node:fs/promises';
 import 'node:path';
+import 'crypto';
 import '@nuxthub/blob';
 import 'node:http';
 import 'node:https';
@@ -23,7 +24,6 @@ import 'drizzle-orm/sqlite-core';
 import 'drizzle-orm/mysql-core';
 import 'maxmind';
 import 'node:os';
-import 'node:fs/promises';
 import 'fs';
 import 'path';
 import 'node:url';
@@ -57,6 +57,11 @@ const reply_post = defineEventHandler(async (event) => {
   if (!content && !(attachments == null ? void 0 : attachments.length)) {
     throw createError({ statusCode: 400, statusMessage: "\u56DE\u590D\u5185\u5BB9\u4E0D\u80FD\u4E3A\u7A7A" });
   }
+  const statusDecision = resolveTicketStatusOnAdminReply(ticket.status, statusAfterReply);
+  if (!statusDecision.ok) {
+    throw createError({ statusCode: 400, statusMessage: statusDecision.error });
+  }
+  const targetStatus = statusDecision.status;
   const [createdMessage] = await db.insert(ticketMessages).values({
     ticketId,
     senderType: "admin",
@@ -66,12 +71,6 @@ const reply_post = defineEventHandler(async (event) => {
     attachments,
     createdAt: /* @__PURE__ */ new Date()
   }).returning();
-  let targetStatus = ticket.status;
-  if (statusAfterReply && ["in_progress", "resolved", "closed"].includes(statusAfterReply)) {
-    targetStatus = statusAfterReply;
-  } else if (ticket.status === "open") {
-    targetStatus = "in_progress";
-  }
   await db.update(tickets).set({
     status: targetStatus,
     lastRepliedAt: /* @__PURE__ */ new Date(),
@@ -137,7 +136,8 @@ const reply_post = defineEventHandler(async (event) => {
   return {
     code: 200,
     message: "\u56DE\u590D\u6210\u529F",
-    data: createdMessage
+    data: createdMessage,
+    ticketStatus: targetStatus
   };
 });
 

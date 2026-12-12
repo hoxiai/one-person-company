@@ -1,1 +1,0 @@
-import{a4 as e}from"./dlqlNOWU.js";import{o,c as r}from"./CTTch6IO.js";import"./nr3ZW0GE.js";import"./DpSqjn9J.js";import"./CfYFMnge.js";const t={};function a(c,n){return o(),r("div")}const f=Object.assign(e(t,[["render",a]]),{__name:"HoxiParticleCanvas"});export{f as default};

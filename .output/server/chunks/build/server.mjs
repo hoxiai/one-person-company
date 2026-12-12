@@ -864,259 +864,259 @@ const _routes = [
     name: "admin-posts-categories",
     path: "/admin/posts/categories",
     meta: __nuxt_page_meta$v || {},
-    component: () => import('./categories-CO_VqIuQ.mjs')
+    component: () => import('./categories-D2SLjKue.mjs')
   },
   {
     name: "admin-posts-create",
     path: "/admin/posts/create",
     meta: __nuxt_page_meta$u || {},
-    component: () => import('./create-Db9Fy_fw.mjs')
+    component: () => import('./create-HZn0Eafa.mjs')
   },
   {
     name: "admin-products-create",
     path: "/admin/products/create",
     meta: __nuxt_page_meta$t || {},
-    component: () => import('./create-Cc8J-Jqv.mjs')
+    component: () => import('./create-P3V1c663.mjs')
   },
   {
     name: "admin-settings-authorization",
     path: "/admin/settings/authorization",
     meta: __nuxt_page_meta$s || {},
-    component: () => import('./authorization-Cfq-9iIf.mjs')
+    component: () => import('./authorization-B-KA95V-.mjs')
   },
   {
     name: "admin-settings-extensions",
     path: "/admin/settings/extensions",
     meta: __nuxt_page_meta$r || {},
-    component: () => import('./extensions-P-fIYCBk.mjs')
+    component: () => import('./extensions-BCksyf61.mjs')
   },
   {
     name: "admin-settings-manages",
     path: "/admin/settings/manages",
     meta: __nuxt_page_meta$q || {},
-    component: () => import('./manages-DdSJcch0.mjs')
+    component: () => import('./manages-aHEUsqGV.mjs')
   },
   {
     name: "admin-settings-product-presets",
     path: "/admin/settings/product-presets",
     meta: __nuxt_page_meta$p || {},
-    component: () => import('./product-presets-DFoNCixk.mjs')
+    component: () => import('./product-presets-OyAVlKAW.mjs')
   },
   {
     name: "admin-settings-releases",
     path: "/admin/settings/releases",
     meta: __nuxt_page_meta$o || {},
-    component: () => import('./releases-Ck3Adxv_.mjs')
+    component: () => import('./releases-DphuNUy0.mjs')
   },
   {
     name: "admin-settings-themes",
     path: "/admin/settings/themes",
     meta: __nuxt_page_meta$n || {},
-    component: () => import('./themes-BBl1VINL.mjs')
+    component: () => import('./themes-CWmt6QPI.mjs')
   },
   {
     name: "admin-posts-id",
     path: "/admin/posts/:id()",
     meta: __nuxt_page_meta$m || {},
-    component: () => import('./_id_-BQxQae6_.mjs')
+    component: () => import('./_id_-Ceb5VJwX.mjs')
   },
   {
     name: "admin-products-id",
     path: "/admin/products/:id()",
     meta: __nuxt_page_meta$l || {},
-    component: () => import('./_id_-BXDIUsFh.mjs')
+    component: () => import('./_id_-BudbZzhp.mjs')
   },
   {
     name: "admin-extensions-slug",
     path: "/admin/extensions/:slug(.*)*",
     meta: __nuxt_page_meta$k || {},
-    component: () => import('./_...slug_-rssWpbwv.mjs')
+    component: () => import('./_...slug_-9qeOVFpQ.mjs')
   },
   {
     name: "admin-plugins-slug",
     path: "/admin/plugins/:slug(.*)*",
     meta: __nuxt_page_meta$j || {},
-    component: () => import('./_...slug_-CdEVKvQ5.mjs')
+    component: () => import('./_...slug_-DgRYFii_.mjs')
   },
   {
     name: "user-plugins-slug___en",
     path: "/user/plugins/:slug(.*)*",
-    component: () => import('./_...slug_-BMbehUP5.mjs')
+    component: () => import('./_...slug_-DGOyoDju.mjs')
   },
   {
     name: "user-plugins-slug___zh",
     path: "/zh/user/plugins/:slug(.*)*",
-    component: () => import('./_...slug_-BMbehUP5.mjs')
+    component: () => import('./_...slug_-DGOyoDju.mjs')
   },
   {
     name: "user-plugins-slug___zh-HK",
     path: "/zh-HK/user/plugins/:slug(.*)*",
-    component: () => import('./_...slug_-BMbehUP5.mjs')
+    component: () => import('./_...slug_-DGOyoDju.mjs')
   },
   {
     name: "user-plugins-slug___ja",
     path: "/ja/user/plugins/:slug(.*)*",
-    component: () => import('./_...slug_-BMbehUP5.mjs')
+    component: () => import('./_...slug_-DGOyoDju.mjs')
   },
   {
     name: "user-plugins-slug___ko",
     path: "/ko/user/plugins/:slug(.*)*",
-    component: () => import('./_...slug_-BMbehUP5.mjs')
+    component: () => import('./_...slug_-DGOyoDju.mjs')
   },
   {
     name: "admin-cards",
     path: "/admin/cards",
-    component: () => import('./cards-BjeCFcAL.mjs')
+    component: () => import('./cards-Dya-wbCG.mjs')
   },
   {
     name: "admin-comments",
     path: "/admin/comments",
     meta: __nuxt_page_meta$i || {},
-    component: () => import('./comments-A7DCOpMT.mjs')
+    component: () => import('./comments-Dppn41yK.mjs')
   },
   {
     name: "admin-customers",
     path: "/admin/customers",
     meta: __nuxt_page_meta$h || {},
-    component: () => import('./customers-DBoIjp22.mjs')
+    component: () => import('./customers-B4-pV-4K.mjs')
   },
   {
     name: "admin-dashboard",
     path: "/admin/dashboard",
     meta: __nuxt_page_meta$g || {},
-    component: () => import('./dashboard-BlZMiYO3.mjs')
+    component: () => import('./dashboard-Dkzc2Nc0.mjs')
   },
   {
     name: "admin-login",
     path: "/admin/login",
     meta: __nuxt_page_meta$f || {},
-    component: () => import('./login-ClIDsMkf.mjs')
+    component: () => import('./login-4XGVqCmz.mjs')
   },
   {
     name: "admin-logs",
     path: "/admin/logs",
     meta: __nuxt_page_meta$e || {},
-    component: () => import('./logs-BH__NKH4.mjs')
+    component: () => import('./logs-zjk1UH8-.mjs')
   },
   {
     name: "admin-newsletter",
     path: "/admin/newsletter",
     meta: __nuxt_page_meta$d || {},
-    component: () => import('./newsletter-CHZxKCzx.mjs')
+    component: () => import('./newsletter-CAEsWJ0_.mjs')
   },
   {
     name: "admin-orders",
     path: "/admin/orders",
     meta: __nuxt_page_meta$c || {},
-    component: () => import('./orders-Cf27Z87v.mjs')
+    component: () => import('./orders-BidByq6d.mjs')
   },
   {
     name: "admin-payments",
     path: "/admin/payments",
     meta: __nuxt_page_meta$b || {},
-    component: () => import('./payments-D5v-QZYU.mjs')
+    component: () => import('./payments-WY0SXOLP.mjs')
   },
   {
     name: "admin-posts",
     path: "/admin/posts",
     meta: __nuxt_page_meta$a || {},
-    component: () => import('./index-Dbzr5BvD.mjs')
+    component: () => import('./index-BLlyYfYh.mjs')
   },
   {
     name: "admin-products",
     path: "/admin/products",
     meta: __nuxt_page_meta$9 || {},
-    component: () => import('./index-DrBLdFJM.mjs')
+    component: () => import('./index-DH014juz.mjs')
   },
   {
     name: "admin-profile",
     path: "/admin/profile",
     meta: __nuxt_page_meta$8 || {},
-    component: () => import('./profile-5B1gpceh.mjs')
+    component: () => import('./profile-BcGqATPA.mjs')
   },
   {
     name: "admin-promo",
     path: "/admin/promo",
     meta: __nuxt_page_meta$7 || {},
-    component: () => import('./promo-DJ3oITG2.mjs')
+    component: () => import('./promo-CH07D1-y.mjs')
   },
   {
     name: "admin-releases",
     path: "/admin/releases",
     meta: __nuxt_page_meta$6 || {},
-    component: () => import('./releases-BaedaC3V.mjs')
+    component: () => import('./releases-D2byN0dy.mjs')
   },
   {
     name: "admin-settings",
     path: "/admin/settings",
     meta: __nuxt_page_meta$5 || {},
-    component: () => import('./index-BQ6lI9dn.mjs')
+    component: () => import('./index-nHT5bfTK.mjs')
   },
   {
     name: "admin-setup",
     path: "/admin/setup",
     meta: __nuxt_page_meta$4 || {},
-    component: () => import('./setup-CIBgBvuc.mjs')
+    component: () => import('./setup-eG3Zo96G.mjs')
   },
   {
     name: "admin-stats",
     path: "/admin/stats",
     meta: __nuxt_page_meta$3 || {},
-    component: () => import('./stats-Cgt4wwfR.mjs')
+    component: () => import('./stats-9RRlwYTG.mjs')
   },
   {
     name: "admin-subscriptions",
     path: "/admin/subscriptions",
-    component: () => import('./subscriptions-jr0sTet2.mjs')
+    component: () => import('./subscriptions-DBlw0iKa.mjs')
   },
   {
     name: "admin-tickets",
     path: "/admin/tickets",
     meta: __nuxt_page_meta$2 || {},
-    component: () => import('./tickets-KDooPz30.mjs')
+    component: () => import('./tickets-DYJWkWEH.mjs')
   },
   {
     name: "admin-topups",
     path: "/admin/topups",
-    component: () => import('./topups-CFOZ4A0X.mjs')
+    component: () => import('./topups-TerXnZWw.mjs')
   },
   {
     name: "admin-visitors",
     path: "/admin/stats/visitors",
     meta: __nuxt_page_meta$1 || {},
     alias: ["/admin/visitors"],
-    component: () => import('./visitors-CSkUNhG0.mjs')
+    component: () => import('./visitors-DWYI-8aO.mjs')
   },
   {
     name: "admin",
     path: "/admin",
     meta: __nuxt_page_meta || {},
-    component: () => import('./index-DXXbiHzY.mjs')
+    component: () => import('./index-BUtBHcuy.mjs')
   },
   {
     name: "slug___en",
     path: "/:slug(.*)*",
-    component: () => import('./_...slug_-CfeQxBu0.mjs')
+    component: () => import('./_...slug_-DFoN2V-h.mjs')
   },
   {
     name: "slug___zh",
     path: "/zh/:slug(.*)*",
-    component: () => import('./_...slug_-CfeQxBu0.mjs')
+    component: () => import('./_...slug_-DFoN2V-h.mjs')
   },
   {
     name: "slug___zh-HK",
     path: "/zh-HK/:slug(.*)*",
-    component: () => import('./_...slug_-CfeQxBu0.mjs')
+    component: () => import('./_...slug_-DFoN2V-h.mjs')
   },
   {
     name: "slug___ja",
     path: "/ja/:slug(.*)*",
-    component: () => import('./_...slug_-CfeQxBu0.mjs')
+    component: () => import('./_...slug_-DFoN2V-h.mjs')
   },
   {
     name: "slug___ko",
     path: "/ko/:slug(.*)*",
-    component: () => import('./_...slug_-CfeQxBu0.mjs')
+    component: () => import('./_...slug_-DFoN2V-h.mjs')
   }
 ];
 const _wrapInTransition = (props, children) => {
@@ -5765,7 +5765,7 @@ const cfg0 = defineAppConfig({
   }
 });
 const inlineConfig = {
-  "appVersion": "1.0.70",
+  "appVersion": "1.0.71",
   "nuxt": {},
   "ui": {
     "colors": {
@@ -14662,90 +14662,90 @@ const localeCodes = [
 const localeLoaders = {
   en: [
     {
-      key: "locale_common_46json_d9ff944b",
+      key: "locale_common_46json_c80a4f32",
       load: () => import(
         './common-CwWEomJY.mjs'
-        /* webpackChunkName: "locale_common_46json_d9ff944b" */
+        /* webpackChunkName: "locale_common_46json_c80a4f32" */
       ),
       cache: true
     },
     {
-      key: "locale_site_46json_28d78c77",
+      key: "locale_site_46json_a4d10094",
       load: () => import(
         './site-CotAxWow.mjs'
-        /* webpackChunkName: "locale_site_46json_28d78c77" */
+        /* webpackChunkName: "locale_site_46json_a4d10094" */
       ),
       cache: true
     }
   ],
   zh: [
     {
-      key: "locale_common_46json_a17ebeb8",
+      key: "locale_common_46json_d9d73826",
       load: () => import(
         './common-BJmwMvwu.mjs'
-        /* webpackChunkName: "locale_common_46json_a17ebeb8" */
+        /* webpackChunkName: "locale_common_46json_d9d73826" */
       ),
       cache: true
     },
     {
-      key: "locale_site_46json_3077d684",
+      key: "locale_site_46json_063c2389",
       load: () => import(
         './site-sEvoiAml.mjs'
-        /* webpackChunkName: "locale_site_46json_3077d684" */
+        /* webpackChunkName: "locale_site_46json_063c2389" */
       ),
       cache: true
     }
   ],
   "zh-HK": [
     {
-      key: "locale_common_46json_f71e1f73",
+      key: "locale_common_46json_a48161e5",
       load: () => import(
         './common-C_WujmcQ.mjs'
-        /* webpackChunkName: "locale_common_46json_f71e1f73" */
+        /* webpackChunkName: "locale_common_46json_a48161e5" */
       ),
       cache: true
     },
     {
-      key: "locale_site_46json_3e67f01a",
+      key: "locale_site_46json_a7e1e527",
       load: () => import(
         './site-DmHw1A-e.mjs'
-        /* webpackChunkName: "locale_site_46json_3e67f01a" */
+        /* webpackChunkName: "locale_site_46json_a7e1e527" */
       ),
       cache: true
     }
   ],
   ja: [
     {
-      key: "locale_common_46json_f27ff91c",
+      key: "locale_common_46json_bf5d9fce",
       load: () => import(
         './common-BQOHkU-t.mjs'
-        /* webpackChunkName: "locale_common_46json_f27ff91c" */
+        /* webpackChunkName: "locale_common_46json_bf5d9fce" */
       ),
       cache: true
     },
     {
-      key: "locale_site_46json_88fb82cf",
+      key: "locale_site_46json_e09eba76",
       load: () => import(
         './site-CTFgQ-4W.mjs'
-        /* webpackChunkName: "locale_site_46json_88fb82cf" */
+        /* webpackChunkName: "locale_site_46json_e09eba76" */
       ),
       cache: true
     }
   ],
   ko: [
     {
-      key: "locale_common_46json_3acdfc34",
+      key: "locale_common_46json_09e78f9a",
       load: () => import(
         './common-B0A0a5hE.mjs'
-        /* webpackChunkName: "locale_common_46json_3acdfc34" */
+        /* webpackChunkName: "locale_common_46json_09e78f9a" */
       ),
       cache: true
     },
     {
-      key: "locale_site_46json_f26317be",
+      key: "locale_site_46json_0b33a030",
       load: () => import(
         './site-CGCxQBae.mjs'
-        /* webpackChunkName: "locale_site_46json_f26317be" */
+        /* webpackChunkName: "locale_site_46json_0b33a030" */
       ),
       cache: true
     }
@@ -14758,11 +14758,11 @@ const normalizedLocales = [
     iso: "en-US",
     files: [
       {
-        path: "/Users/hugh/code/hoxi/apay/locales/en/common.json",
+        path: "/private/tmp/hoxi-site-1.0.71.d2NYhj3O/apay/locales/en/common.json",
         cache: void 0
       },
       {
-        path: "/Users/hugh/code/hoxi/apay/locales/en/site.json",
+        path: "/private/tmp/hoxi-site-1.0.71.d2NYhj3O/apay/locales/en/site.json",
         cache: void 0
       }
     ],
@@ -14774,11 +14774,11 @@ const normalizedLocales = [
     iso: "zh-CN",
     files: [
       {
-        path: "/Users/hugh/code/hoxi/apay/locales/zh/common.json",
+        path: "/private/tmp/hoxi-site-1.0.71.d2NYhj3O/apay/locales/zh/common.json",
         cache: void 0
       },
       {
-        path: "/Users/hugh/code/hoxi/apay/locales/zh/site.json",
+        path: "/private/tmp/hoxi-site-1.0.71.d2NYhj3O/apay/locales/zh/site.json",
         cache: void 0
       }
     ],
@@ -14790,11 +14790,11 @@ const normalizedLocales = [
     iso: "zh-HK",
     files: [
       {
-        path: "/Users/hugh/code/hoxi/apay/locales/zh-HK/common.json",
+        path: "/private/tmp/hoxi-site-1.0.71.d2NYhj3O/apay/locales/zh-HK/common.json",
         cache: void 0
       },
       {
-        path: "/Users/hugh/code/hoxi/apay/locales/zh-HK/site.json",
+        path: "/private/tmp/hoxi-site-1.0.71.d2NYhj3O/apay/locales/zh-HK/site.json",
         cache: void 0
       }
     ],
@@ -14806,11 +14806,11 @@ const normalizedLocales = [
     iso: "ja-JP",
     files: [
       {
-        path: "/Users/hugh/code/hoxi/apay/locales/ja/common.json",
+        path: "/private/tmp/hoxi-site-1.0.71.d2NYhj3O/apay/locales/ja/common.json",
         cache: void 0
       },
       {
-        path: "/Users/hugh/code/hoxi/apay/locales/ja/site.json",
+        path: "/private/tmp/hoxi-site-1.0.71.d2NYhj3O/apay/locales/ja/site.json",
         cache: void 0
       }
     ],
@@ -14822,11 +14822,11 @@ const normalizedLocales = [
     iso: "ko-KR",
     files: [
       {
-        path: "/Users/hugh/code/hoxi/apay/locales/ko/common.json",
+        path: "/private/tmp/hoxi-site-1.0.71.d2NYhj3O/apay/locales/ko/common.json",
         cache: void 0
       },
       {
-        path: "/Users/hugh/code/hoxi/apay/locales/ko/site.json",
+        path: "/private/tmp/hoxi-site-1.0.71.d2NYhj3O/apay/locales/ko/site.json",
         cache: void 0
       }
     ],
@@ -16820,7 +16820,7 @@ const _sfc_main$T = /* @__PURE__ */ defineComponent({
       {
         key: "homepage-products"
       },
-      "$4dgFQntf6Z"
+      "$UgIN1MOFv2"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const products = computed(() => {
@@ -18271,7 +18271,7 @@ const _sfc_main$P = /* @__PURE__ */ defineComponent({
         lazy: true,
         query: { orderId }
       },
-      "$Ew-Rd7HrTp"
+      "$W_G9hfN5l8"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const pending = computed(() => status.value === "pending");
@@ -19106,7 +19106,7 @@ const _sfc_main$O = /* @__PURE__ */ defineComponent({
       {
         query: { limit: 100 }
       },
-      "$aX-Js4G2c7"
+      "$M-xWSkmoqh"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const plans = computed(() => {
@@ -21337,7 +21337,7 @@ const _sfc_main$H = /* @__PURE__ */ defineComponent({
           return data;
         }
       },
-      "$9o_oWQ69Tr"
+      "$26cGTvMP2l"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const { pending, requestFailed } = usePageResourceState(productData, status, error);
@@ -21743,7 +21743,7 @@ const _sfc_main$G = /* @__PURE__ */ defineComponent({
     const { getLocalizedProduct } = useLocalizedProduct();
     const { data: productsData, status } = ([__temp, __restore] = withAsyncContext(() => useFetch(
       "/api/products",
-      "$YBDH_o94tM"
+      "$Vs24AN9FQL"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const pending = computed(() => status.value === "pending");
@@ -24165,7 +24165,7 @@ const _sfc_main$A = /* @__PURE__ */ defineComponent({
       {
         query: inspectQuery
       },
-      "$pPXMBKFvwq"
+      "$mBmXx7ZbpR"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const errorMessage = computed(() => {
@@ -25080,7 +25080,7 @@ const _sfc_main$y = /* @__PURE__ */ defineComponent({
     const url = computed(() => `/api/${props.admin ? "admin" : "users"}/orders/${encodeURIComponent(props.orderId)}/refund`);
     const { data, error, status, refresh } = ([__temp, __restore] = withAsyncContext(() => useFetch(
       url,
-      "$4oRhP53neQ"
+      "$o_QaYF9-gO"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const refund = computed(() => data.value?.data ?? null);
@@ -25445,7 +25445,7 @@ const _sfc_main$x = /* @__PURE__ */ defineComponent({
           }
         }
       },
-      "$adhb_KOdy4"
+      "$2SGqlhPFHF"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const pending = computed(() => status.value === "pending");
@@ -26447,7 +26447,7 @@ const _sfc_main$v = /* @__PURE__ */ defineComponent({
           }
         }
       },
-      "$x-p2w6sV05"
+      "$dpt3aVK-aF"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const orders = computed(() => ordersData.value?.data || []);
@@ -28341,7 +28341,7 @@ const _sfc_main$t = /* @__PURE__ */ defineComponent({
           }
         }
       },
-      "$AuQQrL_UyF"
+      "$_jaW_gAHJ3"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const tokens = computed(() => tokensData.value?.data || []);
@@ -29437,7 +29437,7 @@ const corePageModules = Object.fromEntries(Object.entries(/* @__PURE__ */ Object
   "/core/pages/user/tokens/index.vue": __vite_glob_0_12
 })).map(([file, module]) => [file.replace("/", "../"), module]));
 const themePageModules = {
-  ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({ "/themes/hoxi/pages/about.vue": () => import('./about-B5KR6t0-.mjs'), "/themes/hoxi/pages/account/delete.vue": () => import('./delete-DDuqOp65.mjs'), "/themes/hoxi/pages/auth/authorize-desktop/done.vue": () => import('./done-B20M1XAu.mjs'), "/themes/hoxi/pages/auth/authorize-desktop/index.vue": () => import('./index-B0VarDQj.mjs'), "/themes/hoxi/pages/auth/login.vue": () => import('./login-CAg169Fe.mjs'), "/themes/hoxi/pages/auth/mobile-bridge.vue": () => import('./mobile-bridge-nKYH1-E3.mjs'), "/themes/hoxi/pages/auth/register.vue": () => import('./register-GqRFUY0J.mjs'), "/themes/hoxi/pages/blog/[slug].vue": () => import('./_slug_-CNC3RMhu.mjs'), "/themes/hoxi/pages/blog/category/[slug].vue": () => import('./_slug_-DVEzKRcs.mjs'), "/themes/hoxi/pages/blog/index.vue": () => import('./index-DuIuP6jl.mjs'), "/themes/hoxi/pages/coding-plans/[slug].vue": () => import('./_slug_-ZmNF9AZD.mjs'), "/themes/hoxi/pages/coding-plans/index.vue": () => import('./index-DxoyBr4v.mjs'), "/themes/hoxi/pages/compare.vue": () => import('./compare-B0PiO7T6.mjs'), "/themes/hoxi/pages/download.vue": () => import('./download-w0QxU6IW.mjs'), "/themes/hoxi/pages/gateways/[slug].vue": () => import('./_slug_-BFqA1j2e.mjs'), "/themes/hoxi/pages/gateways/index.vue": () => import('./index-ChAtwHnf.mjs'), "/themes/hoxi/pages/index.vue": () => import('./index-CF945uy1.mjs'), "/themes/hoxi/pages/models/[slug].vue": () => import('./_slug_-D-m0DHMC.mjs'), "/themes/hoxi/pages/models/index.vue": () => import('./index-DFUpJaEM.mjs'), "/themes/hoxi/pages/one-person-company.vue": () => import('./one-person-company-BEtFAop8.mjs'), "/themes/hoxi/pages/privacy.vue": () => import('./privacy-wkzM_QKf.mjs'), "/themes/hoxi/pages/projects/[slug].vue": () => import('./_slug_-MtumbJdl.mjs'), "/themes/hoxi/pages/projects/index.vue": () => import('./index-DIn51psW.mjs'), "/themes/hoxi/pages/readiness/[hash].vue": () => import('./_hash_-DfYYVJYp.mjs'), "/themes/hoxi/pages/readiness/index.vue": () => import('./index-Cdqdp7Pl.mjs'), "/themes/hoxi/pages/refactoring-the-self.vue": () => import('./refactoring-the-self-BxgTTW9e.mjs'), "/themes/hoxi/pages/savings.vue": () => import('./savings-vwJkq32S.mjs'), "/themes/hoxi/pages/site-builder/index.vue": () => import('./index-BROFEHZg.mjs'), "/themes/hoxi/pages/site-builder/preview/[id].vue": () => import('./_id_-CYnTVpP9.mjs'), "/themes/hoxi/pages/skills.vue": () => import('./skills-CK9V84I5.mjs'), "/themes/hoxi/pages/terms.vue": () => import('./terms-DvlAcla4.mjs'), "/themes/hoxi/pages/tools.vue": () => import('./tools-DSjgcVP3.mjs'), "/themes/hoxi/pages/user/account.vue": () => import('./account-BXuahY5M.mjs'), "/themes/hoxi/pages/user/billing.vue": () => import('./billing-pcIX4jFC.mjs'), "/themes/hoxi/pages/user/dashboard.vue": () => import('./dashboard-AXuOhJGZ.mjs'), "/themes/hoxi/pages/user/index.vue": () => import('./index-BwEoROGy.mjs'), "/themes/hoxi/pages/user/keys.vue": () => import('./keys-fbAUPAql.mjs'), "/themes/hoxi/pages/user/layout.vue": () => import('./layout-BdTATNwK.mjs'), "/themes/hoxi/pages/user/models.vue": () => import('./models-DzHZp4FH.mjs'), "/themes/hoxi/pages/user/rewards.vue": () => import('./rewards-6jPVWEH5.mjs'), "/themes/hoxi/pages/user/tickets.vue": () => import('./tickets-Cdr8GUMz.mjs') })).map(([file, module]) => [file.replace("/", "../"), module]))
+  ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({ "/themes/hoxi/pages/about.vue": () => import('./about-CZ31Db2l.mjs'), "/themes/hoxi/pages/account/delete.vue": () => import('./delete-CpzJqgCf.mjs'), "/themes/hoxi/pages/auth/authorize-desktop/done.vue": () => import('./done-D0fi0WRe.mjs'), "/themes/hoxi/pages/auth/authorize-desktop/index.vue": () => import('./index-DidfAI65.mjs'), "/themes/hoxi/pages/auth/login.vue": () => import('./login-C8mcJ39q.mjs'), "/themes/hoxi/pages/auth/mobile-bridge.vue": () => import('./mobile-bridge-D1Wmbrdg.mjs'), "/themes/hoxi/pages/auth/register.vue": () => import('./register-yq4DYJPx.mjs'), "/themes/hoxi/pages/blog/[slug].vue": () => import('./_slug_-JoUaszXO.mjs'), "/themes/hoxi/pages/blog/category/[slug].vue": () => import('./_slug_-1KKvfUlP.mjs'), "/themes/hoxi/pages/blog/index.vue": () => import('./index-BWy-HfgZ.mjs'), "/themes/hoxi/pages/coding-plans/[slug].vue": () => import('./_slug_-B0Qz1Ik1.mjs'), "/themes/hoxi/pages/coding-plans/index.vue": () => import('./index-Ca8odhDP.mjs'), "/themes/hoxi/pages/compare.vue": () => import('./compare-D1VxcFaP.mjs'), "/themes/hoxi/pages/download.vue": () => import('./download-D0q31hgh.mjs'), "/themes/hoxi/pages/gateways/[slug].vue": () => import('./_slug_-DWsMOEgp.mjs'), "/themes/hoxi/pages/gateways/index.vue": () => import('./index-CdEwTRTW.mjs'), "/themes/hoxi/pages/index.vue": () => import('./index-xR9FRi5a.mjs'), "/themes/hoxi/pages/models/[slug].vue": () => import('./_slug_-Dlq_vJaX.mjs'), "/themes/hoxi/pages/models/index.vue": () => import('./index-CwewaCOb.mjs'), "/themes/hoxi/pages/one-person-company.vue": () => import('./one-person-company-CNbYK9cx.mjs'), "/themes/hoxi/pages/privacy.vue": () => import('./privacy-DOb1rkO0.mjs'), "/themes/hoxi/pages/projects/[slug].vue": () => import('./_slug_-Ki5syTY3.mjs'), "/themes/hoxi/pages/projects/index.vue": () => import('./index-CuNiQpHd.mjs'), "/themes/hoxi/pages/readiness/[hash].vue": () => import('./_hash_-Dcg8KIHr.mjs'), "/themes/hoxi/pages/readiness/index.vue": () => import('./index-D8IUdSg_.mjs'), "/themes/hoxi/pages/refactoring-the-self.vue": () => import('./refactoring-the-self-72tTV0Sf.mjs'), "/themes/hoxi/pages/savings.vue": () => import('./savings-DaSm4qK3.mjs'), "/themes/hoxi/pages/site-builder/index.vue": () => import('./index-D9n5rkMH.mjs'), "/themes/hoxi/pages/site-builder/preview/[id].vue": () => import('./_id_-RxPVfXXQ.mjs'), "/themes/hoxi/pages/skills.vue": () => import('./skills-BvM_CGJk.mjs'), "/themes/hoxi/pages/terms.vue": () => import('./terms-VAAAEYa5.mjs'), "/themes/hoxi/pages/tools.vue": () => import('./tools-DHdX1L-e.mjs'), "/themes/hoxi/pages/user/account.vue": () => import('./account-BqowFW_N.mjs'), "/themes/hoxi/pages/user/billing.vue": () => import('./billing-DxpPvNp-.mjs'), "/themes/hoxi/pages/user/dashboard.vue": () => import('./dashboard-CLwAoQis.mjs'), "/themes/hoxi/pages/user/index.vue": () => import('./index-DqUL74j5.mjs'), "/themes/hoxi/pages/user/keys.vue": () => import('./keys-BElW6o8T.mjs'), "/themes/hoxi/pages/user/layout.vue": () => import('./layout-BIaKAcew.mjs'), "/themes/hoxi/pages/user/models.vue": () => import('./models-CN74cwJy.mjs'), "/themes/hoxi/pages/user/rewards.vue": () => import('./rewards-9g4kPSVt.mjs'), "/themes/hoxi/pages/user/tickets.vue": () => import('./tickets-BSJe2Jjo.mjs') })).map(([file, module]) => [file.replace("/", "../"), module]))
 };
 const themeAdminManifestModules = {
   ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({
@@ -29445,7 +29445,7 @@ const themeAdminManifestModules = {
   })).map(([file, module]) => [file.replace("/", "../"), module]))
 };
 const themeAdminPageModules = {
-  ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({ "/themes/hoxi/admin/pages/cheap.vue": () => import('./cheap-C6CDUO6u.mjs'), "/themes/hoxi/admin/pages/clients.vue": () => import('./clients-CYDiBzEf.mjs'), "/themes/hoxi/admin/pages/coding-plans.vue": () => import('./coding-plans-D9kwYFue.mjs'), "/themes/hoxi/admin/pages/free-tiers.vue": () => import('./free-tiers-DV-eSwrI.mjs'), "/themes/hoxi/admin/pages/models.vue": () => import('./models-CcjyBllf.mjs'), "/themes/hoxi/admin/pages/projects.vue": () => import('./projects-CMShlAyC.mjs'), "/themes/hoxi/admin/pages/rewards.vue": () => import('./rewards-DRl0WPAF.mjs'), "/themes/hoxi/admin/pages/skills.vue": () => import('./skills-DHmtETnh.mjs'), "/themes/hoxi/admin/pages/tools.vue": () => import('./tools-xUMWdxzo.mjs'), "/themes/hoxi/admin/pages/work-apps.vue": () => import('./work-apps-DiaMlt1i.mjs'), "/themes/hoxi/admin/pages/work-relay.vue": () => import('./work-relay-oZU5WvqH.mjs') })).map(([file, module]) => [file.replace("/", "../"), module]))
+  ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({ "/themes/hoxi/admin/pages/cheap.vue": () => import('./cheap-W0bfoEQt.mjs'), "/themes/hoxi/admin/pages/clients.vue": () => import('./clients-HFiuZEeD.mjs'), "/themes/hoxi/admin/pages/coding-plans.vue": () => import('./coding-plans-D-_zToLV.mjs'), "/themes/hoxi/admin/pages/free-tiers.vue": () => import('./free-tiers-zLVAEu8J.mjs'), "/themes/hoxi/admin/pages/models.vue": () => import('./models-C4F6BuOX.mjs'), "/themes/hoxi/admin/pages/projects.vue": () => import('./projects-DcOok0qN.mjs'), "/themes/hoxi/admin/pages/rewards.vue": () => import('./rewards-C7RTn2tw.mjs'), "/themes/hoxi/admin/pages/skills.vue": () => import('./skills-BH6qmn35.mjs'), "/themes/hoxi/admin/pages/tools.vue": () => import('./tools-4wVSJ02f.mjs'), "/themes/hoxi/admin/pages/work-apps.vue": () => import('./work-apps-BiIDc49Q.mjs'), "/themes/hoxi/admin/pages/work-relay.vue": () => import('./work-relay-BKRD-kxe.mjs') })).map(([file, module]) => [file.replace("/", "../"), module]))
 };
 const themeAdminLocaleEnModules = {
   ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({
@@ -29458,7 +29458,7 @@ const themeAdminLocaleZhModules = {
   })).map(([file, module]) => [file.replace("/", "../"), module]))
 };
 const themeLayoutLoaders = {
-  "hoxi": () => import('./default-B2WhlIai.mjs')
+  "hoxi": () => import('./default-B-TNl7K7.mjs')
 };
 const pageLayoutMeta = { "../core/pages/payment/[order_id].vue": { "layout": false }, "../core/pages/user/mcp-authorize/index.vue": { "directoryLayout": false } };
 const schemaVersion$2 = 1;
@@ -30462,7 +30462,7 @@ const _sfc_main$r = /* @__PURE__ */ defineComponent({
   __ssrInlineRender: true,
   async setup(__props) {
     let __temp, __restore;
-    const RichEditor = defineAsyncComponent(() => import('./RichEditor-BPOWNPqo.mjs'));
+    const RichEditor = defineAsyncComponent(() => import('./RichEditor-XL9Tq0x1.mjs'));
     const copyItem = (item) => ({
       id: item?.id || "",
       name: item?.name || "",
@@ -30695,7 +30695,7 @@ const _sfc_main$r = /* @__PURE__ */ defineComponent({
         query: { page, pageSize: pageSize2, keyword, status },
         watch: [page]
       },
-      "$ojh5-4eTVU"
+      "$Qu1wp3J6D_"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const rows = computed(() => data.value?.data || []);
@@ -32960,7 +32960,7 @@ const _sfc_main$p = /* @__PURE__ */ defineComponent({
           errorMsg.value = "";
         }
       },
-      "$YybSFpNyT3"
+      "$rGSazuigq-"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const apps = computed(() => telemetry.value?.apps || []);
@@ -34139,7 +34139,7 @@ const _sfc_main$k = /* @__PURE__ */ defineComponent({
     const canEdit = computed(() => hasPerm(`plugin:shopark:${props.kind}:edit`));
     const { data: response, pending, error, refresh } = ([__temp, __restore] = withAsyncContext(() => useFetch(
       `/api/admin/plugins/shopark/${props.kind}/list`,
-      "$WDxUA-yKV2"
+      "$2a7kB-tVIL"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const keyword = ref("");
@@ -35197,13 +35197,13 @@ const _sfc_main$i = /* @__PURE__ */ defineComponent({
     const settingUpScheduler = ref(false);
     const { data: connectionRes, pending, error, refresh } = ([__temp, __restore] = withAsyncContext(() => useFetch(
       "/api/admin/plugins/shopark/connection/status",
-      "$qVtDTTj1j6"
+      "$L_bPj7xieA"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const connection = computed(() => connectionRes.value?.data);
     const { data: readinessRes, pending: readinessPending, error: readinessError, refresh: refreshReadiness } = ([__temp, __restore] = withAsyncContext(() => useFetch(
       "/api/admin/plugins/shopark/readiness/status",
-      "$kVfV9mTrQH"
+      "$mtcOivG7B0"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const readiness = computed(() => readinessRes.value?.data);
@@ -38124,7 +38124,7 @@ const _sfc_main$f = /* @__PURE__ */ defineComponent({
           filter: customerFilter.value
         }))
       },
-      "$a0WqTvQhTE"
+      "$tBq43Zma57"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const customerRows = computed(() => customersRes.value?.data?.list || []);
@@ -38158,7 +38158,7 @@ const _sfc_main$f = /* @__PURE__ */ defineComponent({
           status: selectedStatus.value === "all" ? "" : selectedStatus.value
         }))
       },
-      "$-Iyd7uGV1q"
+      "$cGLAGG0Nzw"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const rows = computed(() => res.value?.data?.list || []);
@@ -41293,7 +41293,7 @@ const _sfc_main$e = /* @__PURE__ */ defineComponent({
     const canEdit = computed(() => hasPerm("plugin:shopark:settings:edit"));
     const { data: response, pending, error, refresh } = ([__temp, __restore] = withAsyncContext(() => useFetch(
       "/api/admin/plugins/shopark/settings/status",
-      "$RVzSWEa1eJ"
+      "$u0xsQoNS2i"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const defaultTheme = ref("");
@@ -41852,7 +41852,7 @@ const _sfc_main$d = /* @__PURE__ */ defineComponent({
           currency: selectedCurrency.value === "all" ? void 0 : selectedCurrency.value
         }))
       },
-      "$sqeENRsMix"
+      "$ZdsBthI_EQ"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const summary = computed(() => res.value?.data?.summary || {
@@ -43110,7 +43110,7 @@ const _sfc_main$b = /* @__PURE__ */ defineComponent({
   __ssrInlineRender: true,
   async setup(__props) {
     let __temp, __restore;
-    const RichEditor = defineAsyncComponent(() => import('./RichEditor-BPOWNPqo.mjs'));
+    const RichEditor = defineAsyncComponent(() => import('./RichEditor-XL9Tq0x1.mjs'));
     const copyItem = (item) => ({
       id: item?.id || "",
       name: item?.name || "",
@@ -43336,7 +43336,7 @@ const _sfc_main$b = /* @__PURE__ */ defineComponent({
         query: { page, pageSize: pageSize2, keyword, status },
         watch: [page]
       },
-      "$dVbPXednsQ"
+      "$a6gW3igd3z"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const rows = computed(() => data.value?.data || []);
@@ -46455,88 +46455,88 @@ const plugin_MeUvTuoKUi51yb_kBguab6hdcExVXeTtZtTg9TZZBB8 = /* @__PURE__ */ defin
   // For type portability
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
 });
-const LazyHoxiChangelogEntry = defineAsyncComponent(() => import('./HoxiChangelogEntry-ByQ2xssi.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiComment = defineAsyncComponent(() => import('./HoxiComment-CthViYc_.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiCommunityModal = defineAsyncComponent(() => import('./HoxiCommunityModal-BxlfQ86S.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiChangelogEntry = defineAsyncComponent(() => import('./HoxiChangelogEntry-DKTZsfVW.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiComment = defineAsyncComponent(() => import('./HoxiComment-D6c_QfbA.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiCommunityModal = defineAsyncComponent(() => import('./HoxiCommunityModal-BwBk-oTF.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiContainer = defineAsyncComponent(() => import('./HoxiContainer-DDAEb0_Y.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiDownloadCard = defineAsyncComponent(() => import('./HoxiDownloadCard-CDIItX0u.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiHairlineLink = defineAsyncComponent(() => import('./HoxiHairlineLink-Dgalez9S.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiHomeReadiness = defineAsyncComponent(() => import('./HoxiHomeReadiness-BcP5WEDu.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiHomeSavingsCard = defineAsyncComponent(() => import('./HoxiHomeSavingsCard-BpqceK5s.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiHomeTools = defineAsyncComponent(() => import('./HoxiHomeTools-gGkvfmRx.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiHomeWorkspaceShowcase = defineAsyncComponent(() => import('./HoxiHomeWorkspaceShowcase-RXs8kXxS.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiLogoIcon = defineAsyncComponent(() => import('./HoxiLogoIcon-BfD5EsVQ.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiDownloadCard = defineAsyncComponent(() => import('./HoxiDownloadCard-XaVW4eb2.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiHairlineLink = defineAsyncComponent(() => import('./HoxiHairlineLink-DALgX3pl.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiHomeReadiness = defineAsyncComponent(() => import('./HoxiHomeReadiness-DqYSlqH1.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiHomeSavingsCard = defineAsyncComponent(() => import('./HoxiHomeSavingsCard-BxxhwwZt.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiHomeTools = defineAsyncComponent(() => import('./HoxiHomeTools-D7e9_-iZ.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiHomeWorkspaceShowcase = defineAsyncComponent(() => import('./HoxiHomeWorkspaceShowcase-D0f52-TP.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiLogoIcon = defineAsyncComponent(() => import('./HoxiLogoIcon-DGxkhfRi.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiMeta = defineAsyncComponent(() => import('./HoxiMeta-BgAl7LvM.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiModelCard = defineAsyncComponent(() => import('./HoxiModelCard-DcEWRdee.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiModelFilters = defineAsyncComponent(() => import('./HoxiModelFilters-CVN6jGIT.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiModelMini = defineAsyncComponent(() => import('./HoxiModelMini-CQlViHPf.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiModelTable = defineAsyncComponent(() => import('./HoxiModelTable-hRtF5ihw.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiNewsletterBox = defineAsyncComponent(() => import('./HoxiNewsletterBox-BAtP2CSt.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiModelCard = defineAsyncComponent(() => import('./HoxiModelCard-eLScY-04.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiModelFilters = defineAsyncComponent(() => import('./HoxiModelFilters-B_fPmvE7.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiModelMini = defineAsyncComponent(() => import('./HoxiModelMini-DCDR_3av.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiModelTable = defineAsyncComponent(() => import('./HoxiModelTable-fitmq3JH.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiNewsletterBox = defineAsyncComponent(() => import('./HoxiNewsletterBox-BCa5ta6p.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiPageHeader = defineAsyncComponent(() => import('./HoxiPageHeader-BFh30DFm.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiParticleCanvas = defineAsyncComponent(() => import('./HoxiParticleCanvas-CuBrFkeq.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiParticleCanvas = defineAsyncComponent(() => import('./HoxiParticleCanvas-BK0n8TkT.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiParticleHero = defineAsyncComponent(() => import('./HoxiParticleHero-C65EeQIv.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiPostItem = defineAsyncComponent(() => import('./HoxiPostItem-CNNm0AYb.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiPostItem = defineAsyncComponent(() => import('./HoxiPostItem-D87kMwd6.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiReadinessProgress = defineAsyncComponent(() => import('./HoxiReadinessProgress-BZl9C8v0.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiReadinessQuestion = defineAsyncComponent(() => import('./HoxiReadinessQuestion-BQAtpIjR.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiReadinessQuestion = defineAsyncComponent(() => import('./HoxiReadinessQuestion-BAhB3GxY.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiReadinessRadar = defineAsyncComponent(() => import('./HoxiReadinessRadar-Bkw4--UY.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiReadinessReport = defineAsyncComponent(() => import('./HoxiReadinessReport-BkaHDfKF.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiSectionLabel = defineAsyncComponent(() => import('./HoxiSectionLabel-BD1CIy3Z.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiSiteBuilderStorePreview = defineAsyncComponent(() => import('./HoxiSiteBuilderStorePreview-dMQ6S9M2.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiTag = defineAsyncComponent(() => import('./HoxiTag-DGoix3-H.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiToolBrandMark = defineAsyncComponent(() => import('./HoxiToolBrandMark-Dl4V0GCj.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiToolDetailModal = defineAsyncComponent(() => import('./HoxiToolDetailModal-r31xnQe4.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiReadinessReport = defineAsyncComponent(() => import('./HoxiReadinessReport-B6RewSj9.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiSectionLabel = defineAsyncComponent(() => import('./HoxiSectionLabel-D63A4GbI.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiSiteBuilderStorePreview = defineAsyncComponent(() => import('./HoxiSiteBuilderStorePreview-CbIoDT0E.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiTag = defineAsyncComponent(() => import('./HoxiTag-C98iLDQ4.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiToolBrandMark = defineAsyncComponent(() => import('./HoxiToolBrandMark-Diz25ZKI.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiToolDetailModal = defineAsyncComponent(() => import('./HoxiToolDetailModal-DSw8ODJB.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiValueBar = defineAsyncComponent(() => import('./HoxiValueBar-nKN9Q0nQ.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiVendorDot = defineAsyncComponent(() => import('./HoxiVendorDot-fxt3AAn5.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiWordmark = defineAsyncComponent(() => import('./HoxiWordmark-DuDKSELP.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiProjectRunPanel = defineAsyncComponent(() => import('./HoxiProjectRunPanel-Do2_ZgM4.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseA = defineAsyncComponent(() => import('./A-w5jnQzyu.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseAccordion = defineAsyncComponent(() => import('./Accordion-BYQRkioR.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseAccordionItem = defineAsyncComponent(() => import('./AccordionItem-BUf2V_yM.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseBadge = defineAsyncComponent(() => import('./Badge-BmJmvujv.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseBlockquote = defineAsyncComponent(() => import('./Blockquote-BH1Bd8D_.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCallout = defineAsyncComponent(() => import('./Callout-z8UYr2K5.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCard = defineAsyncComponent(() => import('./Card-CoxTVN04.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCardGroup = defineAsyncComponent(() => import('./CardGroup-CsRrl08O.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCode = defineAsyncComponent(() => import('./Code-y6jUHs0j.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCodeCollapse = defineAsyncComponent(() => import('./CodeCollapse-Oaf61Rmd.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCodeGroup = defineAsyncComponent(() => import('./CodeGroup-BudFmIMt.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCodeIcon = defineAsyncComponent(() => import('./CodeIcon-BmLmoqE0.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCodePreview = defineAsyncComponent(() => import('./CodePreview-p7vnAVEM.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCodeTree = defineAsyncComponent(() => import('./CodeTree-CEZYtbvN.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCollapsible = defineAsyncComponent(() => import('./Collapsible-CH-rzQp7.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseEm = defineAsyncComponent(() => import('./Em-CMuK8y_f.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseField = defineAsyncComponent(() => import('./Field-BezZtGLF.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseFieldGroup = defineAsyncComponent(() => import('./FieldGroup-BZcOPori.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseH1 = defineAsyncComponent(() => import('./H1-Bn4ThUM9.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseH2 = defineAsyncComponent(() => import('./H2-da1bS55Q.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseH3 = defineAsyncComponent(() => import('./H3-7ccZ8566.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseH4 = defineAsyncComponent(() => import('./H4-DBKUV55E.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseHr = defineAsyncComponent(() => import('./Hr-BzjF8q9z.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseIcon = defineAsyncComponent(() => import('./Icon-D1G6HpSl.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseImg = defineAsyncComponent(() => import('./Img-BDou6KZ_.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseKbd = defineAsyncComponent(() => import('./Kbd-YxAff7eF.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseLi = defineAsyncComponent(() => import('./Li-DLLITL1r.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseOl = defineAsyncComponent(() => import('./Ol-DpQiP2zy.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseP = defineAsyncComponent(() => import('./P-BfEFmcFb.mjs').then((r) => r["default"] || r.default || r));
-const LazyProsePre = defineAsyncComponent(() => import('./Pre-BUS47x5i.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiProjectRunPanel = defineAsyncComponent(() => import('./HoxiProjectRunPanel-DA6et6I3.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseA = defineAsyncComponent(() => import('./A-B80Gallp.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseAccordion = defineAsyncComponent(() => import('./Accordion-CJj3U5l9.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseAccordionItem = defineAsyncComponent(() => import('./AccordionItem-HsLC4EAW.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseBadge = defineAsyncComponent(() => import('./Badge-ezjLvjDB.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseBlockquote = defineAsyncComponent(() => import('./Blockquote-D8rJ7Vzs.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCallout = defineAsyncComponent(() => import('./Callout-D1YLEFil.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCard = defineAsyncComponent(() => import('./Card-MrZVBvXe.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCardGroup = defineAsyncComponent(() => import('./CardGroup-DlcFHn7b.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCode = defineAsyncComponent(() => import('./Code-BnREayiK.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCodeCollapse = defineAsyncComponent(() => import('./CodeCollapse-pCOuJkqx.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCodeGroup = defineAsyncComponent(() => import('./CodeGroup-CiptjZMx.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCodeIcon = defineAsyncComponent(() => import('./CodeIcon-CqBjTG9N.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCodePreview = defineAsyncComponent(() => import('./CodePreview-Be2ReTk3.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCodeTree = defineAsyncComponent(() => import('./CodeTree-DsY5V2PH.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCollapsible = defineAsyncComponent(() => import('./Collapsible-jrMERXI9.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseEm = defineAsyncComponent(() => import('./Em-sNGMwggA.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseField = defineAsyncComponent(() => import('./Field-d7ZxHsgE.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseFieldGroup = defineAsyncComponent(() => import('./FieldGroup-CFEcVa-l.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseH1 = defineAsyncComponent(() => import('./H1-U89LFgm7.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseH2 = defineAsyncComponent(() => import('./H2-BqhNgnfy.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseH3 = defineAsyncComponent(() => import('./H3-DADcM6vF.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseH4 = defineAsyncComponent(() => import('./H4-BtDOqD65.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseHr = defineAsyncComponent(() => import('./Hr-C2YQPwIU.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseIcon = defineAsyncComponent(() => import('./Icon-BY1cbQ1-.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseImg = defineAsyncComponent(() => import('./Img-E9dswN_6.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseKbd = defineAsyncComponent(() => import('./Kbd-CgQ6cC1d.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseLi = defineAsyncComponent(() => import('./Li-CBCbS5OV.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseOl = defineAsyncComponent(() => import('./Ol-C2_pcvsH.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseP = defineAsyncComponent(() => import('./P-IFQ9zY08.mjs').then((r) => r["default"] || r.default || r));
+const LazyProsePre = defineAsyncComponent(() => import('./Pre-pQGDBj8x.mjs').then((r) => r["default"] || r.default || r));
 const LazyProseScript = defineAsyncComponent(() => import('./Script-BOX32BRp.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseSteps = defineAsyncComponent(() => import('./Steps-DrIDA-vr.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseStrong = defineAsyncComponent(() => import('./Strong-BRIVm3ki.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTable = defineAsyncComponent(() => import('./Table-BbwQMWIq.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTabs = defineAsyncComponent(() => import('./Tabs-DHUdY9Jj.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTabsItem = defineAsyncComponent(() => import('./TabsItem-Dj6ZomLY.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTbody = defineAsyncComponent(() => import('./Tbody-CJ7_aLqX.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTd = defineAsyncComponent(() => import('./Td-DRWEWLB1.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTh = defineAsyncComponent(() => import('./Th-C_8pFr-e.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseThead = defineAsyncComponent(() => import('./Thead-ByTRJZRd.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTr = defineAsyncComponent(() => import('./Tr-BzMpeaGU.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseUl = defineAsyncComponent(() => import('./Ul-ktfjGkM_.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCaution = defineAsyncComponent(() => import('./Caution-CxVADx2a.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseNote = defineAsyncComponent(() => import('./Note-CJLW6r1d.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTip = defineAsyncComponent(() => import('./Tip-DZrwYRfe.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseWarning = defineAsyncComponent(() => import('./Warning-D1-yivAP.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseH5 = defineAsyncComponent(() => import('./ProseH5-85KpGuMf.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseH6 = defineAsyncComponent(() => import('./ProseH6-BlVdTDVt.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseSteps = defineAsyncComponent(() => import('./Steps-xk6U1Q7p.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseStrong = defineAsyncComponent(() => import('./Strong-C7L4us6i.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTable = defineAsyncComponent(() => import('./Table-kWNYJfmh.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTabs = defineAsyncComponent(() => import('./Tabs-DRNDxEaz.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTabsItem = defineAsyncComponent(() => import('./TabsItem-GwDifp3_.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTbody = defineAsyncComponent(() => import('./Tbody-CwmHbqKC.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTd = defineAsyncComponent(() => import('./Td-BVulK70S.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTh = defineAsyncComponent(() => import('./Th-D_SbmMAi.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseThead = defineAsyncComponent(() => import('./Thead-fPIHhFCF.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTr = defineAsyncComponent(() => import('./Tr-XnzxP4Aq.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseUl = defineAsyncComponent(() => import('./Ul-Bex8fRAt.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCaution = defineAsyncComponent(() => import('./Caution-Cr_gUGcS.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseNote = defineAsyncComponent(() => import('./Note-CJppE6Y5.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTip = defineAsyncComponent(() => import('./Tip-BGPSd3n-.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseWarning = defineAsyncComponent(() => import('./Warning-7EkwsiDG.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseH5 = defineAsyncComponent(() => import('./ProseH5-B8pMRgxg.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseH6 = defineAsyncComponent(() => import('./ProseH6-xi1J6Gcj.mjs').then((r) => r["default"] || r.default || r));
 const LazyIcon = defineAsyncComponent(() => Promise.resolve().then(() => index).then((r) => r["default"] || r.default || r));
 const lazyGlobalComponents = [
   ["HoxiChangelogEntry", LazyHoxiChangelogEntry],
@@ -50647,9 +50647,9 @@ const __nuxt_component_1 = defineComponent({
   }
 });
 const layouts = {
-  admin: defineAsyncComponent(() => import('./admin-CsWXPN7F.mjs').then((m) => m.default || m)),
-  default: defineAsyncComponent(() => import('./default-D3tQsIWz.mjs').then((m) => m.default || m)),
-  empty: defineAsyncComponent(() => import('./empty-B0w0r6_T.mjs').then((m) => m.default || m))
+  admin: defineAsyncComponent(() => import('./admin-D-USyLAl.mjs').then((m) => m.default || m)),
+  default: defineAsyncComponent(() => import('./default-BzGhEmSh.mjs').then((m) => m.default || m)),
+  empty: defineAsyncComponent(() => import('./empty-U6VgxzB9.mjs').then((m) => m.default || m))
 };
 const routeRulesMatcher = _routeRulesMatcher;
 const LayoutLoader = defineComponent({

@@ -1,0 +1,1 @@
+import{p as r}from"./BzN5UP50.js";import{m as e,aK as o}from"./CTTch6IO.js";import"./nr3ZW0GE.js";import"./DpSqjn9J.js";import"./CfYFMnge.js";const c=e({__name:"cards",async setup(p){let t,a;return[t,a]=o(()=>r("/admin/products?tab=cards",{replace:!0})),await t,a(),()=>{}}});export{c as default};

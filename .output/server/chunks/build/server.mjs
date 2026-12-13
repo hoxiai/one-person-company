@@ -5769,7 +5769,7 @@ const cfg0 = defineAppConfig({
   }
 });
 const inlineConfig = {
-  "appVersion": "1.0.74",
+  "appVersion": "1.0.75",
   "nuxt": {},
   "ui": {
     "colors": {

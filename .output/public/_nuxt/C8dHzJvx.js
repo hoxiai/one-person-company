@@ -1,0 +1,1 @@
+import{cc as o,a4 as s}from"./It-yoz-p.js";import{o as t,c}from"./8VqJLFS9.js";import"./B-ddHV7s.js";import"./_r_3nQzq.js";import"./CfYFMnge.js";const e=o("/themes/hoxi/logo.svg"),r={},i={src:e,alt:"",width:"64",height:"64",class:"shrink-0"};function n(a,_){return t(),c("img",i)}const g=Object.assign(s(r,[["render",n]]),{__name:"HoxiLogoIcon"});export{g as default};

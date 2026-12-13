@@ -1,4 +1,4 @@
-import { d as defineEventHandler, hm as collectRssFeed, hn as renderRssXml, aY as setHeader, e as createError } from '../nitro/nitro.mjs';
+import { d as defineEventHandler, hj as collectRssFeed, hk as renderRssXml, aY as setHeader, e as createError } from '../nitro/nitro.mjs';
 import 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

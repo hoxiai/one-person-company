@@ -1,4 +1,4 @@
-import { d as defineEventHandler, c as getRequestLocale, g as getQuery, e as createError, dV as resolveUploadObjectStorageConfig, dW as extractUploadKeyFromUrl, dX as deleteObject } from '../../../../nitro/nitro.mjs';
+import { d as defineEventHandler, c as getRequestLocale, g as getQuery, e as createError } from '../../../../nitro/nitro.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import 'drizzle-orm';
@@ -42,36 +42,10 @@ const delete_delete = defineEventHandler(async (event) => {
   if (!fileUrl) {
     throw createError({ statusCode: 400, message: locale === "zh" ? "URL \u4E0D\u80FD\u4E3A\u7A7A" : "URL is required" });
   }
-  const storageCfg = resolveUploadObjectStorageConfig();
-  const uploadKey = extractUploadKeyFromUrl(fileUrl, storageCfg);
-  const isLegacyBlobUrl = fileUrl.includes("blob.core.windows.net");
-  if (!uploadKey && !isLegacyBlobUrl) {
+  if (!fileUrl.startsWith("/uploads/") && !fileUrl.includes("blob.core.windows.net")) {
     throw createError({ statusCode: 403, message: locale === "zh" ? "\u7981\u6B62\u8BBF\u95EE" : "Forbidden" });
   }
-  if (storageCfg && uploadKey) {
-    try {
-      await deleteObject(storageCfg, uploadKey);
-    } catch (error) {
-      console.error("[admin/upload/delete] Object storage delete failed:", error);
-      throw createError({
-        statusCode: 502,
-        message: locale === "zh" ? "\u4ECE\u5BF9\u8C61\u5B58\u50A8\u5220\u9664\u6587\u4EF6\u5931\u8D25" : "Failed to delete file from object storage"
-      });
-    }
-    if (fileUrl.startsWith("/uploads/")) {
-      const uploadsRoot2 = path.resolve(process.cwd(), "uploads");
-      const relPath = uploadKey.slice("uploads/".length);
-      const localPath = path.resolve(uploadsRoot2, relPath);
-      if (localPath.startsWith(uploadsRoot2 + path.sep) && fs.existsSync(localPath)) {
-        try {
-          fs.unlinkSync(localPath);
-        } catch {
-        }
-      }
-    }
-    return { success: true, message: locale === "zh" ? "\u6587\u4EF6\u5DF2\u4ECE\u5BF9\u8C61\u5B58\u50A8\u5220\u9664" : "File deleted from object storage" };
-  }
-  const fileName = uploadKey ? uploadKey.slice("uploads/".length) : fileUrl.split("/").pop() || path.basename(fileUrl);
+  const fileName = fileUrl.split("/").pop() || path.basename(fileUrl);
   if (process.env.NUXT_HUB_BLOB || typeof hubBlob === "function") {
     try {
       await hubBlob().delete(`uploads/${fileName}`);
@@ -80,14 +54,12 @@ const delete_delete = defineEventHandler(async (event) => {
       console.warn("Failed to delete from Hub Blob, falling back to local file system:", error);
     }
   }
-  const uploadsRoot = path.resolve(process.cwd(), "uploads");
-  const legacyRoot = path.resolve(process.cwd(), "public", "uploads");
-  const filePath = path.resolve(uploadsRoot, fileName);
-  const legacyFilePath = path.resolve(legacyRoot, fileName);
+  const filePath = path.join(process.cwd(), "uploads", fileName);
+  const legacyFilePath = path.join(process.cwd(), "public", "uploads", fileName);
   let targetPath = null;
-  if (filePath.startsWith(uploadsRoot + path.sep) && fs.existsSync(filePath)) {
+  if (fs.existsSync(filePath)) {
     targetPath = filePath;
-  } else if (legacyFilePath.startsWith(legacyRoot + path.sep) && fs.existsSync(legacyFilePath)) {
+  } else if (fs.existsSync(legacyFilePath)) {
     targetPath = legacyFilePath;
   }
   if (targetPath) {

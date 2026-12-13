@@ -1,4 +1,4 @@
-import { d as defineEventHandler, aZ as getUserSession, e as createError, r as readBody, en as getCookie, fx as diagnoseTicketIssue, b as db, v as tickets, z as ticketMessages, fv as notifyCustomerMessage } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, aZ as getUserSession, e as createError, r as readBody, ej as getCookie, ft as diagnoseTicketIssue, b as db, v as tickets, z as ticketMessages, fr as notifyCustomerMessage } from '../../../nitro/nitro.mjs';
 import crypto from 'node:crypto';
 import 'drizzle-orm';
 import 'node:http2';

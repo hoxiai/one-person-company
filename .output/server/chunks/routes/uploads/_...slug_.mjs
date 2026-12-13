@@ -1,7 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { Readable } from 'node:stream';
-import { d as defineEventHandler, aY as setHeader, dy as getHeader, e as createError, fC as setResponseStatus, ht as sendStream, dV as resolveUploadObjectStorageConfig, hu as getUploadObjectResponse } from '../../nitro/nitro.mjs';
+import { d as defineEventHandler, aY as setHeader, dy as getHeader, e as createError, fy as setResponseStatus, hq as sendStream } from '../../nitro/nitro.mjs';
 import { blob } from '@nuxthub/blob';
 import 'drizzle-orm';
 import 'node:crypto';
@@ -50,7 +49,7 @@ const CONTENT_TYPES = {
   ".webp": "image/webp"
 };
 const ____slug_ = defineEventHandler(async (event) => {
-  var _a, _b, _c, _d;
+  var _a;
   const notFound = () => createError({ statusCode: 404, statusMessage: "File Not Found" });
   let slug;
   try {
@@ -93,46 +92,6 @@ const ____slug_ = defineEventHandler(async (event) => {
     }
     setHeader(event, "Content-Length", String(size));
     return sendStream(event, fs.createReadStream(filePath));
-  }
-  if (resolveUploadObjectStorageConfig()) {
-    const range = String(getHeader(event, "range") || "").trim();
-    let upstream = null;
-    try {
-      upstream = await getUploadObjectResponse(slug, range || void 0);
-    } catch (error) {
-      console.error("[uploads] Object storage read failed:", error);
-      throw createError({ statusCode: 502, statusMessage: "Storage Upstream Error" });
-    }
-    if (upstream) {
-      if (upstream.status === 404) {
-        await ((_b = upstream.body) == null ? void 0 : _b.cancel().catch(() => {
-        }));
-        if (!process.env.NUXT_HUB_BLOB) throw notFound();
-      } else if (upstream.status === 416) {
-        const contentRange = upstream.headers.get("content-range");
-        if (contentRange) setHeader(event, "Content-Range", contentRange);
-        await ((_c = upstream.body) == null ? void 0 : _c.cancel().catch(() => {
-        }));
-        throw createError({ statusCode: 416, statusMessage: "Range Not Satisfiable" });
-      } else if ((upstream.status === 200 || upstream.status === 206) && upstream.body) {
-        setHeader(event, "X-Content-Type-Options", "nosniff");
-        setHeader(event, "Content-Type", CONTENT_TYPES[path.extname(slug).toLowerCase()] || "application/octet-stream");
-        setHeader(event, "Accept-Ranges", "bytes");
-        const contentLength = upstream.headers.get("content-length");
-        if (contentLength) setHeader(event, "Content-Length", contentLength);
-        const contentRange = upstream.headers.get("content-range");
-        if (contentRange) setHeader(event, "Content-Range", contentRange);
-        const etag = upstream.headers.get("etag");
-        if (etag) setHeader(event, "ETag", etag);
-        setHeader(event, "Cache-Control", upstream.headers.get("cache-control") || "public, max-age=31536000, immutable");
-        if (upstream.status === 206) setResponseStatus(event, 206);
-        return sendStream(event, Readable.fromWeb(upstream.body));
-      } else {
-        await ((_d = upstream.body) == null ? void 0 : _d.cancel().catch(() => {
-        }));
-        throw createError({ statusCode: 502, statusMessage: "Storage Upstream Error" });
-      }
-    }
   }
   return blob.serve(event, `uploads/${slug}`);
 });

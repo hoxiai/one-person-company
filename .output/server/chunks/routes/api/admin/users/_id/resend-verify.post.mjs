@@ -1,4 +1,4 @@
-import { d as defineEventHandler, b4 as requireTrustedRequestOrigin, c as getRequestLocale, e9 as getExactRequestLocale, f as getRouterParam, e as createError, b as db, x as users, e0 as userTokens, ea as EMAIL_VERIFY_TOKEN_NAME, ap as getLocalizedSettingValue, I as sendEmail } from '../../../../../nitro/nitro.mjs';
+import { d as defineEventHandler, b4 as requireTrustedRequestOrigin, c as getRequestLocale, e5 as getExactRequestLocale, f as getRouterParam, e as createError, b as db, x as users, dY as userTokens, e6 as EMAIL_VERIFY_TOKEN_NAME, ap as getLocalizedSettingValue, I as sendEmail } from '../../../../../nitro/nitro.mjs';
 import { eq } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

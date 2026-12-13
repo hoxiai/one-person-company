@@ -1,4 +1,4 @@
-import { d as defineEventHandler, c as getRequestLocale, e_ as requireUserSession, e as createError, r as readBody, gU as cancelAccountDeletionRequest, ay as recordOperationFromEvent } from '../../../../nitro/nitro.mjs';
+import { d as defineEventHandler, c as getRequestLocale, eW as requireUserSession, e as createError, r as readBody, gR as cancelAccountDeletionRequest, ay as recordOperationFromEvent } from '../../../../nitro/nitro.mjs';
 import 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

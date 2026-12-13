@@ -1,4 +1,4 @@
-import { d as defineEventHandler, aY as setHeader, ct as resolveServerSeoContext, hk as readGeoAiBotsPolicy, hl as renderRobotsTxt, eR as useRuntimeConfig } from '../nitro/nitro.mjs';
+import { d as defineEventHandler, aY as setHeader, ct as resolveServerSeoContext, hh as readGeoAiBotsPolicy, hi as renderRobotsTxt, eN as useRuntimeConfig } from '../nitro/nitro.mjs';
 import 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

@@ -1,6 +1,6 @@
 import process from 'node:process';globalThis._importMeta_=globalThis._importMeta_||{url:"file:///_entry.js",env:process.env};import * as vue from 'vue';
-import { useSlots, useId as useId$1, useAttrs, computed, unref, mergeProps, withCtx, openBlock, createBlock, createVNode, resolveDynamicComponent, renderSlot, createTextVNode, toDisplayString as toDisplayString$1, createCommentVNode, hasInjectionContext, inject, toRef as toRef$1, toHandlers, Fragment, getCurrentInstance, ref, watch, nextTick, toValue, defineComponent, h, createElementBlock, renderList, provide, watchPostEffect, watchEffect, shallowRef, toRefs, camelize as camelize$1, reactive, normalizeStyle, mergeDefaults, Teleport, useModel, mergeModels, markRaw, customRef, toHandlerKey, getCurrentScope, onScopeDispose, shallowReadonly, isRef, cloneVNode, normalizeProps, guardReactiveProps, readonly, useTemplateRef, withKeys, withModifiers, resolveComponent, Comment, withAsyncContext, triggerRef, onServerPrefetch, defineAsyncComponent, createSlots, resolveDirective, createElementVNode, effectScope, withDirectives, vModelCheckbox, useSSRContext, toRaw, shallowReactive, Suspense, createApp, Text, onErrorCaptured, isReadonly, isShallow, isReactive } from 'vue';
-import { hQ as serialize, hR as createPricingContext, fC as setResponseStatus$1, hS as defu, H as getRequestURL, hT as isEqual$1, hU as resolvePostAvailableLocales, e as createError$1, hV as SEO_LOCALE_LANGUAGE, hW as getErrorRequestId, hX as resolveActiveTheme, hY as upperFirst, g4 as quoteProductPrice, hZ as defuFn, h_ as appendResponseHeader, h$ as refundStatusColor, i0 as isRefundEffectsComplete, i1 as resolveLocalizedSetting, i2 as parse$1, fo as getRequestHeader, i3 as errorRecord, i4 as errorData, i5 as sanitizeStatusCode, i6 as getContext, i7 as classifyRefundActionFeedback, eL as setCookie, en as getCookie, eJ as deleteCookie, cx as normalizeGeoKeySpecs, cy as normalizeGeoFaqs, cz as normalizeGeoRelatedLinks, gt as getRequestHeaders, i8 as parsePostMetaObject, i9 as findPostTranslation, ia as htmlToCleanMarkdown, ib as $fetch$1, ic as baseURL, id as hash, ie as createEmptyTicketMessageMeta, ig as getTicketHistoryCopy, ih as createHooks, ii as getRequestProtocol, ij as isScrollNearBottom, ik as getNewestMessageId, il as DEFAULT_TICKET_MESSAGE_PAGE_SIZE, im as mergeTicketMessages, io as getOldestMessageId, ip as executeAsync, iq as normalizeSiteOrigin, ir as filterSeoLocales, is as stripLocalePrefix$1, cC as classifySeoRoute, cD as seoRouteRegistry, it as localePathForSeo, iu as isMarkdownMirrorPath, iv as safeJsonLd, iw as localeDomainUrl, ix as resolveSeoTrailingSlashPath, iy as themeHostConfigs } from '../nitro/nitro.mjs';
+import { useSlots, useId as useId$1, useAttrs, computed, unref, mergeProps, withCtx, openBlock, createBlock, createVNode, resolveDynamicComponent, renderSlot, createTextVNode, toDisplayString as toDisplayString$1, createCommentVNode, hasInjectionContext, inject, toRef as toRef$1, toHandlers, Fragment, getCurrentInstance, ref, watch, nextTick, toValue, defineComponent, h, createElementBlock, renderList, provide, watchPostEffect, watchEffect, shallowRef, toRefs, camelize as camelize$1, reactive, normalizeStyle, mergeDefaults, Teleport, useModel, mergeModels, markRaw, customRef, toHandlerKey, readonly, getCurrentScope, onScopeDispose, shallowReadonly, isRef, cloneVNode, normalizeProps, guardReactiveProps, useTemplateRef, withKeys, withModifiers, resolveComponent, Comment, withAsyncContext, triggerRef, onServerPrefetch, defineAsyncComponent, createSlots, resolveDirective, createElementVNode, effectScope, withDirectives, vModelCheckbox, useSSRContext, toRaw, shallowReactive, Suspense, createApp, Text, onErrorCaptured, isReadonly, isShallow, isReactive } from 'vue';
+import { hM as serialize, hN as createPricingContext, fy as setResponseStatus$1, hO as defu, H as getRequestURL, hP as isEqual$1, hQ as resolvePostAvailableLocales, e as createError$1, hR as SEO_LOCALE_LANGUAGE, hS as getErrorRequestId, hT as resolveActiveTheme, hU as upperFirst, g0 as quoteProductPrice, hV as defuFn, hW as appendResponseHeader, hX as refundStatusColor, hY as isRefundEffectsComplete, hZ as resolveLocalizedSetting, h_ as parse$1, fk as getRequestHeader, h$ as errorRecord, i0 as errorData, i1 as sanitizeStatusCode, i2 as getContext, i3 as classifyRefundActionFeedback, eH as setCookie, ej as getCookie, eF as deleteCookie, cx as normalizeGeoKeySpecs, cy as normalizeGeoFaqs, cz as normalizeGeoRelatedLinks, gp as getRequestHeaders, i4 as parsePostMetaObject, i5 as findPostTranslation, i6 as htmlToCleanMarkdown, i7 as $fetch$1, i8 as baseURL, i9 as hash, ia as createEmptyTicketMessageMeta, ib as getTicketHistoryCopy, ic as createHooks, id as getRequestProtocol, ie as isScrollNearBottom, ig as getNewestMessageId, ih as DEFAULT_TICKET_MESSAGE_PAGE_SIZE, ii as mergeTicketMessages, ij as getOldestMessageId, ik as executeAsync, il as normalizeSiteOrigin, im as filterSeoLocales, io as stripLocalePrefix$1, cC as classifySeoRoute, cD as seoRouteRegistry, ip as localePathForSeo, iq as isMarkdownMirrorPath, ir as safeJsonLd, is as localeDomainUrl, it as resolveSeoTrailingSlashPath, iu as themeHostConfigs } from '../nitro/nitro.mjs';
 import { useRoute as useRoute$1, useRouter as useRouter$1, RouterView, isNavigationFailure, createMemoryHistory, createRouter, START_LOCATION } from 'vue-router';
 import { ssrRenderComponent, ssrRenderClass, ssrRenderVNode, ssrRenderSlot, ssrInterpolate, ssrRenderAttr, ssrRenderStyle, ssrRenderList, ssrRenderAttrs, ssrIncludeBooleanAttr, ssrGetDirectiveProps, ssrLooseContain, ssrRenderSuspense } from 'vue/server-renderer';
 import { Icon, getIcon, loadIcon as loadIcon$1, _api, addAPIProvider, setCustomIconsLoader } from '@iconify/vue';
@@ -744,7 +744,7 @@ const createError = (error) => {
   });
   return nuxtError;
 };
-const unhead_k2P3m_ZDyjlr2mMYnoDPwavjsDN8hBlk9cFai0bbopU = /* @__PURE__ */ defineNuxtPlugin({
+const unhead_dAt45cznDm6n0cXvCqEghB1_IDgtgTxv784VTsJ8yqY = /* @__PURE__ */ defineNuxtPlugin({
   name: "nuxt:head",
   enforce: "pre",
   setup(nuxtApp) {
@@ -864,259 +864,259 @@ const _routes = [
     name: "admin-posts-categories",
     path: "/admin/posts/categories",
     meta: __nuxt_page_meta$v || {},
-    component: () => import('./categories-CO_VqIuQ.mjs')
+    component: () => import('./categories-q5UHYMhj.mjs')
   },
   {
     name: "admin-posts-create",
     path: "/admin/posts/create",
     meta: __nuxt_page_meta$u || {},
-    component: () => import('./create-Bqe22eFg.mjs')
+    component: () => import('./create-BPI-u0-L.mjs')
   },
   {
     name: "admin-products-create",
     path: "/admin/products/create",
     meta: __nuxt_page_meta$t || {},
-    component: () => import('./create-Bt8luwFJ.mjs')
+    component: () => import('./create-CUsdbqXT.mjs')
   },
   {
     name: "admin-settings-authorization",
     path: "/admin/settings/authorization",
     meta: __nuxt_page_meta$s || {},
-    component: () => import('./authorization-Cfq-9iIf.mjs')
+    component: () => import('./authorization-BKzdqxUU.mjs')
   },
   {
     name: "admin-settings-extensions",
     path: "/admin/settings/extensions",
     meta: __nuxt_page_meta$r || {},
-    component: () => import('./extensions-P-fIYCBk.mjs')
+    component: () => import('./extensions-Ct9Zxl_i.mjs')
   },
   {
     name: "admin-settings-manages",
     path: "/admin/settings/manages",
     meta: __nuxt_page_meta$q || {},
-    component: () => import('./manages-DdSJcch0.mjs')
+    component: () => import('./manages-NOQ-B7OT.mjs')
   },
   {
     name: "admin-settings-product-presets",
     path: "/admin/settings/product-presets",
     meta: __nuxt_page_meta$p || {},
-    component: () => import('./product-presets-DFoNCixk.mjs')
+    component: () => import('./product-presets-DjVglBug.mjs')
   },
   {
     name: "admin-settings-releases",
     path: "/admin/settings/releases",
     meta: __nuxt_page_meta$o || {},
-    component: () => import('./releases-Ck3Adxv_.mjs')
+    component: () => import('./releases-BgiM9Vu8.mjs')
   },
   {
     name: "admin-settings-themes",
     path: "/admin/settings/themes",
     meta: __nuxt_page_meta$n || {},
-    component: () => import('./themes-BBl1VINL.mjs')
+    component: () => import('./themes-BtfMjwS3.mjs')
   },
   {
     name: "admin-posts-id",
     path: "/admin/posts/:id()",
     meta: __nuxt_page_meta$m || {},
-    component: () => import('./_id_-BOlKXgJh.mjs')
+    component: () => import('./_id_-B7R9bRsO.mjs')
   },
   {
     name: "admin-products-id",
     path: "/admin/products/:id()",
     meta: __nuxt_page_meta$l || {},
-    component: () => import('./_id_-DLUOSewy.mjs')
+    component: () => import('./_id_-Dz-vXTDX.mjs')
   },
   {
     name: "admin-extensions-slug",
     path: "/admin/extensions/:slug(.*)*",
     meta: __nuxt_page_meta$k || {},
-    component: () => import('./_...slug_-rssWpbwv.mjs')
+    component: () => import('./_...slug_-V4Eltg9Q.mjs')
   },
   {
     name: "admin-plugins-slug",
     path: "/admin/plugins/:slug(.*)*",
     meta: __nuxt_page_meta$j || {},
-    component: () => import('./_...slug_-CdEVKvQ5.mjs')
+    component: () => import('./_...slug_-B6p7ajtY.mjs')
   },
   {
     name: "user-plugins-slug___en",
     path: "/user/plugins/:slug(.*)*",
-    component: () => import('./_...slug_-BMbehUP5.mjs')
+    component: () => import('./_...slug_-C8wpyP8_.mjs')
   },
   {
     name: "user-plugins-slug___zh",
     path: "/zh/user/plugins/:slug(.*)*",
-    component: () => import('./_...slug_-BMbehUP5.mjs')
+    component: () => import('./_...slug_-C8wpyP8_.mjs')
   },
   {
     name: "user-plugins-slug___zh-HK",
     path: "/zh-HK/user/plugins/:slug(.*)*",
-    component: () => import('./_...slug_-BMbehUP5.mjs')
+    component: () => import('./_...slug_-C8wpyP8_.mjs')
   },
   {
     name: "user-plugins-slug___ja",
     path: "/ja/user/plugins/:slug(.*)*",
-    component: () => import('./_...slug_-BMbehUP5.mjs')
+    component: () => import('./_...slug_-C8wpyP8_.mjs')
   },
   {
     name: "user-plugins-slug___ko",
     path: "/ko/user/plugins/:slug(.*)*",
-    component: () => import('./_...slug_-BMbehUP5.mjs')
+    component: () => import('./_...slug_-C8wpyP8_.mjs')
   },
   {
     name: "admin-cards",
     path: "/admin/cards",
-    component: () => import('./cards-BjeCFcAL.mjs')
+    component: () => import('./cards-DxbQiSea.mjs')
   },
   {
     name: "admin-comments",
     path: "/admin/comments",
     meta: __nuxt_page_meta$i || {},
-    component: () => import('./comments-A7DCOpMT.mjs')
+    component: () => import('./comments-BHpQPsaS.mjs')
   },
   {
     name: "admin-customers",
     path: "/admin/customers",
     meta: __nuxt_page_meta$h || {},
-    component: () => import('./customers-DBoIjp22.mjs')
+    component: () => import('./customers-DkceTMBL.mjs')
   },
   {
     name: "admin-dashboard",
     path: "/admin/dashboard",
     meta: __nuxt_page_meta$g || {},
-    component: () => import('./dashboard-BlZMiYO3.mjs')
+    component: () => import('./dashboard-D3xzWVTl.mjs')
   },
   {
     name: "admin-login",
     path: "/admin/login",
     meta: __nuxt_page_meta$f || {},
-    component: () => import('./login-ClIDsMkf.mjs')
+    component: () => import('./login-C_-zA5v4.mjs')
   },
   {
     name: "admin-logs",
     path: "/admin/logs",
     meta: __nuxt_page_meta$e || {},
-    component: () => import('./logs-BH__NKH4.mjs')
+    component: () => import('./logs-C_vK02gb.mjs')
   },
   {
     name: "admin-newsletter",
     path: "/admin/newsletter",
     meta: __nuxt_page_meta$d || {},
-    component: () => import('./newsletter-CHZxKCzx.mjs')
+    component: () => import('./newsletter-Bc3A9Rua.mjs')
   },
   {
     name: "admin-orders",
     path: "/admin/orders",
     meta: __nuxt_page_meta$c || {},
-    component: () => import('./orders-Cf27Z87v.mjs')
+    component: () => import('./orders-BOE1hmuW.mjs')
   },
   {
     name: "admin-payments",
     path: "/admin/payments",
     meta: __nuxt_page_meta$b || {},
-    component: () => import('./payments-D5v-QZYU.mjs')
+    component: () => import('./payments-BeV18Zfa.mjs')
   },
   {
     name: "admin-posts",
     path: "/admin/posts",
     meta: __nuxt_page_meta$a || {},
-    component: () => import('./index-Dbzr5BvD.mjs')
+    component: () => import('./index-JvprMebs.mjs')
   },
   {
     name: "admin-products",
     path: "/admin/products",
     meta: __nuxt_page_meta$9 || {},
-    component: () => import('./index-DrBLdFJM.mjs')
+    component: () => import('./index-BiesL3LZ.mjs')
   },
   {
     name: "admin-profile",
     path: "/admin/profile",
     meta: __nuxt_page_meta$8 || {},
-    component: () => import('./profile-5B1gpceh.mjs')
+    component: () => import('./profile-DICHWqvt.mjs')
   },
   {
     name: "admin-promo",
     path: "/admin/promo",
     meta: __nuxt_page_meta$7 || {},
-    component: () => import('./promo-DJ3oITG2.mjs')
+    component: () => import('./promo-u_MihqN-.mjs')
   },
   {
     name: "admin-releases",
     path: "/admin/releases",
     meta: __nuxt_page_meta$6 || {},
-    component: () => import('./releases-BaedaC3V.mjs')
+    component: () => import('./releases-B7bY4sjO.mjs')
   },
   {
     name: "admin-settings",
     path: "/admin/settings",
     meta: __nuxt_page_meta$5 || {},
-    component: () => import('./index-CE_YuwFr.mjs')
+    component: () => import('./index-CqzLLArv.mjs')
   },
   {
     name: "admin-setup",
     path: "/admin/setup",
     meta: __nuxt_page_meta$4 || {},
-    component: () => import('./setup-CIBgBvuc.mjs')
+    component: () => import('./setup-KnI0G6hC.mjs')
   },
   {
     name: "admin-stats",
     path: "/admin/stats",
     meta: __nuxt_page_meta$3 || {},
-    component: () => import('./stats-Cgt4wwfR.mjs')
+    component: () => import('./stats-DEtXKTO0.mjs')
   },
   {
     name: "admin-subscriptions",
     path: "/admin/subscriptions",
-    component: () => import('./subscriptions-jr0sTet2.mjs')
+    component: () => import('./subscriptions-CP-tZ33P.mjs')
   },
   {
     name: "admin-tickets",
     path: "/admin/tickets",
     meta: __nuxt_page_meta$2 || {},
-    component: () => import('./tickets-KDooPz30.mjs')
+    component: () => import('./tickets-CpUcoe-s.mjs')
   },
   {
     name: "admin-topups",
     path: "/admin/topups",
-    component: () => import('./topups-CFOZ4A0X.mjs')
+    component: () => import('./topups-DEYuTlKZ.mjs')
   },
   {
     name: "admin-visitors",
     path: "/admin/stats/visitors",
     meta: __nuxt_page_meta$1 || {},
     alias: ["/admin/visitors"],
-    component: () => import('./visitors-CSkUNhG0.mjs')
+    component: () => import('./visitors-Dg8qnUDz.mjs')
   },
   {
     name: "admin",
     path: "/admin",
     meta: __nuxt_page_meta || {},
-    component: () => import('./index-DXXbiHzY.mjs')
+    component: () => import('./index-3Rozjq-9.mjs')
   },
   {
     name: "slug___en",
     path: "/:slug(.*)*",
-    component: () => import('./_...slug_-CfeQxBu0.mjs')
+    component: () => import('./_...slug_-O6UfGdBA.mjs')
   },
   {
     name: "slug___zh",
     path: "/zh/:slug(.*)*",
-    component: () => import('./_...slug_-CfeQxBu0.mjs')
+    component: () => import('./_...slug_-O6UfGdBA.mjs')
   },
   {
     name: "slug___zh-HK",
     path: "/zh-HK/:slug(.*)*",
-    component: () => import('./_...slug_-CfeQxBu0.mjs')
+    component: () => import('./_...slug_-O6UfGdBA.mjs')
   },
   {
     name: "slug___ja",
     path: "/ja/:slug(.*)*",
-    component: () => import('./_...slug_-CfeQxBu0.mjs')
+    component: () => import('./_...slug_-O6UfGdBA.mjs')
   },
   {
     name: "slug___ko",
     path: "/ko/:slug(.*)*",
-    component: () => import('./_...slug_-CfeQxBu0.mjs')
+    component: () => import('./_...slug_-O6UfGdBA.mjs')
   }
 ];
 const _wrapInTransition = (props, children) => {
@@ -3580,7 +3580,7 @@ function resolveValue(obj, path) {
   }
   return last;
 }
-const VERSION$1 = "10.0.8";
+const VERSION$2 = "10.0.8";
 const NOT_REOSLVED = -1;
 const DEFAULT_LOCALE = "en-US";
 const MISSING_RESOLVE_VALUE = "";
@@ -3620,7 +3620,7 @@ const getFallbackContext = () => _fallbackContext;
 let _cid = 0;
 function createCoreContext(options = {}) {
   const onWarn = isFunction(options.onWarn) ? options.onWarn : warn;
-  const version2 = isString(options.version) ? options.version : VERSION$1;
+  const version2 = isString(options.version) ? options.version : VERSION$2;
   const locale = isString(options.locale) || isFunction(options.locale) ? options.locale : DEFAULT_LOCALE;
   const _locale = isFunction(locale) ? DEFAULT_LOCALE : locale;
   const fallbackLocale = isArray$1(options.fallbackLocale) || isPlainObject(options.fallbackLocale) || isString(options.fallbackLocale) || options.fallbackLocale === false ? options.fallbackLocale : _locale;
@@ -4250,8 +4250,8 @@ function getMessageContextOptions(context2, locale, message, options) {
   }
   return ctxOptions;
 }
-const VERSION = "10.0.8";
-const I18nErrorCodes = {
+const VERSION$1 = "10.0.8";
+const I18nErrorCodes$1 = {
   // composer module errors
   UNEXPECTED_RETURN_TYPE: CORE_ERROR_CODES_EXTEND_POINT,
   // 24
@@ -4266,16 +4266,16 @@ const I18nErrorCodes = {
   NOT_INSTALLED_WITH_PROVIDE: 31,
   // unexpected error
   UNEXPECTED_ERROR: 32};
-function createI18nError(code, ...args) {
+function createI18nError$1(code, ...args) {
   return createCompileError(code, null, void 0);
 }
-const TranslateVNodeSymbol = /* @__PURE__ */ makeSymbol("__translateVNode");
-const DatetimePartsSymbol = /* @__PURE__ */ makeSymbol("__datetimeParts");
-const NumberPartsSymbol = /* @__PURE__ */ makeSymbol("__numberParts");
-const SetPluralRulesSymbol = makeSymbol("__setPluralRules");
-const InejctWithOptionSymbol = /* @__PURE__ */ makeSymbol("__injectWithOption");
-const DisposeSymbol = /* @__PURE__ */ makeSymbol("__dispose");
-function handleFlatJson(obj) {
+const TranslateVNodeSymbol$1 = /* @__PURE__ */ makeSymbol("__translateVNode");
+const DatetimePartsSymbol$1 = /* @__PURE__ */ makeSymbol("__datetimeParts");
+const NumberPartsSymbol$1 = /* @__PURE__ */ makeSymbol("__numberParts");
+const SetPluralRulesSymbol$1 = makeSymbol("__setPluralRules");
+const InejctWithOptionSymbol$1 = /* @__PURE__ */ makeSymbol("__injectWithOption");
+const DisposeSymbol$1 = /* @__PURE__ */ makeSymbol("__dispose");
+function handleFlatJson$1(obj) {
   if (!isObject$3(obj)) {
     return obj;
   }
@@ -4288,7 +4288,7 @@ function handleFlatJson(obj) {
     }
     if (!key.includes(".")) {
       if (isObject$3(obj[key])) {
-        handleFlatJson(obj[key]);
+        handleFlatJson$1(obj[key]);
       }
     } else {
       const subKeys = key.split(".");
@@ -4321,14 +4321,14 @@ function handleFlatJson(obj) {
       if (!isMessageAST(currentObj)) {
         const target = currentObj[subKeys[lastIndex]];
         if (isObject$3(target)) {
-          handleFlatJson(target);
+          handleFlatJson$1(target);
         }
       }
     }
   }
   return obj;
 }
-function getLocaleMessages(locale, options) {
+function getLocaleMessages$1(locale, options) {
   const { messages: messages2, __i18n, messageResolver, flatJson } = options;
   const ret = isPlainObject(messages2) ? messages2 : isArray$1(__i18n) ? create() : { [locale]: create() };
   if (isArray$1(__i18n)) {
@@ -4349,19 +4349,19 @@ function getLocaleMessages(locale, options) {
   if (messageResolver == null && flatJson) {
     for (const key in ret) {
       if (hasOwn(ret, key)) {
-        handleFlatJson(ret[key]);
+        handleFlatJson$1(ret[key]);
       }
     }
   }
   return ret;
 }
-function getComponentOptions(instance) {
+function getComponentOptions$1(instance) {
   return instance.type;
 }
-function adjustI18nResources(gl, options, componentOptions) {
+function adjustI18nResources$1(gl, options, componentOptions) {
   let messages2 = isObject$3(options.messages) ? options.messages : create();
   if ("__i18nGlobal" in componentOptions) {
-    messages2 = getLocaleMessages(gl.locale.value, {
+    messages2 = getLocaleMessages$1(gl.locale.value, {
       messages: messages2,
       __i18n: componentOptions.__i18nGlobal
     });
@@ -4391,24 +4391,24 @@ function adjustI18nResources(gl, options, componentOptions) {
     }
   }
 }
-function createTextNode(key) {
+function createTextNode$1(key) {
   return createVNode(Text, null, key, 0);
 }
-const DEVTOOLS_META = "__INTLIFY_META__";
-const NOOP_RETURN_ARRAY = () => [];
-const NOOP_RETURN_FALSE = () => false;
-let composerID = 0;
-function defineCoreMissingHandler(missing) {
+const DEVTOOLS_META$1 = "__INTLIFY_META__";
+const NOOP_RETURN_ARRAY$1 = () => [];
+const NOOP_RETURN_FALSE$1 = () => false;
+let composerID$1 = 0;
+function defineCoreMissingHandler$1(missing) {
   return ((ctx, locale, key, type) => {
     return missing(locale, key, getCurrentInstance() || void 0, type);
   });
 }
-const getMetaInfo = /* @__NO_SIDE_EFFECTS__ */ () => {
+const getMetaInfo$1 = /* @__NO_SIDE_EFFECTS__ */ () => {
   const instance = getCurrentInstance();
   let meta = null;
-  return instance && (meta = getComponentOptions(instance)[DEVTOOLS_META]) ? { [DEVTOOLS_META]: meta } : null;
+  return instance && (meta = getComponentOptions$1(instance)[DEVTOOLS_META$1]) ? { [DEVTOOLS_META$1]: meta } : null;
 };
-function createComposer(options = {}) {
+function createComposer$1(options = {}) {
   const { __root, __injectWithOption } = options;
   const _isGlobal = __root === void 0;
   const flatJson = options.flatJson;
@@ -4422,7 +4422,7 @@ function createComposer(options = {}) {
     // prettier-ignore
     __root && _inheritLocale ? __root.fallbackLocale.value : isString(options.fallbackLocale) || isArray$1(options.fallbackLocale) || isPlainObject(options.fallbackLocale) || options.fallbackLocale === false ? options.fallbackLocale : _locale.value
   );
-  const _messages = _ref(getLocaleMessages(_locale.value, options));
+  const _messages = _ref(getLocaleMessages$1(_locale.value, options));
   const _datetimeFormats = _ref(isPlainObject(options.datetimeFormats) ? options.datetimeFormats : { [_locale.value]: {} });
   const _numberFormats = _ref(isPlainObject(options.numberFormats) ? options.numberFormats : { [_locale.value]: {} });
   let _missingWarn = __root ? __root.missingWarn : isBoolean(options.missingWarn) || isRegExp(options.missingWarn) ? options.missingWarn : true;
@@ -4430,7 +4430,7 @@ function createComposer(options = {}) {
   let _fallbackRoot = __root ? __root.fallbackRoot : isBoolean(options.fallbackRoot) ? options.fallbackRoot : true;
   let _fallbackFormat = !!options.fallbackFormat;
   let _missing = isFunction(options.missing) ? options.missing : null;
-  let _runtimeMissing = isFunction(options.missing) ? defineCoreMissingHandler(options.missing) : null;
+  let _runtimeMissing = isFunction(options.missing) ? defineCoreMissingHandler$1(options.missing) : null;
   let _postTranslation = isFunction(options.postTranslation) ? options.postTranslation : null;
   let _warnHtmlMessage = __root ? __root.warnHtmlMessage : isBoolean(options.warnHtmlMessage) ? options.warnHtmlMessage : true;
   let _escapeParameter = !!options.escapeParameter;
@@ -4440,7 +4440,7 @@ function createComposer(options = {}) {
   const getCoreContext = () => {
     _isGlobal && setFallbackContext(null);
     const ctxOptions = {
-      version: VERSION,
+      version: VERSION$1,
       locale: _locale.value,
       fallbackLocale: _fallbackLocale.value,
       messages: _messages.value,
@@ -4509,7 +4509,7 @@ function createComposer(options = {}) {
   }
   function setMissingHandler(handler) {
     if (handler !== null) {
-      _runtimeMissing = defineCoreMissingHandler(handler);
+      _runtimeMissing = defineCoreMissingHandler$1(handler);
     }
     _missing = handler;
     _context.missing = _runtimeMissing;
@@ -4535,7 +4535,7 @@ function createComposer(options = {}) {
     } else if (successCondition(ret)) {
       return ret;
     } else {
-      throw createI18nError(I18nErrorCodes.UNEXPECTED_RETURN_TYPE);
+      throw createI18nError$1(I18nErrorCodes$1.UNEXPECTED_RETURN_TYPE);
     }
   };
   function t(...args) {
@@ -4544,7 +4544,7 @@ function createComposer(options = {}) {
   function rt(...args) {
     const [arg1, arg2, arg3] = args;
     if (arg3 && !isObject$3(arg3)) {
-      throw createI18nError(I18nErrorCodes.INVALID_ARGUMENT);
+      throw createI18nError$1(I18nErrorCodes$1.INVALID_ARGUMENT);
     }
     return t(...[arg1, arg2, assign({ resolvedMessage: true }, arg3 || {})]);
   }
@@ -4555,7 +4555,7 @@ function createComposer(options = {}) {
     return wrapWithDeps((context2) => Reflect.apply(number, null, [context2, ...args]), () => parseNumberArgs(...args), "number format", (root) => Reflect.apply(root.n, root, [...args]), () => MISSING_RESOLVE_VALUE, (val) => isString(val));
   }
   function normalize(values) {
-    return values.map((val) => isString(val) || isNumber$1(val) || isBoolean(val) ? createTextNode(String(val)) : val);
+    return values.map((val) => isString(val) || isNumber$1(val) || isBoolean(val) ? createTextNode$1(String(val)) : val);
   }
   const interpolate = (val) => val;
   const processor = {
@@ -4574,13 +4574,13 @@ function createComposer(options = {}) {
         _context2.processor = null;
       }
       return ret;
-    }, () => parseTranslateArgs(...args), "translate", (root) => root[TranslateVNodeSymbol](...args), (key) => [createTextNode(key)], (val) => isArray$1(val));
+    }, () => parseTranslateArgs(...args), "translate", (root) => root[TranslateVNodeSymbol$1](...args), (key) => [createTextNode$1(key)], (val) => isArray$1(val));
   }
   function numberParts(...args) {
-    return wrapWithDeps((context2) => Reflect.apply(number, null, [context2, ...args]), () => parseNumberArgs(...args), "number format", (root) => root[NumberPartsSymbol](...args), NOOP_RETURN_ARRAY, (val) => isString(val) || isArray$1(val));
+    return wrapWithDeps((context2) => Reflect.apply(number, null, [context2, ...args]), () => parseNumberArgs(...args), "number format", (root) => root[NumberPartsSymbol$1](...args), NOOP_RETURN_ARRAY$1, (val) => isString(val) || isArray$1(val));
   }
   function datetimeParts(...args) {
-    return wrapWithDeps((context2) => Reflect.apply(datetime, null, [context2, ...args]), () => parseDateTimeArgs(...args), "datetime format", (root) => root[DatetimePartsSymbol](...args), NOOP_RETURN_ARRAY, (val) => isString(val) || isArray$1(val));
+    return wrapWithDeps((context2) => Reflect.apply(datetime, null, [context2, ...args]), () => parseDateTimeArgs(...args), "datetime format", (root) => root[DatetimePartsSymbol$1](...args), NOOP_RETURN_ARRAY$1, (val) => isString(val) || isArray$1(val));
   }
   function setPluralRules(rules) {
     _pluralRules = rules;
@@ -4597,7 +4597,7 @@ function createComposer(options = {}) {
       return isMessageAST(resolved) || isMessageFunction(resolved) || isString(resolved);
     }, () => [key], "translate exists", (root) => {
       return Reflect.apply(root.te, root, [key, locale2]);
-    }, NOOP_RETURN_FALSE, (val) => isBoolean(val));
+    }, NOOP_RETURN_FALSE$1, (val) => isBoolean(val));
   }
   function resolveMessages(key) {
     let messages22 = null;
@@ -4624,7 +4624,7 @@ function createComposer(options = {}) {
       const _message = { [locale2]: message };
       for (const key in _message) {
         if (hasOwn(_message, key)) {
-          handleFlatJson(_message[key]);
+          handleFlatJson$1(_message[key]);
         }
       }
       message = _message[locale2];
@@ -4638,7 +4638,7 @@ function createComposer(options = {}) {
     if (flatJson) {
       for (const key in _message) {
         if (hasOwn(_message, key)) {
-          handleFlatJson(_message[key]);
+          handleFlatJson$1(_message[key]);
         }
       }
     }
@@ -4672,9 +4672,9 @@ function createComposer(options = {}) {
     _context.numberFormats = _numberFormats.value;
     clearNumberFormat(_context, locale2, format2);
   }
-  composerID++;
+  composerID$1++;
   const composer = {
-    id: composerID,
+    id: composerID$1,
     locale,
     fallbackLocale,
     get inheritLocale() {
@@ -4750,7 +4750,7 @@ function createComposer(options = {}) {
     setPostTranslationHandler,
     getMissingHandler,
     setMissingHandler,
-    [SetPluralRulesSymbol]: setPluralRules
+    [SetPluralRulesSymbol$1]: setPluralRules
   };
   {
     composer.datetimeFormats = datetimeFormats;
@@ -4766,14 +4766,14 @@ function createComposer(options = {}) {
     composer.getNumberFormat = getNumberFormat;
     composer.setNumberFormat = setNumberFormat;
     composer.mergeNumberFormat = mergeNumberFormat;
-    composer[InejctWithOptionSymbol] = __injectWithOption;
-    composer[TranslateVNodeSymbol] = translateVNode;
-    composer[DatetimePartsSymbol] = datetimeParts;
-    composer[NumberPartsSymbol] = numberParts;
+    composer[InejctWithOptionSymbol$1] = __injectWithOption;
+    composer[TranslateVNodeSymbol$1] = translateVNode;
+    composer[DatetimePartsSymbol$1] = datetimeParts;
+    composer[NumberPartsSymbol$1] = numberParts;
   }
   return composer;
 }
-const baseFormatProps = {
+const baseFormatProps$1 = {
   tag: {
     type: [String, Object]
   },
@@ -4791,7 +4791,7 @@ const baseFormatProps = {
     type: Object
   }
 };
-function getInterpolateArg({ slots }, keys) {
+function getInterpolateArg$1({ slots }, keys) {
   if (keys.length === 1 && keys[0] === "default") {
     const ret = slots.default ? slots.default() : [];
     return ret.reduce((slot, current) => {
@@ -4811,7 +4811,7 @@ function getInterpolateArg({ slots }, keys) {
     }, create());
   }
 }
-function getFragmentableTag() {
+function getFragmentableTag$1() {
   return Fragment;
 }
 const TranslationImpl = /* @__PURE__ */ defineComponent({
@@ -4826,12 +4826,12 @@ const TranslationImpl = /* @__PURE__ */ defineComponent({
       type: [Number, String],
       validator: (val) => isNumber$1(val) || !isNaN(val)
     }
-  }, baseFormatProps),
+  }, baseFormatProps$1),
   /* eslint-enable */
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   setup(props, context2) {
     const { slots, attrs } = context2;
-    const i18n = props.i18n || useI18n({
+    const i18n = props.i18n || useI18n$1({
       useScope: props.scope,
       __useComponent: true
     });
@@ -4844,19 +4844,19 @@ const TranslationImpl = /* @__PURE__ */ defineComponent({
       if (props.plural !== void 0) {
         options.plural = isString(props.plural) ? +props.plural : props.plural;
       }
-      const arg = getInterpolateArg(context2, keys);
-      const children = i18n[TranslateVNodeSymbol](props.keypath, arg, options);
+      const arg = getInterpolateArg$1(context2, keys);
+      const children = i18n[TranslateVNodeSymbol$1](props.keypath, arg, options);
       const assignedAttrs = assign(create(), attrs);
-      const tag = isString(props.tag) || isObject$3(props.tag) ? props.tag : getFragmentableTag();
+      const tag = isString(props.tag) || isObject$3(props.tag) ? props.tag : getFragmentableTag$1();
       return h(tag, assignedAttrs, children);
     };
   }
 });
 const Translation = TranslationImpl;
-function isVNode(target) {
+function isVNode$1(target) {
   return isArray$1(target) && !isString(target[0]);
 }
-function renderFormatter(props, context2, slotKeys, partFormatter) {
+function renderFormatter$1(props, context2, slotKeys, partFormatter) {
   const { slots, attrs } = context2;
   return () => {
     const options = { part: true };
@@ -4880,7 +4880,7 @@ function renderFormatter(props, context2, slotKeys, partFormatter) {
       children = parts.map((part, index2) => {
         const slot = slots[part.type];
         const node = slot ? slot({ [part.type]: part.value, index: index2, parts }) : [part.value];
-        if (isVNode(node)) {
+        if (isVNode$1(node)) {
           node[0].key = `${part.type}-${index2}`;
         }
         return node;
@@ -4889,7 +4889,7 @@ function renderFormatter(props, context2, slotKeys, partFormatter) {
       children = [parts];
     }
     const assignedAttrs = assign(create(), attrs);
-    const tag = isString(props.tag) || isObject$3(props.tag) ? props.tag : getFragmentableTag();
+    const tag = isString(props.tag) || isObject$3(props.tag) ? props.tag : getFragmentableTag$1();
     return h(tag, assignedAttrs, children);
   };
 }
@@ -4904,17 +4904,17 @@ const NumberFormatImpl = /* @__PURE__ */ defineComponent({
     format: {
       type: [String, Object]
     }
-  }, baseFormatProps),
+  }, baseFormatProps$1),
   /* eslint-enable */
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   setup(props, context2) {
-    const i18n = props.i18n || useI18n({
+    const i18n = props.i18n || useI18n$1({
       useScope: props.scope,
       __useComponent: true
     });
-    return renderFormatter(props, context2, NUMBER_FORMAT_OPTIONS_KEYS, (...args) => (
+    return renderFormatter$1(props, context2, NUMBER_FORMAT_OPTIONS_KEYS, (...args) => (
       // eslint-disable-next-line @typescript-eslint/no-explicit-any
-      i18n[NumberPartsSymbol](...args)
+      i18n[NumberPartsSymbol$1](...args)
     ));
   }
 });
@@ -4930,22 +4930,22 @@ const DatetimeFormatImpl = /* @__PURE__ */ defineComponent({
     format: {
       type: [String, Object]
     }
-  }, baseFormatProps),
+  }, baseFormatProps$1),
   /* eslint-enable */
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   setup(props, context2) {
-    const i18n = props.i18n || useI18n({
+    const i18n = props.i18n || useI18n$1({
       useScope: props.scope,
       __useComponent: true
     });
-    return renderFormatter(props, context2, DATETIME_FORMAT_OPTIONS_KEYS, (...args) => (
+    return renderFormatter$1(props, context2, DATETIME_FORMAT_OPTIONS_KEYS, (...args) => (
       // eslint-disable-next-line @typescript-eslint/no-explicit-any
-      i18n[DatetimePartsSymbol](...args)
+      i18n[DatetimePartsSymbol$1](...args)
     ));
   }
 });
 const DatetimeFormat = DatetimeFormatImpl;
-function getComposer$1(i18n, instance) {
+function getComposer$1$1(i18n, instance) {
   const i18nInternal = i18n;
   if (i18n.mode === "composition") {
     return i18nInternal.__getInstance(instance) || i18n.global;
@@ -4958,9 +4958,9 @@ function vTDirective(i18n) {
   const _process = (binding) => {
     const { instance, value } = binding;
     if (!instance || !instance.$) {
-      throw createI18nError(I18nErrorCodes.UNEXPECTED_ERROR);
+      throw createI18nError$1(I18nErrorCodes$1.UNEXPECTED_ERROR);
     }
-    const composer = getComposer$1(i18n, instance.$);
+    const composer = getComposer$1$1(i18n, instance.$);
     const parsedValue = parseValue(value);
     return [
       Reflect.apply(composer.t, composer, [...makeParams(parsedValue)]),
@@ -5003,11 +5003,11 @@ function parseValue(value) {
     return { path: value };
   } else if (isPlainObject(value)) {
     if (!("path" in value)) {
-      throw createI18nError(I18nErrorCodes.REQUIRED_VALUE, "path");
+      throw createI18nError$1(I18nErrorCodes$1.REQUIRED_VALUE, "path");
     }
     return value;
   } else {
-    throw createI18nError(I18nErrorCodes.INVALID_VALUE);
+    throw createI18nError$1(I18nErrorCodes$1.INVALID_VALUE);
   }
 }
 function makeParams(value) {
@@ -5037,7 +5037,7 @@ function apply(app, i18n, ...options) {
     app.directive("t", vTDirective(i18n));
   }
 }
-const I18nInjectionKey = /* @__PURE__ */ makeSymbol("global-vue-i18n");
+const I18nInjectionKey$1 = /* @__PURE__ */ makeSymbol("global-vue-i18n");
 function createI18n(options = {}, VueI18nLegacy) {
   const __globalInjection = isBoolean(options.globalInjection) ? options.globalInjection : true;
   const __instances = /* @__PURE__ */ new Map();
@@ -5098,20 +5098,20 @@ function createI18n(options = {}, VueI18nLegacy) {
   };
   return i18n;
 }
-function useI18n(options = {}) {
+function useI18n$1(options = {}) {
   const instance = getCurrentInstance();
   if (instance == null) {
-    throw createI18nError(I18nErrorCodes.MUST_BE_CALL_SETUP_TOP);
+    throw createI18nError$1(I18nErrorCodes$1.MUST_BE_CALL_SETUP_TOP);
   }
   if (!instance.isCE && instance.appContext.app != null && !instance.appContext.app.__VUE_I18N_SYMBOL__) {
-    throw createI18nError(I18nErrorCodes.NOT_INSTALLED);
+    throw createI18nError$1(I18nErrorCodes$1.NOT_INSTALLED);
   }
-  const i18n = getI18nInstance(instance);
-  const gl = getGlobalComposer(i18n);
-  const componentOptions = getComponentOptions(instance);
-  const scope = getScope(options, componentOptions);
+  const i18n = getI18nInstance$1(instance);
+  const gl = getGlobalComposer$1(i18n);
+  const componentOptions = getComponentOptions$1(instance);
+  const scope = getScope$1(options, componentOptions);
   if (scope === "global") {
-    adjustI18nResources(gl, options, componentOptions);
+    adjustI18nResources$1(gl, options, componentOptions);
     return gl;
   }
   if (scope === "parent") {
@@ -5131,9 +5131,9 @@ function useI18n(options = {}) {
     if (gl) {
       composerOptions.__root = gl;
     }
-    composer = createComposer(composerOptions);
+    composer = createComposer$1(composerOptions);
     if (i18nInternal.__composerExtend) {
-      composer[DisposeSymbol] = i18nInternal.__composerExtend(composer);
+      composer[DisposeSymbol$1] = i18nInternal.__composerExtend(composer);
     }
     i18nInternal.__setInstance(instance, composer);
   }
@@ -5141,29 +5141,29 @@ function useI18n(options = {}) {
 }
 function createGlobal(options, legacyMode, VueI18nLegacy) {
   const scope = effectScope();
-  const obj = scope.run(() => createComposer(options));
+  const obj = scope.run(() => createComposer$1(options));
   if (obj == null) {
-    throw createI18nError(I18nErrorCodes.UNEXPECTED_ERROR);
+    throw createI18nError$1(I18nErrorCodes$1.UNEXPECTED_ERROR);
   }
   return [scope, obj];
 }
-function getI18nInstance(instance) {
-  const i18n = inject(!instance.isCE ? instance.appContext.app.__VUE_I18N_SYMBOL__ : I18nInjectionKey);
+function getI18nInstance$1(instance) {
+  const i18n = inject(!instance.isCE ? instance.appContext.app.__VUE_I18N_SYMBOL__ : I18nInjectionKey$1);
   if (!i18n) {
-    throw createI18nError(!instance.isCE ? I18nErrorCodes.UNEXPECTED_ERROR : I18nErrorCodes.NOT_INSTALLED_WITH_PROVIDE);
+    throw createI18nError$1(!instance.isCE ? I18nErrorCodes$1.UNEXPECTED_ERROR : I18nErrorCodes$1.NOT_INSTALLED_WITH_PROVIDE);
   }
   return i18n;
 }
-function getScope(options, componentOptions) {
+function getScope$1(options, componentOptions) {
   return isEmptyObject(options) ? "__i18n" in componentOptions ? "local" : "global" : !options.useScope ? "local" : options.useScope;
 }
-function getGlobalComposer(i18n) {
+function getGlobalComposer$1(i18n) {
   return i18n.mode === "composition" ? i18n.global : i18n.global.__composer;
 }
 function getComposer$3(i18n, target, useComponent = false) {
   let composer = null;
   const root = target.root;
-  let current = getParentComponentInstance(target, useComponent);
+  let current = getParentComponentInstance$1(target, useComponent);
   while (current != null) {
     const i18nInternal = i18n;
     if (i18n.mode === "composition") {
@@ -5179,7 +5179,7 @@ function getComposer$3(i18n, target, useComponent = false) {
   }
   return composer;
 }
-function getParentComponentInstance(target, useComponent = false) {
+function getParentComponentInstance$1(target, useComponent = false) {
   if (target == null) {
     return null;
   }
@@ -5196,7 +5196,7 @@ function injectGlobalFields(app, composer) {
   globalExportProps.forEach((prop) => {
     const desc = Object.getOwnPropertyDescriptor(composer, prop);
     if (!desc) {
-      throw createI18nError(I18nErrorCodes.UNEXPECTED_ERROR);
+      throw createI18nError$1(I18nErrorCodes$1.UNEXPECTED_ERROR);
     }
     const wrap = isRef(desc.value) ? {
       get() {
@@ -5217,7 +5217,7 @@ function injectGlobalFields(app, composer) {
   globalExportMethods.forEach((method) => {
     const desc = Object.getOwnPropertyDescriptor(composer, method);
     if (!desc || !desc.value) {
-      throw createI18nError(I18nErrorCodes.UNEXPECTED_ERROR);
+      throw createI18nError$1(I18nErrorCodes$1.UNEXPECTED_ERROR);
     }
     Object.defineProperty(app.config.globalProperties, `$${method}`, desc);
   });
@@ -5463,7 +5463,7 @@ const useAdminSession = () => {
   return { admin: adminRef, loadAdmin, resetAdmin };
 };
 const useAdminPermissions = () => {
-  const { locale } = useI18n();
+  const { locale } = useI18n$1();
   const { admin: adminRef, loadAdmin, resetAdmin } = useAdminSession();
   const permissions = computed(() => adminRef.value?.permissions);
   const isSuper = computed(() => isSuperAdmin(adminRef.value?.username));
@@ -5622,7 +5622,7 @@ const resolveSiteFallbackTitle = (settings, locale, theme2, fallback = "") => {
 };
 const useLocalizedSettings = () => {
   const { settings } = useSettings();
-  const { locale } = useI18n();
+  const { locale } = useI18n$1();
   const getLocalizedSetting = (key, defaultValue = "") => {
     return resolveLocalizedSetting(settings.value, key, locale.value, defaultValue);
   };
@@ -5665,7 +5665,7 @@ const _sfc_main$11 = /* @__PURE__ */ defineComponent({
   setup(__props) {
     const { settings } = useSettings();
     const { getLocalizedSetting } = useLocalizedSettings();
-    const { t, locale } = useI18n();
+    const { t, locale } = useI18n$1();
     const theme2 = useEffectiveTheme();
     const brand = computed(() => resolveSiteBrandName(settings.value, locale.value, theme2.value));
     const description2 = computed(() => resolveSiteBrandDescription(settings.value, locale.value, theme2.value));
@@ -5769,7 +5769,7 @@ const cfg0 = defineAppConfig({
   }
 });
 const inlineConfig = {
-  "appVersion": "1.0.73",
+  "appVersion": "1.0.74",
   "nuxt": {},
   "ui": {
     "colors": {
@@ -12858,7 +12858,7 @@ const _sfc_main$10 = {
 const _sfc_setup$10 = _sfc_main$10.setup;
 _sfc_main$10.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../node_modules/@nuxt/ui/dist/runtime/components/Icon.vue");
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../../../../Users/hugh/code/hoxi/apay/node_modules/@nuxt/ui/dist/runtime/components/Icon.vue");
   return _sfc_setup$10 ? _sfc_setup$10(props, ctx) : void 0;
 };
 function omit(data, keys) {
@@ -13312,7 +13312,7 @@ const _sfc_main$$ = /* @__PURE__ */ Object.assign({ inheritAttrs: false }, {
 const _sfc_setup$$ = _sfc_main$$.setup;
 _sfc_main$$.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../node_modules/@nuxt/ui/dist/runtime/components/Chip.vue");
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../../../../Users/hugh/code/hoxi/apay/node_modules/@nuxt/ui/dist/runtime/components/Chip.vue");
   return _sfc_setup$$ ? _sfc_setup$$(props, ctx) : void 0;
 };
 const theme$k = {
@@ -13501,7 +13501,7 @@ const _sfc_main$_ = /* @__PURE__ */ Object.assign({ inheritAttrs: false }, {
 const _sfc_setup$_ = _sfc_main$_.setup;
 _sfc_main$_.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../node_modules/@nuxt/ui/dist/runtime/components/Avatar.vue");
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../../../../Users/hugh/code/hoxi/apay/node_modules/@nuxt/ui/dist/runtime/components/Avatar.vue");
   return _sfc_setup$_ ? _sfc_setup$_(props, ctx) : void 0;
 };
 const firstNonUndefined = (...args) => args.find((arg) => arg !== void 0);
@@ -13854,7 +13854,7 @@ const _sfc_main$Z = {
 const _sfc_setup$Z = _sfc_main$Z.setup;
 _sfc_main$Z.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../node_modules/@nuxt/ui/dist/runtime/components/LinkBase.vue");
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../../../../Users/hugh/code/hoxi/apay/node_modules/@nuxt/ui/dist/runtime/components/LinkBase.vue");
   return _sfc_setup$Z ? _sfc_setup$Z(props, ctx) : void 0;
 };
 const theme$j = {
@@ -14054,7 +14054,7 @@ const _sfc_main$Y = /* @__PURE__ */ Object.assign({ inheritAttrs: false }, {
 const _sfc_setup$Y = _sfc_main$Y.setup;
 _sfc_main$Y.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../node_modules/@nuxt/ui/dist/runtime/components/Link.vue");
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../../../../Users/hugh/code/hoxi/apay/node_modules/@nuxt/ui/dist/runtime/components/Link.vue");
   return _sfc_setup$Y ? _sfc_setup$Y(props, ctx) : void 0;
 };
 const theme$i = {
@@ -14653,7 +14653,7 @@ const _sfc_main$X = {
 const _sfc_setup$X = _sfc_main$X.setup;
 _sfc_main$X.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../node_modules/@nuxt/ui/dist/runtime/components/Button.vue");
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../../../../Users/hugh/code/hoxi/apay/node_modules/@nuxt/ui/dist/runtime/components/Button.vue");
   return _sfc_setup$X ? _sfc_setup$X(props, ctx) : void 0;
 };
 const localeCodes = [
@@ -14666,90 +14666,90 @@ const localeCodes = [
 const localeLoaders = {
   en: [
     {
-      key: "locale_common_46json_d9ff944b",
+      key: "locale_common_46json_c77b57c9",
       load: () => import(
         './common-CwWEomJY.mjs'
-        /* webpackChunkName: "locale_common_46json_d9ff944b" */
+        /* webpackChunkName: "locale_common_46json_c77b57c9" */
       ),
       cache: true
     },
     {
-      key: "locale_site_46json_28d78c77",
+      key: "locale_site_46json_549ac350",
       load: () => import(
         './site-CotAxWow.mjs'
-        /* webpackChunkName: "locale_site_46json_28d78c77" */
+        /* webpackChunkName: "locale_site_46json_549ac350" */
       ),
       cache: true
     }
   ],
   zh: [
     {
-      key: "locale_common_46json_a17ebeb8",
+      key: "locale_common_46json_492e139b",
       load: () => import(
         './common-BJmwMvwu.mjs'
-        /* webpackChunkName: "locale_common_46json_a17ebeb8" */
+        /* webpackChunkName: "locale_common_46json_492e139b" */
       ),
       cache: true
     },
     {
-      key: "locale_site_46json_3077d684",
+      key: "locale_site_46json_76bf8502",
       load: () => import(
         './site-sEvoiAml.mjs'
-        /* webpackChunkName: "locale_site_46json_3077d684" */
+        /* webpackChunkName: "locale_site_46json_76bf8502" */
       ),
       cache: true
     }
   ],
   "zh-HK": [
     {
-      key: "locale_common_46json_f71e1f73",
+      key: "locale_common_46json_ecaa2488",
       load: () => import(
         './common-C_WujmcQ.mjs'
-        /* webpackChunkName: "locale_common_46json_f71e1f73" */
+        /* webpackChunkName: "locale_common_46json_ecaa2488" */
       ),
       cache: true
     },
     {
-      key: "locale_site_46json_3e67f01a",
+      key: "locale_site_46json_3d27175d",
       load: () => import(
         './site-DmHw1A-e.mjs'
-        /* webpackChunkName: "locale_site_46json_3e67f01a" */
+        /* webpackChunkName: "locale_site_46json_3d27175d" */
       ),
       cache: true
     }
   ],
   ja: [
     {
-      key: "locale_common_46json_f27ff91c",
+      key: "locale_common_46json_4ffd0191",
       load: () => import(
         './common-BQOHkU-t.mjs'
-        /* webpackChunkName: "locale_common_46json_f27ff91c" */
+        /* webpackChunkName: "locale_common_46json_4ffd0191" */
       ),
       cache: true
     },
     {
-      key: "locale_site_46json_88fb82cf",
+      key: "locale_site_46json_47c38c6b",
       load: () => import(
         './site-CTFgQ-4W.mjs'
-        /* webpackChunkName: "locale_site_46json_88fb82cf" */
+        /* webpackChunkName: "locale_site_46json_47c38c6b" */
       ),
       cache: true
     }
   ],
   ko: [
     {
-      key: "locale_common_46json_3acdfc34",
+      key: "locale_common_46json_5cae0ab2",
       load: () => import(
         './common-B0A0a5hE.mjs'
-        /* webpackChunkName: "locale_common_46json_3acdfc34" */
+        /* webpackChunkName: "locale_common_46json_5cae0ab2" */
       ),
       cache: true
     },
     {
-      key: "locale_site_46json_f26317be",
+      key: "locale_site_46json_8275a399",
       load: () => import(
         './site-CGCxQBae.mjs'
-        /* webpackChunkName: "locale_site_46json_f26317be" */
+        /* webpackChunkName: "locale_site_46json_8275a399" */
       ),
       cache: true
     }
@@ -14762,11 +14762,11 @@ const normalizedLocales = [
     iso: "en-US",
     files: [
       {
-        path: "/Users/hugh/code/hoxi/apay/locales/en/common.json",
+        path: "/private/tmp/apay-clean-build/locales/en/common.json",
         cache: void 0
       },
       {
-        path: "/Users/hugh/code/hoxi/apay/locales/en/site.json",
+        path: "/private/tmp/apay-clean-build/locales/en/site.json",
         cache: void 0
       }
     ],
@@ -14778,11 +14778,11 @@ const normalizedLocales = [
     iso: "zh-CN",
     files: [
       {
-        path: "/Users/hugh/code/hoxi/apay/locales/zh/common.json",
+        path: "/private/tmp/apay-clean-build/locales/zh/common.json",
         cache: void 0
       },
       {
-        path: "/Users/hugh/code/hoxi/apay/locales/zh/site.json",
+        path: "/private/tmp/apay-clean-build/locales/zh/site.json",
         cache: void 0
       }
     ],
@@ -14794,11 +14794,11 @@ const normalizedLocales = [
     iso: "zh-HK",
     files: [
       {
-        path: "/Users/hugh/code/hoxi/apay/locales/zh-HK/common.json",
+        path: "/private/tmp/apay-clean-build/locales/zh-HK/common.json",
         cache: void 0
       },
       {
-        path: "/Users/hugh/code/hoxi/apay/locales/zh-HK/site.json",
+        path: "/private/tmp/apay-clean-build/locales/zh-HK/site.json",
         cache: void 0
       }
     ],
@@ -14810,11 +14810,11 @@ const normalizedLocales = [
     iso: "ja-JP",
     files: [
       {
-        path: "/Users/hugh/code/hoxi/apay/locales/ja/common.json",
+        path: "/private/tmp/apay-clean-build/locales/ja/common.json",
         cache: void 0
       },
       {
-        path: "/Users/hugh/code/hoxi/apay/locales/ja/site.json",
+        path: "/private/tmp/apay-clean-build/locales/ja/site.json",
         cache: void 0
       }
     ],
@@ -14826,11 +14826,11 @@ const normalizedLocales = [
     iso: "ko-KR",
     files: [
       {
-        path: "/Users/hugh/code/hoxi/apay/locales/ko/common.json",
+        path: "/private/tmp/apay-clean-build/locales/ko/common.json",
         cache: void 0
       },
       {
-        path: "/Users/hugh/code/hoxi/apay/locales/ko/site.json",
+        path: "/private/tmp/apay-clean-build/locales/ko/site.json",
         cache: void 0
       }
     ],
@@ -15152,7 +15152,7 @@ function isVueI18n(target) {
 function getI18nTarget(i18n) {
   return isI18nInstance(i18n) ? i18n.global : i18n;
 }
-function getComposer(i18n) {
+function getComposer$1(i18n) {
   const target = getI18nTarget(i18n);
   if (isComposer(target)) return target;
   if (isVueI18n(target)) return target.__composer;
@@ -15686,7 +15686,7 @@ function createHeadContext(options) {
   const locale = unref(nuxtApp.$i18n.locale);
   const locales = unref(nuxtApp.$i18n.locales).map((x) => isString(x) ? { code: x } : x);
   const currentLocale = locales.find((l) => l.code === locale) || { code: locale };
-  const baseUrl = joinURL(unref(getComposer(nuxtApp.$i18n).baseUrl), nuxtApp.$config.app.baseURL);
+  const baseUrl = joinURL(unref(getComposer$1(nuxtApp.$i18n).baseUrl), nuxtApp.$config.app.baseURL);
   const runtimeI18n = nuxtApp.$config.public.i18n;
   if (!baseUrl) {
     console.warn("I18n `baseUrl` is required to generate valid SEO tag links.");
@@ -16049,7 +16049,7 @@ const _sfc_main$W = /* @__PURE__ */ defineComponent({
   __name: "[order_id]",
   __ssrInlineRender: true,
   setup(__props) {
-    const { t } = useI18n();
+    const { t } = useI18n$1();
     const { localePath: localePath2 } = useLocaleRouter();
     const { formatDateTime } = useFormatTime();
     const { open: openSupport } = useSupportChat();
@@ -16582,7 +16582,7 @@ const _sfc_main$V = /* @__PURE__ */ defineComponent({
   __name: "cancel",
   __ssrInlineRender: true,
   setup(__props) {
-    const { t } = useI18n();
+    const { t } = useI18n$1();
     useHead(() => ({
       title: t("site.payment.cancelledPageTitle"),
       meta: [
@@ -16671,7 +16671,7 @@ const normalizeCurrencyCode$1 = (value) => {
   return /^[A-Z]{3}$/.test(currency) ? currency : "USD";
 };
 const useCurrencyFormat = () => {
-  const { locale } = useI18n();
+  const { locale } = useI18n$1();
   const formatCurrencyAmount = (amountValue, currencyValue) => {
     const amount = Number(amountValue || 0);
     const currency = normalizeCurrencyCode$1(currencyValue);
@@ -16693,7 +16693,7 @@ const useCurrencyFormat = () => {
   return { formatCurrencyAmount, formatCurrencyTotals };
 };
 const useProductPricing = () => {
-  const { locale } = useI18n();
+  const { locale } = useI18n$1();
   const { getSetting } = useSettings();
   const { formatCurrencyAmount } = useCurrencyFormat();
   const context2 = computed(() => createPricingContext(getSetting("currency", "USD"), getSetting("locale_currency_bindings", "{}")));
@@ -16737,6 +16737,778 @@ _sfc_main$U.setup = (props, ctx) => {
   return _sfc_setup$U ? _sfc_setup$U(props, ctx) : void 0;
 };
 const __nuxt_component_2$1 = Object.assign(_sfc_main$U, { __name: "ProductPrice" });
+const VERSION = "10.0.8";
+const I18nErrorCodes = {
+  // composer module errors
+  UNEXPECTED_RETURN_TYPE: CORE_ERROR_CODES_EXTEND_POINT,
+  // 24
+  // legacy module errors
+  INVALID_ARGUMENT: 25,
+  // i18n module errors
+  MUST_BE_CALL_SETUP_TOP: 26,
+  NOT_INSTALLED: 27,
+  NOT_INSTALLED_WITH_PROVIDE: 31,
+  // unexpected error
+  UNEXPECTED_ERROR: 32};
+function createI18nError(code, ...args) {
+  return createCompileError(code, null, void 0);
+}
+const TranslateVNodeSymbol = /* @__PURE__ */ makeSymbol("__translateVNode");
+const DatetimePartsSymbol = /* @__PURE__ */ makeSymbol("__datetimeParts");
+const NumberPartsSymbol = /* @__PURE__ */ makeSymbol("__numberParts");
+const SetPluralRulesSymbol = makeSymbol("__setPluralRules");
+const InejctWithOptionSymbol = /* @__PURE__ */ makeSymbol("__injectWithOption");
+const DisposeSymbol = /* @__PURE__ */ makeSymbol("__dispose");
+function handleFlatJson(obj) {
+  if (!isObject$3(obj)) {
+    return obj;
+  }
+  if (isMessageAST(obj)) {
+    return obj;
+  }
+  for (const key in obj) {
+    if (!hasOwn(obj, key)) {
+      continue;
+    }
+    if (!key.includes(".")) {
+      if (isObject$3(obj[key])) {
+        handleFlatJson(obj[key]);
+      }
+    } else {
+      const subKeys = key.split(".");
+      const lastIndex = subKeys.length - 1;
+      let currentObj = obj;
+      let hasStringValue = false;
+      for (let i = 0; i < lastIndex; i++) {
+        if (subKeys[i] === "__proto__") {
+          throw new Error(`unsafe key: ${subKeys[i]}`);
+        }
+        if (!(subKeys[i] in currentObj)) {
+          currentObj[subKeys[i]] = create();
+        }
+        if (!isObject$3(currentObj[subKeys[i]])) {
+          hasStringValue = true;
+          break;
+        }
+        currentObj = currentObj[subKeys[i]];
+      }
+      if (!hasStringValue) {
+        if (!isMessageAST(currentObj)) {
+          currentObj[subKeys[lastIndex]] = obj[key];
+          delete obj[key];
+        } else {
+          if (!AST_NODE_PROPS_KEYS.includes(subKeys[lastIndex])) {
+            delete obj[key];
+          }
+        }
+      }
+      if (!isMessageAST(currentObj)) {
+        const target = currentObj[subKeys[lastIndex]];
+        if (isObject$3(target)) {
+          handleFlatJson(target);
+        }
+      }
+    }
+  }
+  return obj;
+}
+function getLocaleMessages(locale, options) {
+  const { messages: messages2, __i18n, messageResolver, flatJson } = options;
+  const ret = isPlainObject(messages2) ? messages2 : isArray$1(__i18n) ? create() : { [locale]: create() };
+  if (isArray$1(__i18n)) {
+    __i18n.forEach((custom) => {
+      if ("locale" in custom && "resource" in custom) {
+        const { locale: locale2, resource } = custom;
+        if (locale2) {
+          ret[locale2] = ret[locale2] || create();
+          deepCopy(resource, ret[locale2]);
+        } else {
+          deepCopy(resource, ret);
+        }
+      } else {
+        isString(custom) && deepCopy(JSON.parse(custom), ret);
+      }
+    });
+  }
+  if (messageResolver == null && flatJson) {
+    for (const key in ret) {
+      if (hasOwn(ret, key)) {
+        handleFlatJson(ret[key]);
+      }
+    }
+  }
+  return ret;
+}
+function getComponentOptions(instance) {
+  return instance.type;
+}
+function adjustI18nResources(gl, options, componentOptions) {
+  let messages2 = isObject$3(options.messages) ? options.messages : create();
+  if ("__i18nGlobal" in componentOptions) {
+    messages2 = getLocaleMessages(gl.locale.value, {
+      messages: messages2,
+      __i18n: componentOptions.__i18nGlobal
+    });
+  }
+  const locales = Object.keys(messages2);
+  if (locales.length) {
+    locales.forEach((locale) => {
+      gl.mergeLocaleMessage(locale, messages2[locale]);
+    });
+  }
+  {
+    if (isObject$3(options.datetimeFormats)) {
+      const locales2 = Object.keys(options.datetimeFormats);
+      if (locales2.length) {
+        locales2.forEach((locale) => {
+          gl.mergeDateTimeFormat(locale, options.datetimeFormats[locale]);
+        });
+      }
+    }
+    if (isObject$3(options.numberFormats)) {
+      const locales2 = Object.keys(options.numberFormats);
+      if (locales2.length) {
+        locales2.forEach((locale) => {
+          gl.mergeNumberFormat(locale, options.numberFormats[locale]);
+        });
+      }
+    }
+  }
+}
+function createTextNode(key) {
+  return createVNode(Text, null, key, 0);
+}
+const DEVTOOLS_META = "__INTLIFY_META__";
+const NOOP_RETURN_ARRAY = () => [];
+const NOOP_RETURN_FALSE = () => false;
+let composerID = 0;
+function defineCoreMissingHandler(missing) {
+  return ((ctx, locale, key, type) => {
+    return missing(locale, key, getCurrentInstance() || void 0, type);
+  });
+}
+const getMetaInfo = /* @__NO_SIDE_EFFECTS__ */ () => {
+  const instance = getCurrentInstance();
+  let meta = null;
+  return instance && (meta = getComponentOptions(instance)[DEVTOOLS_META]) ? { [DEVTOOLS_META]: meta } : null;
+};
+function createComposer(options = {}) {
+  const { __root, __injectWithOption } = options;
+  const _isGlobal = __root === void 0;
+  const flatJson = options.flatJson;
+  const _ref = shallowRef;
+  let _inheritLocale = isBoolean(options.inheritLocale) ? options.inheritLocale : true;
+  const _locale = _ref(
+    // prettier-ignore
+    __root && _inheritLocale ? __root.locale.value : isString(options.locale) ? options.locale : DEFAULT_LOCALE
+  );
+  const _fallbackLocale = _ref(
+    // prettier-ignore
+    __root && _inheritLocale ? __root.fallbackLocale.value : isString(options.fallbackLocale) || isArray$1(options.fallbackLocale) || isPlainObject(options.fallbackLocale) || options.fallbackLocale === false ? options.fallbackLocale : _locale.value
+  );
+  const _messages = _ref(getLocaleMessages(_locale.value, options));
+  const _datetimeFormats = _ref(isPlainObject(options.datetimeFormats) ? options.datetimeFormats : { [_locale.value]: {} });
+  const _numberFormats = _ref(isPlainObject(options.numberFormats) ? options.numberFormats : { [_locale.value]: {} });
+  let _missingWarn = __root ? __root.missingWarn : isBoolean(options.missingWarn) || isRegExp(options.missingWarn) ? options.missingWarn : true;
+  let _fallbackWarn = __root ? __root.fallbackWarn : isBoolean(options.fallbackWarn) || isRegExp(options.fallbackWarn) ? options.fallbackWarn : true;
+  let _fallbackRoot = __root ? __root.fallbackRoot : isBoolean(options.fallbackRoot) ? options.fallbackRoot : true;
+  let _fallbackFormat = !!options.fallbackFormat;
+  let _missing = isFunction(options.missing) ? options.missing : null;
+  let _runtimeMissing = isFunction(options.missing) ? defineCoreMissingHandler(options.missing) : null;
+  let _postTranslation = isFunction(options.postTranslation) ? options.postTranslation : null;
+  let _warnHtmlMessage = __root ? __root.warnHtmlMessage : isBoolean(options.warnHtmlMessage) ? options.warnHtmlMessage : true;
+  let _escapeParameter = !!options.escapeParameter;
+  const _modifiers = __root ? __root.modifiers : isPlainObject(options.modifiers) ? options.modifiers : {};
+  let _pluralRules = options.pluralRules || __root && __root.pluralRules;
+  let _context;
+  const getCoreContext = () => {
+    _isGlobal && setFallbackContext(null);
+    const ctxOptions = {
+      version: VERSION,
+      locale: _locale.value,
+      fallbackLocale: _fallbackLocale.value,
+      messages: _messages.value,
+      modifiers: _modifiers,
+      pluralRules: _pluralRules,
+      missing: _runtimeMissing === null ? void 0 : _runtimeMissing,
+      missingWarn: _missingWarn,
+      fallbackWarn: _fallbackWarn,
+      fallbackFormat: _fallbackFormat,
+      unresolving: true,
+      postTranslation: _postTranslation === null ? void 0 : _postTranslation,
+      warnHtmlMessage: _warnHtmlMessage,
+      escapeParameter: _escapeParameter,
+      messageResolver: options.messageResolver,
+      messageCompiler: options.messageCompiler,
+      __meta: { framework: "vue" }
+    };
+    {
+      ctxOptions.datetimeFormats = _datetimeFormats.value;
+      ctxOptions.numberFormats = _numberFormats.value;
+      ctxOptions.__datetimeFormatters = isPlainObject(_context) ? _context.__datetimeFormatters : void 0;
+      ctxOptions.__numberFormatters = isPlainObject(_context) ? _context.__numberFormatters : void 0;
+    }
+    const ctx = createCoreContext(ctxOptions);
+    _isGlobal && setFallbackContext(ctx);
+    return ctx;
+  };
+  _context = getCoreContext();
+  updateFallbackLocale(_context, _locale.value, _fallbackLocale.value);
+  function trackReactivityValues() {
+    return [
+      _locale.value,
+      _fallbackLocale.value,
+      _messages.value,
+      _datetimeFormats.value,
+      _numberFormats.value
+    ];
+  }
+  const locale = computed({
+    get: () => _locale.value,
+    set: (val) => {
+      _locale.value = val;
+      _context.locale = _locale.value;
+    }
+  });
+  const fallbackLocale = computed({
+    get: () => _fallbackLocale.value,
+    set: (val) => {
+      _fallbackLocale.value = val;
+      _context.fallbackLocale = _fallbackLocale.value;
+      updateFallbackLocale(_context, _locale.value, val);
+    }
+  });
+  const messages2 = computed(() => _messages.value);
+  const datetimeFormats = /* @__PURE__ */ computed(() => _datetimeFormats.value);
+  const numberFormats = /* @__PURE__ */ computed(() => _numberFormats.value);
+  function getPostTranslationHandler() {
+    return isFunction(_postTranslation) ? _postTranslation : null;
+  }
+  function setPostTranslationHandler(handler) {
+    _postTranslation = handler;
+    _context.postTranslation = handler;
+  }
+  function getMissingHandler() {
+    return _missing;
+  }
+  function setMissingHandler(handler) {
+    if (handler !== null) {
+      _runtimeMissing = defineCoreMissingHandler(handler);
+    }
+    _missing = handler;
+    _context.missing = _runtimeMissing;
+  }
+  const wrapWithDeps = (fn, argumentParser, warnType, fallbackSuccess, fallbackFail, successCondition) => {
+    trackReactivityValues();
+    let ret;
+    try {
+      if ("production" !== "production" || false) ;
+      if (!_isGlobal) {
+        _context.fallbackContext = __root ? getFallbackContext() : void 0;
+      }
+      ret = fn(_context);
+    } finally {
+      if (!_isGlobal) {
+        _context.fallbackContext = void 0;
+      }
+    }
+    if (warnType !== "translate exists" && // for not `te` (e.g `t`)
+    isNumber$1(ret) && ret === NOT_REOSLVED || warnType === "translate exists" && !ret) {
+      const [key, arg2] = argumentParser();
+      return __root && _fallbackRoot ? fallbackSuccess(__root) : fallbackFail(key);
+    } else if (successCondition(ret)) {
+      return ret;
+    } else {
+      throw createI18nError(I18nErrorCodes.UNEXPECTED_RETURN_TYPE);
+    }
+  };
+  function t(...args) {
+    return wrapWithDeps((context2) => Reflect.apply(translate$1, null, [context2, ...args]), () => parseTranslateArgs(...args), "translate", (root) => Reflect.apply(root.t, root, [...args]), (key) => key, (val) => isString(val));
+  }
+  function rt(...args) {
+    const [arg1, arg2, arg3] = args;
+    if (arg3 && !isObject$3(arg3)) {
+      throw createI18nError(I18nErrorCodes.INVALID_ARGUMENT);
+    }
+    return t(...[arg1, arg2, assign({ resolvedMessage: true }, arg3 || {})]);
+  }
+  function d(...args) {
+    return wrapWithDeps((context2) => Reflect.apply(datetime, null, [context2, ...args]), () => parseDateTimeArgs(...args), "datetime format", (root) => Reflect.apply(root.d, root, [...args]), () => MISSING_RESOLVE_VALUE, (val) => isString(val));
+  }
+  function n(...args) {
+    return wrapWithDeps((context2) => Reflect.apply(number, null, [context2, ...args]), () => parseNumberArgs(...args), "number format", (root) => Reflect.apply(root.n, root, [...args]), () => MISSING_RESOLVE_VALUE, (val) => isString(val));
+  }
+  function normalize(values) {
+    return values.map((val) => isString(val) || isNumber$1(val) || isBoolean(val) ? createTextNode(String(val)) : val);
+  }
+  const interpolate = (val) => val;
+  const processor = {
+    normalize,
+    interpolate,
+    type: "vnode"
+  };
+  function translateVNode(...args) {
+    return wrapWithDeps((context2) => {
+      let ret;
+      const _context2 = context2;
+      try {
+        _context2.processor = processor;
+        ret = Reflect.apply(translate$1, null, [_context2, ...args]);
+      } finally {
+        _context2.processor = null;
+      }
+      return ret;
+    }, () => parseTranslateArgs(...args), "translate", (root) => root[TranslateVNodeSymbol](...args), (key) => [createTextNode(key)], (val) => isArray$1(val));
+  }
+  function numberParts(...args) {
+    return wrapWithDeps((context2) => Reflect.apply(number, null, [context2, ...args]), () => parseNumberArgs(...args), "number format", (root) => root[NumberPartsSymbol](...args), NOOP_RETURN_ARRAY, (val) => isString(val) || isArray$1(val));
+  }
+  function datetimeParts(...args) {
+    return wrapWithDeps((context2) => Reflect.apply(datetime, null, [context2, ...args]), () => parseDateTimeArgs(...args), "datetime format", (root) => root[DatetimePartsSymbol](...args), NOOP_RETURN_ARRAY, (val) => isString(val) || isArray$1(val));
+  }
+  function setPluralRules(rules) {
+    _pluralRules = rules;
+    _context.pluralRules = _pluralRules;
+  }
+  function te(key, locale2) {
+    return wrapWithDeps(() => {
+      if (!key) {
+        return false;
+      }
+      const targetLocale = isString(locale2) ? locale2 : _locale.value;
+      const message = getLocaleMessage(targetLocale);
+      const resolved = _context.messageResolver(message, key);
+      return isMessageAST(resolved) || isMessageFunction(resolved) || isString(resolved);
+    }, () => [key], "translate exists", (root) => {
+      return Reflect.apply(root.te, root, [key, locale2]);
+    }, NOOP_RETURN_FALSE, (val) => isBoolean(val));
+  }
+  function resolveMessages(key) {
+    let messages22 = null;
+    const locales = fallbackWithLocaleChain(_context, _fallbackLocale.value, _locale.value);
+    for (let i = 0; i < locales.length; i++) {
+      const targetLocaleMessages = _messages.value[locales[i]] || {};
+      const messageValue = _context.messageResolver(targetLocaleMessages, key);
+      if (messageValue != null) {
+        messages22 = messageValue;
+        break;
+      }
+    }
+    return messages22;
+  }
+  function tm(key) {
+    const messages22 = resolveMessages(key);
+    return messages22 != null ? messages22 : __root ? __root.tm(key) || {} : {};
+  }
+  function getLocaleMessage(locale2) {
+    return _messages.value[locale2] || {};
+  }
+  function setLocaleMessage(locale2, message) {
+    if (flatJson) {
+      const _message = { [locale2]: message };
+      for (const key in _message) {
+        if (hasOwn(_message, key)) {
+          handleFlatJson(_message[key]);
+        }
+      }
+      message = _message[locale2];
+    }
+    _messages.value[locale2] = message;
+    _context.messages = _messages.value;
+  }
+  function mergeLocaleMessage(locale2, message) {
+    _messages.value[locale2] = _messages.value[locale2] || {};
+    const _message = { [locale2]: message };
+    if (flatJson) {
+      for (const key in _message) {
+        if (hasOwn(_message, key)) {
+          handleFlatJson(_message[key]);
+        }
+      }
+    }
+    message = _message[locale2];
+    deepCopy(message, _messages.value[locale2]);
+    _context.messages = _messages.value;
+  }
+  function getDateTimeFormat(locale2) {
+    return _datetimeFormats.value[locale2] || {};
+  }
+  function setDateTimeFormat(locale2, format2) {
+    _datetimeFormats.value[locale2] = format2;
+    _context.datetimeFormats = _datetimeFormats.value;
+    clearDateTimeFormat(_context, locale2, format2);
+  }
+  function mergeDateTimeFormat(locale2, format2) {
+    _datetimeFormats.value[locale2] = assign(_datetimeFormats.value[locale2] || {}, format2);
+    _context.datetimeFormats = _datetimeFormats.value;
+    clearDateTimeFormat(_context, locale2, format2);
+  }
+  function getNumberFormat(locale2) {
+    return _numberFormats.value[locale2] || {};
+  }
+  function setNumberFormat(locale2, format2) {
+    _numberFormats.value[locale2] = format2;
+    _context.numberFormats = _numberFormats.value;
+    clearNumberFormat(_context, locale2, format2);
+  }
+  function mergeNumberFormat(locale2, format2) {
+    _numberFormats.value[locale2] = assign(_numberFormats.value[locale2] || {}, format2);
+    _context.numberFormats = _numberFormats.value;
+    clearNumberFormat(_context, locale2, format2);
+  }
+  composerID++;
+  const composer = {
+    id: composerID,
+    locale,
+    fallbackLocale,
+    get inheritLocale() {
+      return _inheritLocale;
+    },
+    set inheritLocale(val) {
+      _inheritLocale = val;
+      if (val && __root) {
+        _locale.value = __root.locale.value;
+        _fallbackLocale.value = __root.fallbackLocale.value;
+        updateFallbackLocale(_context, _locale.value, _fallbackLocale.value);
+      }
+    },
+    get availableLocales() {
+      return Object.keys(_messages.value).sort();
+    },
+    messages: messages2,
+    get modifiers() {
+      return _modifiers;
+    },
+    get pluralRules() {
+      return _pluralRules || {};
+    },
+    get isGlobal() {
+      return _isGlobal;
+    },
+    get missingWarn() {
+      return _missingWarn;
+    },
+    set missingWarn(val) {
+      _missingWarn = val;
+      _context.missingWarn = _missingWarn;
+    },
+    get fallbackWarn() {
+      return _fallbackWarn;
+    },
+    set fallbackWarn(val) {
+      _fallbackWarn = val;
+      _context.fallbackWarn = _fallbackWarn;
+    },
+    get fallbackRoot() {
+      return _fallbackRoot;
+    },
+    set fallbackRoot(val) {
+      _fallbackRoot = val;
+    },
+    get fallbackFormat() {
+      return _fallbackFormat;
+    },
+    set fallbackFormat(val) {
+      _fallbackFormat = val;
+      _context.fallbackFormat = _fallbackFormat;
+    },
+    get warnHtmlMessage() {
+      return _warnHtmlMessage;
+    },
+    set warnHtmlMessage(val) {
+      _warnHtmlMessage = val;
+      _context.warnHtmlMessage = val;
+    },
+    get escapeParameter() {
+      return _escapeParameter;
+    },
+    set escapeParameter(val) {
+      _escapeParameter = val;
+      _context.escapeParameter = val;
+    },
+    t,
+    getLocaleMessage,
+    setLocaleMessage,
+    mergeLocaleMessage,
+    getPostTranslationHandler,
+    setPostTranslationHandler,
+    getMissingHandler,
+    setMissingHandler,
+    [SetPluralRulesSymbol]: setPluralRules
+  };
+  {
+    composer.datetimeFormats = datetimeFormats;
+    composer.numberFormats = numberFormats;
+    composer.rt = rt;
+    composer.te = te;
+    composer.tm = tm;
+    composer.d = d;
+    composer.n = n;
+    composer.getDateTimeFormat = getDateTimeFormat;
+    composer.setDateTimeFormat = setDateTimeFormat;
+    composer.mergeDateTimeFormat = mergeDateTimeFormat;
+    composer.getNumberFormat = getNumberFormat;
+    composer.setNumberFormat = setNumberFormat;
+    composer.mergeNumberFormat = mergeNumberFormat;
+    composer[InejctWithOptionSymbol] = __injectWithOption;
+    composer[TranslateVNodeSymbol] = translateVNode;
+    composer[DatetimePartsSymbol] = datetimeParts;
+    composer[NumberPartsSymbol] = numberParts;
+  }
+  return composer;
+}
+const baseFormatProps = {
+  tag: {
+    type: [String, Object]
+  },
+  locale: {
+    type: String
+  },
+  scope: {
+    type: String,
+    // NOTE: avoid https://github.com/microsoft/rushstack/issues/1050
+    validator: (val) => val === "parent" || val === "global",
+    default: "parent"
+    /* ComponentI18nScope */
+  },
+  i18n: {
+    type: Object
+  }
+};
+function getInterpolateArg({ slots }, keys) {
+  if (keys.length === 1 && keys[0] === "default") {
+    const ret = slots.default ? slots.default() : [];
+    return ret.reduce((slot, current) => {
+      return [
+        ...slot,
+        // prettier-ignore
+        ...current.type === Fragment ? current.children : [current]
+      ];
+    }, []);
+  } else {
+    return keys.reduce((arg, key) => {
+      const slot = slots[key];
+      if (slot) {
+        arg[key] = slot();
+      }
+      return arg;
+    }, create());
+  }
+}
+function getFragmentableTag() {
+  return Fragment;
+}
+/* @__PURE__ */ defineComponent({
+  /* eslint-disable */
+  name: "i18n-t",
+  props: assign({
+    keypath: {
+      type: String,
+      required: true
+    },
+    plural: {
+      type: [Number, String],
+      validator: (val) => isNumber$1(val) || !isNaN(val)
+    }
+  }, baseFormatProps),
+  /* eslint-enable */
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  setup(props, context2) {
+    const { slots, attrs } = context2;
+    const i18n = props.i18n || useI18n({
+      useScope: props.scope,
+      __useComponent: true
+    });
+    return () => {
+      const keys = Object.keys(slots).filter((key) => key !== "_");
+      const options = create();
+      if (props.locale) {
+        options.locale = props.locale;
+      }
+      if (props.plural !== void 0) {
+        options.plural = isString(props.plural) ? +props.plural : props.plural;
+      }
+      const arg = getInterpolateArg(context2, keys);
+      const children = i18n[TranslateVNodeSymbol](props.keypath, arg, options);
+      const assignedAttrs = assign(create(), attrs);
+      const tag = isString(props.tag) || isObject$3(props.tag) ? props.tag : getFragmentableTag();
+      return h(tag, assignedAttrs, children);
+    };
+  }
+});
+function isVNode(target) {
+  return isArray$1(target) && !isString(target[0]);
+}
+function renderFormatter(props, context2, slotKeys, partFormatter) {
+  const { slots, attrs } = context2;
+  return () => {
+    const options = { part: true };
+    let overrides = create();
+    if (props.locale) {
+      options.locale = props.locale;
+    }
+    if (isString(props.format)) {
+      options.key = props.format;
+    } else if (isObject$3(props.format)) {
+      if (isString(props.format.key)) {
+        options.key = props.format.key;
+      }
+      overrides = Object.keys(props.format).reduce((options2, prop) => {
+        return slotKeys.includes(prop) ? assign(create(), options2, { [prop]: props.format[prop] }) : options2;
+      }, create());
+    }
+    const parts = partFormatter(...[props.value, options, overrides]);
+    let children = [options.key];
+    if (isArray$1(parts)) {
+      children = parts.map((part, index2) => {
+        const slot = slots[part.type];
+        const node = slot ? slot({ [part.type]: part.value, index: index2, parts }) : [part.value];
+        if (isVNode(node)) {
+          node[0].key = `${part.type}-${index2}`;
+        }
+        return node;
+      });
+    } else if (isString(parts)) {
+      children = [parts];
+    }
+    const assignedAttrs = assign(create(), attrs);
+    const tag = isString(props.tag) || isObject$3(props.tag) ? props.tag : getFragmentableTag();
+    return h(tag, assignedAttrs, children);
+  };
+}
+/* @__PURE__ */ defineComponent({
+  /* eslint-disable */
+  name: "i18n-n",
+  props: assign({
+    value: {
+      type: Number,
+      required: true
+    },
+    format: {
+      type: [String, Object]
+    }
+  }, baseFormatProps),
+  /* eslint-enable */
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  setup(props, context2) {
+    const i18n = props.i18n || useI18n({
+      useScope: props.scope,
+      __useComponent: true
+    });
+    return renderFormatter(props, context2, NUMBER_FORMAT_OPTIONS_KEYS, (...args) => (
+      // eslint-disable-next-line @typescript-eslint/no-explicit-any
+      i18n[NumberPartsSymbol](...args)
+    ));
+  }
+});
+/* @__PURE__ */ defineComponent({
+  /* eslint-disable */
+  name: "i18n-d",
+  props: assign({
+    value: {
+      type: [Number, Date],
+      required: true
+    },
+    format: {
+      type: [String, Object]
+    }
+  }, baseFormatProps),
+  /* eslint-enable */
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  setup(props, context2) {
+    const i18n = props.i18n || useI18n({
+      useScope: props.scope,
+      __useComponent: true
+    });
+    return renderFormatter(props, context2, DATETIME_FORMAT_OPTIONS_KEYS, (...args) => (
+      // eslint-disable-next-line @typescript-eslint/no-explicit-any
+      i18n[DatetimePartsSymbol](...args)
+    ));
+  }
+});
+const I18nInjectionKey = /* @__PURE__ */ makeSymbol("global-vue-i18n");
+function useI18n(options = {}) {
+  const instance = getCurrentInstance();
+  if (instance == null) {
+    throw createI18nError(I18nErrorCodes.MUST_BE_CALL_SETUP_TOP);
+  }
+  if (!instance.isCE && instance.appContext.app != null && !instance.appContext.app.__VUE_I18N_SYMBOL__) {
+    throw createI18nError(I18nErrorCodes.NOT_INSTALLED);
+  }
+  const i18n = getI18nInstance(instance);
+  const gl = getGlobalComposer(i18n);
+  const componentOptions = getComponentOptions(instance);
+  const scope = getScope(options, componentOptions);
+  if (scope === "global") {
+    adjustI18nResources(gl, options, componentOptions);
+    return gl;
+  }
+  if (scope === "parent") {
+    let composer2 = getComposer(i18n, instance, options.__useComponent);
+    if (composer2 == null) {
+      composer2 = gl;
+    }
+    return composer2;
+  }
+  const i18nInternal = i18n;
+  let composer = i18nInternal.__getInstance(instance);
+  if (composer == null) {
+    const composerOptions = assign({}, options);
+    if ("__i18n" in componentOptions) {
+      composerOptions.__i18n = componentOptions.__i18n;
+    }
+    if (gl) {
+      composerOptions.__root = gl;
+    }
+    composer = createComposer(composerOptions);
+    if (i18nInternal.__composerExtend) {
+      composer[DisposeSymbol] = i18nInternal.__composerExtend(composer);
+    }
+    i18nInternal.__setInstance(instance, composer);
+  }
+  return composer;
+}
+function getI18nInstance(instance) {
+  const i18n = inject(!instance.isCE ? instance.appContext.app.__VUE_I18N_SYMBOL__ : I18nInjectionKey);
+  if (!i18n) {
+    throw createI18nError(!instance.isCE ? I18nErrorCodes.UNEXPECTED_ERROR : I18nErrorCodes.NOT_INSTALLED_WITH_PROVIDE);
+  }
+  return i18n;
+}
+function getScope(options, componentOptions) {
+  return isEmptyObject(options) ? "__i18n" in componentOptions ? "local" : "global" : !options.useScope ? "local" : options.useScope;
+}
+function getGlobalComposer(i18n) {
+  return i18n.mode === "composition" ? i18n.global : i18n.global.__composer;
+}
+function getComposer(i18n, target, useComponent = false) {
+  let composer = null;
+  const root = target.root;
+  let current = getParentComponentInstance(target, useComponent);
+  while (current != null) {
+    const i18nInternal = i18n;
+    if (i18n.mode === "composition") {
+      composer = i18nInternal.__getInstance(current);
+    }
+    if (composer != null) {
+      break;
+    }
+    if (root === current) {
+      break;
+    }
+    current = current.parent;
+  }
+  return composer;
+}
+function getParentComponentInstance(target, useComponent = false) {
+  if (target == null) {
+    return null;
+  }
+  return !useComponent ? target.parent : target.vnode.ctx || target.parent;
+}
+registerMessageCompiler(compile);
+registerMessageResolver(resolveValue);
+registerLocaleFallbacker(fallbackWithLocaleChain);
 const useLocalizedProduct = () => {
   const { locale } = useI18n();
   const getLocalizedProduct = (product) => {
@@ -16806,7 +17578,7 @@ const _sfc_main$T = /* @__PURE__ */ defineComponent({
     let __temp, __restore;
     const { settings } = useSettings();
     const effectiveTheme = useEffectiveTheme();
-    const { locale, t } = useI18n();
+    const { locale, t } = useI18n$1();
     const localePath2 = useLocalePath();
     const { getLocalizedProduct } = useLocalizedProduct();
     const brandName = computed(() => resolveSiteBrandName(settings.value, locale.value, effectiveTheme.value, "APay"));
@@ -16824,7 +17596,7 @@ const _sfc_main$T = /* @__PURE__ */ defineComponent({
       {
         key: "homepage-products"
       },
-      "$4dgFQntf6Z"
+      "$IhTiqqARG9"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const products = computed(() => {
@@ -17583,7 +18355,7 @@ const _sfc_main$R = {
 const _sfc_setup$R = _sfc_main$R.setup;
 _sfc_main$R.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../node_modules/@nuxt/ui/dist/runtime/components/Badge.vue");
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../../../../Users/hugh/code/hoxi/apay/node_modules/@nuxt/ui/dist/runtime/components/Badge.vue");
   return _sfc_setup$R ? _sfc_setup$R(props, ctx) : void 0;
 };
 const toastMaxInjectionKey = /* @__PURE__ */ Symbol("nuxt-ui.toast-max");
@@ -17688,7 +18460,7 @@ const _sfc_main$Q = /* @__PURE__ */ defineComponent({
   setup(__props, { emit: __emit }) {
     const props = __props;
     const emit = __emit;
-    const { t, locale } = useI18n();
+    const { t, locale } = useI18n$1();
     const toast = useToast();
     useRouter();
     useLocaleRouter();
@@ -18186,7 +18958,7 @@ const parseBindings = (value) => {
   }
 };
 const useLocaleCurrency = () => {
-  const { locale } = useI18n();
+  const { locale } = useI18n$1();
   const { getSetting } = useSettings();
   const baseCurrency = computed(() => normalizeCurrencyCode(getSetting("currency", "USD"), "USD"));
   const bindings = computed(() => parseBindings(getSetting("locale_currency_bindings", "{}")));
@@ -18238,7 +19010,7 @@ const _sfc_main$P = /* @__PURE__ */ defineComponent({
   __ssrInlineRender: true,
   async setup(__props) {
     let __temp, __restore;
-    const { t, locale } = useI18n();
+    const { t, locale } = useI18n$1();
     useToast();
     const { localePath: localePath2 } = useLocaleRouter();
     const { formatDateTime } = useFormatTime();
@@ -18275,7 +19047,7 @@ const _sfc_main$P = /* @__PURE__ */ defineComponent({
         lazy: true,
         query: { orderId }
       },
-      "$Ew-Rd7HrTp"
+      "$kfsVX6LO8p"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const pending = computed(() => status.value === "pending");
@@ -18960,7 +19732,7 @@ const useJsonLd = (key, nodes, localeAvailability) => {
 };
 const useProductJsonLd = (key, product) => {
   const route = useRoute();
-  const { locale } = useI18n();
+  const { locale } = useI18n$1();
   const { productQuote } = useProductPricing();
   const { settings } = useSettings();
   const effectiveTheme = useEffectiveTheme();
@@ -19065,7 +19837,7 @@ const useProductJsonLd = (key, product) => {
 };
 const useFaqPageJsonLd = (key, items) => {
   const route = useRoute();
-  const { locale } = useI18n();
+  const { locale } = useI18n$1();
   useJsonLd(key, computed(() => {
     const rawItems = toValue(items);
     if (!Array.isArray(rawItems) || !rawItems.length) return null;
@@ -19097,7 +19869,7 @@ const _sfc_main$O = /* @__PURE__ */ defineComponent({
   __ssrInlineRender: true,
   async setup(__props) {
     let __temp, __restore;
-    const { t } = useI18n();
+    const { t } = useI18n$1();
     const localePath2 = useLocalePath();
     const { open: openSupport } = useSupportChat();
     useHead(() => ({
@@ -19118,7 +19890,7 @@ const _sfc_main$O = /* @__PURE__ */ defineComponent({
       {
         query: { limit: 100 }
       },
-      "$aX-Js4G2c7"
+      "$RIJwuN4VEe"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const plans = computed(() => {
@@ -19776,7 +20548,7 @@ const _sfc_main$N = {
 const _sfc_setup$N = _sfc_main$N.setup;
 _sfc_main$N.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../node_modules/@nuxt/ui/dist/runtime/components/Carousel.vue");
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../../../../Users/hugh/code/hoxi/apay/node_modules/@nuxt/ui/dist/runtime/components/Carousel.vue");
   return _sfc_setup$N ? _sfc_setup$N(props, ctx) : void 0;
 };
 function useLike(options) {
@@ -19876,7 +20648,7 @@ const _sfc_main$M = /* @__PURE__ */ defineComponent({
     const props = __props;
     const emit = __emit;
     const toast = useToast();
-    const { t } = useI18n();
+    const { t } = useI18n$1();
     const isAnimating = ref(false);
     const { count: count2, hasLiked, loading } = useLike({
       targetType: () => props.targetType,
@@ -20771,7 +21543,7 @@ const _sfc_main$L = {
 const _sfc_setup$L = _sfc_main$L.setup;
 _sfc_main$L.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../node_modules/@nuxt/ui/dist/runtime/components/Modal.vue");
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../../../../Users/hugh/code/hoxi/apay/node_modules/@nuxt/ui/dist/runtime/components/Modal.vue");
   return _sfc_setup$L ? _sfc_setup$L(props, ctx) : void 0;
 };
 const useAuthRedirect = () => {
@@ -20798,7 +21570,7 @@ const useCheckout = () => {
   const { getSetting } = useSettings();
   const { loggedIn } = useCustomerAuth();
   const { localePath: localePath2 } = useLocaleRouter();
-  const { locale, t } = useI18n();
+  const { locale, t } = useI18n$1();
   const isCreatingOrder = ref(false);
   const isOrderModalOpen = ref(false);
   const orderId = ref(null);
@@ -21092,7 +21864,7 @@ const _sfc_main$J = /* @__PURE__ */ defineComponent({
   },
   setup(__props) {
     const props = __props;
-    const { t } = useI18n();
+    const { t } = useI18n$1();
     const route = useRoute();
     useNuxtApp();
     const event = useRequestEvent();
@@ -21202,7 +21974,7 @@ const _sfc_main$I = /* @__PURE__ */ defineComponent({
   },
   setup(__props) {
     const props = __props;
-    const { t } = useI18n();
+    const { t } = useI18n$1();
     const retry = async () => {
       if (props.retry) await props.retry();
     };
@@ -21326,7 +22098,7 @@ const _sfc_main$H = /* @__PURE__ */ defineComponent({
   __ssrInlineRender: true,
   async setup(__props) {
     let __temp, __restore;
-    const { locale, t } = useI18n();
+    const { locale, t } = useI18n$1();
     const localePath2 = useLocalePath();
     const route = useRoute$1();
     const slugParam = route.params.slug;
@@ -21349,7 +22121,7 @@ const _sfc_main$H = /* @__PURE__ */ defineComponent({
           return data;
         }
       },
-      "$9o_oWQ69Tr"
+      "$kWlTdqDKML"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const { pending, requestFailed } = usePageResourceState(productData, status, error);
@@ -21691,7 +22463,7 @@ const __vite_glob_0_6 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.def
 }, Symbol.toStringTag, { value: "Module" }));
 const text = (value) => String(value ?? "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
 const useCollectionPageJsonLd = (key, options) => {
-  const { locale } = useI18n();
+  const { locale } = useI18n$1();
   const localePath2 = useLocalePath();
   useJsonLd(key, computed(() => {
     const rawPath = text(toValue(options.path));
@@ -21739,7 +22511,7 @@ const _sfc_main$G = /* @__PURE__ */ defineComponent({
   __ssrInlineRender: true,
   async setup(__props) {
     let __temp, __restore;
-    const { t } = useI18n();
+    const { t } = useI18n$1();
     const localePath2 = useLocalePath();
     const seoTitle = computed(() => `${t("site.products.title")} ${t("site.products.titleHighlight")}`.trim());
     const seoDescription = computed(() => t("site.products.titleTips"));
@@ -21755,7 +22527,7 @@ const _sfc_main$G = /* @__PURE__ */ defineComponent({
     const { getLocalizedProduct } = useLocalizedProduct();
     const { data: productsData, status } = ([__temp, __restore] = withAsyncContext(() => useFetch(
       "/api/products",
-      "$YBDH_o94tM"
+      "$hM6awvUa8i"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const pending = computed(() => status.value === "pending");
@@ -22133,7 +22905,7 @@ const _sfc_main$F = {
 const _sfc_setup$F = _sfc_main$F.setup;
 _sfc_main$F.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../node_modules/@nuxt/ui/dist/runtime/components/FormField.vue");
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../../../../Users/hugh/code/hoxi/apay/node_modules/@nuxt/ui/dist/runtime/components/FormField.vue");
   return _sfc_setup$F ? _sfc_setup$F(props, ctx) : void 0;
 };
 const theme$d = {
@@ -22675,7 +23447,7 @@ const _sfc_main$E = /* @__PURE__ */ Object.assign({ inheritAttrs: false }, {
 const _sfc_setup$E = _sfc_main$E.setup;
 _sfc_main$E.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../node_modules/@nuxt/ui/dist/runtime/components/Textarea.vue");
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../../../../Users/hugh/code/hoxi/apay/node_modules/@nuxt/ui/dist/runtime/components/Textarea.vue");
   return _sfc_setup$E ? _sfc_setup$E(props, ctx) : void 0;
 };
 const theme$c = {
@@ -23192,7 +23964,7 @@ const _sfc_main$D = /* @__PURE__ */ Object.assign({ inheritAttrs: false }, {
 const _sfc_setup$D = _sfc_main$D.setup;
 _sfc_main$D.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../node_modules/@nuxt/ui/dist/runtime/components/Input.vue");
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../../../../Users/hugh/code/hoxi/apay/node_modules/@nuxt/ui/dist/runtime/components/Input.vue");
   return _sfc_setup$D ? _sfc_setup$D(props, ctx) : void 0;
 };
 const isOpen = ref(false);
@@ -23301,7 +24073,7 @@ const _sfc_main$C = /* @__PURE__ */ defineComponent({
   __name: "AccountDeletionPanel",
   __ssrInlineRender: true,
   setup(__props) {
-    const { locale } = useI18n();
+    const { locale } = useI18n$1();
     const toast = useToast();
     const { confirm } = useConfirm();
     const { formatDateTime } = useFormatTime();
@@ -23879,7 +24651,7 @@ const _sfc_main$B = /* @__PURE__ */ defineComponent({
   __name: "index",
   __ssrInlineRender: true,
   async setup(__props) {
-    const { t, locale } = useI18n();
+    const { t, locale } = useI18n$1();
     const localePath2 = useLocalePath();
     useRouter();
     const toast = useToast();
@@ -24148,7 +24920,7 @@ const _sfc_main$A = /* @__PURE__ */ defineComponent({
   async setup(__props) {
     let __temp, __restore;
     const route = useRoute();
-    const { locale } = useI18n();
+    const { locale } = useI18n$1();
     const toast = useToast();
     const { settings } = useSettings();
     const effectiveTheme = useEffectiveTheme();
@@ -24177,7 +24949,7 @@ const _sfc_main$A = /* @__PURE__ */ defineComponent({
       {
         query: inspectQuery
       },
-      "$pPXMBKFvwq"
+      "$x0FItijPuF"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const errorMessage = computed(() => {
@@ -24875,7 +25647,7 @@ const _sfc_main$z = {
 const _sfc_setup$z = _sfc_main$z.setup;
 _sfc_main$z.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../node_modules/@nuxt/ui/dist/runtime/components/Alert.vue");
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../../../../Users/hugh/code/hoxi/apay/node_modules/@nuxt/ui/dist/runtime/components/Alert.vue");
   return _sfc_setup$z ? _sfc_setup$z(props, ctx) : void 0;
 };
 const en = {
@@ -25063,7 +25835,7 @@ const ru = {
   unknownToast: "Результат шлюза неизвестен — возврат НЕ подтверждён"
 };
 function useRefundLabels() {
-  const { locale } = useI18n();
+  const { locale } = useI18n$1();
   return computed(() => locale.value === "zh-HK" ? hk : locale.value.startsWith("zh") ? zh : locale.value.startsWith("ru") ? ru : en);
 }
 const _sfc_main$y = /* @__PURE__ */ defineComponent({
@@ -25092,7 +25864,7 @@ const _sfc_main$y = /* @__PURE__ */ defineComponent({
     const url = computed(() => `/api/${props.admin ? "admin" : "users"}/orders/${encodeURIComponent(props.orderId)}/refund`);
     const { data, error, status, refresh } = ([__temp, __restore] = withAsyncContext(() => useFetch(
       url,
-      "$4oRhP53neQ"
+      "$nQp0BETumQ"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const refund = computed(() => data.value?.data ?? null);
@@ -25427,7 +26199,7 @@ const _sfc_main$x = /* @__PURE__ */ defineComponent({
   __ssrInlineRender: true,
   async setup(__props) {
     let __temp, __restore;
-    const { t, locale } = useI18n();
+    const { t, locale } = useI18n$1();
     const { formatDateTime } = useFormatTime();
     const { formatCurrencyAmount } = useCurrencyFormat();
     const { localePath: localePath2 } = useLocaleRouter();
@@ -25457,7 +26229,7 @@ const _sfc_main$x = /* @__PURE__ */ defineComponent({
           }
         }
       },
-      "$adhb_KOdy4"
+      "$_SfdvcCu08"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const pending = computed(() => status.value === "pending");
@@ -26380,7 +27152,7 @@ const _sfc_main$w = {
 const _sfc_setup$w = _sfc_main$w.setup;
 _sfc_main$w.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../node_modules/@nuxt/ui/dist/runtime/components/Pagination.vue");
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../../../../Users/hugh/code/hoxi/apay/node_modules/@nuxt/ui/dist/runtime/components/Pagination.vue");
   return _sfc_setup$w ? _sfc_setup$w(props, ctx) : void 0;
 };
 function usePagination(defaultPageSize = 15) {
@@ -26427,7 +27199,7 @@ const _sfc_main$v = /* @__PURE__ */ defineComponent({
   async setup(__props) {
     let __temp, __restore;
     const refundLabels = useRefundLabels();
-    const { locale } = useI18n();
+    const { locale } = useI18n$1();
     const { settings } = useSettings();
     const effectiveTheme = useEffectiveTheme();
     const { formatDate } = useFormatTime();
@@ -26459,7 +27231,7 @@ const _sfc_main$v = /* @__PURE__ */ defineComponent({
           }
         }
       },
-      "$x-p2w6sV05"
+      "$uEp5X6_Agk"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const orders = computed(() => ordersData.value?.data || []);
@@ -28270,7 +29042,7 @@ const _sfc_main$u = /* @__PURE__ */ Object.assign({ inheritAttrs: false }, {
 const _sfc_setup$u = _sfc_main$u.setup;
 _sfc_main$u.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../node_modules/@nuxt/ui/dist/runtime/components/Select.vue");
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../../../../Users/hugh/code/hoxi/apay/node_modules/@nuxt/ui/dist/runtime/components/Select.vue");
   return _sfc_setup$u ? _sfc_setup$u(props, ctx) : void 0;
 };
 const _sfc_main$t = /* @__PURE__ */ defineComponent({
@@ -28281,7 +29053,7 @@ const _sfc_main$t = /* @__PURE__ */ defineComponent({
     const { settings } = useSettings();
     const effectiveTheme = useEffectiveTheme();
     const { formatDate } = useFormatTime();
-    const { locale } = useI18n();
+    const { locale } = useI18n$1();
     const localePath2 = useLocalePath();
     const toast = useToast();
     const { confirm } = useConfirm();
@@ -28353,7 +29125,7 @@ const _sfc_main$t = /* @__PURE__ */ defineComponent({
           }
         }
       },
-      "$AuQQrL_UyF"
+      "$SETdnLQusS"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const tokens = computed(() => tokensData.value?.data || []);
@@ -29449,7 +30221,7 @@ const corePageModules = Object.fromEntries(Object.entries(/* @__PURE__ */ Object
   "/core/pages/user/tokens/index.vue": __vite_glob_0_12
 })).map(([file, module]) => [file.replace("/", "../"), module]));
 const themePageModules = {
-  ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({ "/themes/hoxi/pages/about.vue": () => import('./about-B5KR6t0-.mjs'), "/themes/hoxi/pages/account/delete.vue": () => import('./delete-DDuqOp65.mjs'), "/themes/hoxi/pages/auth/authorize-desktop/done.vue": () => import('./done-B20M1XAu.mjs'), "/themes/hoxi/pages/auth/authorize-desktop/index.vue": () => import('./index-B0VarDQj.mjs'), "/themes/hoxi/pages/auth/login.vue": () => import('./login-CAg169Fe.mjs'), "/themes/hoxi/pages/auth/mobile-bridge.vue": () => import('./mobile-bridge-nKYH1-E3.mjs'), "/themes/hoxi/pages/auth/register.vue": () => import('./register-GqRFUY0J.mjs'), "/themes/hoxi/pages/blog/[slug].vue": () => import('./_slug_-BaSKGe_B.mjs'), "/themes/hoxi/pages/blog/category/[slug].vue": () => import('./_slug_-DVEzKRcs.mjs'), "/themes/hoxi/pages/blog/index.vue": () => import('./index-D6J_4aKl.mjs'), "/themes/hoxi/pages/coding-plans/[slug].vue": () => import('./_slug_-ZmNF9AZD.mjs'), "/themes/hoxi/pages/coding-plans/index.vue": () => import('./index-DxoyBr4v.mjs'), "/themes/hoxi/pages/compare.vue": () => import('./compare-B0PiO7T6.mjs'), "/themes/hoxi/pages/download.vue": () => import('./download-CLUXeFwg.mjs'), "/themes/hoxi/pages/gateways/[slug].vue": () => import('./_slug_-BFqA1j2e.mjs'), "/themes/hoxi/pages/gateways/index.vue": () => import('./index-ChAtwHnf.mjs'), "/themes/hoxi/pages/index.vue": () => import('./index-C8iYYNqd.mjs'), "/themes/hoxi/pages/models/[slug].vue": () => import('./_slug_-D-m0DHMC.mjs'), "/themes/hoxi/pages/models/index.vue": () => import('./index-DFUpJaEM.mjs'), "/themes/hoxi/pages/one-person-company.vue": () => import('./one-person-company-CNMqzhbN.mjs'), "/themes/hoxi/pages/privacy.vue": () => import('./privacy-wkzM_QKf.mjs'), "/themes/hoxi/pages/projects/[slug].vue": () => import('./_slug_-MtumbJdl.mjs'), "/themes/hoxi/pages/projects/index.vue": () => import('./index-DIn51psW.mjs'), "/themes/hoxi/pages/readiness/[hash].vue": () => import('./_hash_-DfYYVJYp.mjs'), "/themes/hoxi/pages/readiness/index.vue": () => import('./index-Cdqdp7Pl.mjs'), "/themes/hoxi/pages/refactoring-the-self.vue": () => import('./refactoring-the-self-BxgTTW9e.mjs'), "/themes/hoxi/pages/savings.vue": () => import('./savings-vwJkq32S.mjs'), "/themes/hoxi/pages/site-builder/index.vue": () => import('./index-Cto8t5Ew.mjs'), "/themes/hoxi/pages/site-builder/preview/[id].vue": () => import('./_id_-CYnTVpP9.mjs'), "/themes/hoxi/pages/skills.vue": () => import('./skills-CK9V84I5.mjs'), "/themes/hoxi/pages/terms.vue": () => import('./terms-DvlAcla4.mjs'), "/themes/hoxi/pages/tools.vue": () => import('./tools-DSjgcVP3.mjs'), "/themes/hoxi/pages/user/account.vue": () => import('./account-BD-PWJpX.mjs'), "/themes/hoxi/pages/user/billing.vue": () => import('./billing-CRxjv-31.mjs'), "/themes/hoxi/pages/user/dashboard.vue": () => import('./dashboard-DRx4OTd0.mjs'), "/themes/hoxi/pages/user/index.vue": () => import('./index-BwEoROGy.mjs'), "/themes/hoxi/pages/user/keys.vue": () => import('./keys-Cc5S8wS2.mjs'), "/themes/hoxi/pages/user/layout.vue": () => import('./layout-CxOmv8Xi.mjs'), "/themes/hoxi/pages/user/models.vue": () => import('./models-wnohsICR.mjs'), "/themes/hoxi/pages/user/rewards.vue": () => import('./rewards-6SB-NkeO.mjs'), "/themes/hoxi/pages/user/tickets.vue": () => import('./tickets-CT6858vR.mjs') })).map(([file, module]) => [file.replace("/", "../"), module]))
+  ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({ "/themes/hoxi/pages/about.vue": () => import('./about-CkQ2uJ5Q.mjs'), "/themes/hoxi/pages/account/delete.vue": () => import('./delete-BnAd_Qi1.mjs'), "/themes/hoxi/pages/auth/authorize-desktop/done.vue": () => import('./done-Cbmy4Jc9.mjs'), "/themes/hoxi/pages/auth/authorize-desktop/index.vue": () => import('./index-C2Ggh33L.mjs'), "/themes/hoxi/pages/auth/login.vue": () => import('./login-BnmGKyTc.mjs'), "/themes/hoxi/pages/auth/mobile-bridge.vue": () => import('./mobile-bridge-Deg7O8Sz.mjs'), "/themes/hoxi/pages/auth/register.vue": () => import('./register-BD8QRo39.mjs'), "/themes/hoxi/pages/blog/[slug].vue": () => import('./_slug_-B0vmVGKE.mjs'), "/themes/hoxi/pages/blog/category/[slug].vue": () => import('./_slug_-Ciq8Obhj.mjs'), "/themes/hoxi/pages/blog/index.vue": () => import('./index-DbQCxTbr.mjs'), "/themes/hoxi/pages/coding-plans/[slug].vue": () => import('./_slug_-CVoc0OO6.mjs'), "/themes/hoxi/pages/coding-plans/index.vue": () => import('./index-B-ObVtms.mjs'), "/themes/hoxi/pages/compare.vue": () => import('./compare-CH-0I4kO.mjs'), "/themes/hoxi/pages/download.vue": () => import('./download-B0rWrV9K.mjs'), "/themes/hoxi/pages/gateways/[slug].vue": () => import('./_slug_-CRN1m2Br.mjs'), "/themes/hoxi/pages/gateways/index.vue": () => import('./index-CFNDOBnI.mjs'), "/themes/hoxi/pages/index.vue": () => import('./index-B3xM03q1.mjs'), "/themes/hoxi/pages/models/[slug].vue": () => import('./_slug_-D2CNWYzn.mjs'), "/themes/hoxi/pages/models/index.vue": () => import('./index-Dx3ImVqe.mjs'), "/themes/hoxi/pages/one-person-company.vue": () => import('./one-person-company-DvE8NImi.mjs'), "/themes/hoxi/pages/privacy.vue": () => import('./privacy-hHgphbvi.mjs'), "/themes/hoxi/pages/projects/[slug].vue": () => import('./_slug_-BRSyeAVC.mjs'), "/themes/hoxi/pages/projects/index.vue": () => import('./index-oAFjqmbK.mjs'), "/themes/hoxi/pages/readiness/[hash].vue": () => import('./_hash_-C9gSEj1G.mjs'), "/themes/hoxi/pages/readiness/index.vue": () => import('./index-CWV3x-8w.mjs'), "/themes/hoxi/pages/refactoring-the-self.vue": () => import('./refactoring-the-self-B1F0CsAd.mjs'), "/themes/hoxi/pages/savings.vue": () => import('./savings-PvxjHb8w.mjs'), "/themes/hoxi/pages/site-builder/index.vue": () => import('./index-CVwJpLW5.mjs'), "/themes/hoxi/pages/site-builder/preview/[id].vue": () => import('./_id_-BOmBFvyd.mjs'), "/themes/hoxi/pages/skills.vue": () => import('./skills-CuCGgYCY.mjs'), "/themes/hoxi/pages/terms.vue": () => import('./terms-CWin-45N.mjs'), "/themes/hoxi/pages/tools.vue": () => import('./tools-BvYp9bjS.mjs'), "/themes/hoxi/pages/user/account.vue": () => import('./account-BS-zcFLE.mjs'), "/themes/hoxi/pages/user/billing.vue": () => import('./billing-COyCXCkA.mjs'), "/themes/hoxi/pages/user/dashboard.vue": () => import('./dashboard-CbD2SDwd.mjs'), "/themes/hoxi/pages/user/index.vue": () => import('./index-icTX7uwC.mjs'), "/themes/hoxi/pages/user/keys.vue": () => import('./keys-BHfkaAbG.mjs'), "/themes/hoxi/pages/user/layout.vue": () => import('./layout-DR51c9Vv.mjs'), "/themes/hoxi/pages/user/models.vue": () => import('./models-C9cJ6XUS.mjs'), "/themes/hoxi/pages/user/rewards.vue": () => import('./rewards-CLG7J7_Z.mjs'), "/themes/hoxi/pages/user/tickets.vue": () => import('./tickets-BmcAZsZV.mjs') })).map(([file, module]) => [file.replace("/", "../"), module]))
 };
 const themeAdminManifestModules = {
   ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({
@@ -29457,7 +30229,7 @@ const themeAdminManifestModules = {
   })).map(([file, module]) => [file.replace("/", "../"), module]))
 };
 const themeAdminPageModules = {
-  ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({ "/themes/hoxi/admin/pages/cheap.vue": () => import('./cheap-C6CDUO6u.mjs'), "/themes/hoxi/admin/pages/clients.vue": () => import('./clients-CYDiBzEf.mjs'), "/themes/hoxi/admin/pages/coding-plans.vue": () => import('./coding-plans-D9kwYFue.mjs'), "/themes/hoxi/admin/pages/free-tiers.vue": () => import('./free-tiers-DV-eSwrI.mjs'), "/themes/hoxi/admin/pages/models.vue": () => import('./models-CcjyBllf.mjs'), "/themes/hoxi/admin/pages/projects.vue": () => import('./projects-BOnWsH54.mjs'), "/themes/hoxi/admin/pages/rewards.vue": () => import('./rewards-DRl0WPAF.mjs'), "/themes/hoxi/admin/pages/skills.vue": () => import('./skills-DHmtETnh.mjs'), "/themes/hoxi/admin/pages/tools.vue": () => import('./tools-xUMWdxzo.mjs'), "/themes/hoxi/admin/pages/work-apps.vue": () => import('./work-apps-DiaMlt1i.mjs'), "/themes/hoxi/admin/pages/work-relay.vue": () => import('./work-relay-oZU5WvqH.mjs') })).map(([file, module]) => [file.replace("/", "../"), module]))
+  ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({ "/themes/hoxi/admin/pages/cheap.vue": () => import('./cheap-De_dc2Oz.mjs'), "/themes/hoxi/admin/pages/clients.vue": () => import('./clients-Ckh_Y38W.mjs'), "/themes/hoxi/admin/pages/coding-plans.vue": () => import('./coding-plans-T--rbwF2.mjs'), "/themes/hoxi/admin/pages/free-tiers.vue": () => import('./free-tiers-BKLmBtj_.mjs'), "/themes/hoxi/admin/pages/models.vue": () => import('./models-J9vKGRK9.mjs'), "/themes/hoxi/admin/pages/projects.vue": () => import('./projects-BjJg18NR.mjs'), "/themes/hoxi/admin/pages/rewards.vue": () => import('./rewards-B8FsDPKc.mjs'), "/themes/hoxi/admin/pages/skills.vue": () => import('./skills-ftEZeBBq.mjs'), "/themes/hoxi/admin/pages/tools.vue": () => import('./tools-ByM6d28W.mjs'), "/themes/hoxi/admin/pages/work-apps.vue": () => import('./work-apps-C3Hyvm9l.mjs'), "/themes/hoxi/admin/pages/work-relay.vue": () => import('./work-relay-ChMC8zuk.mjs') })).map(([file, module]) => [file.replace("/", "../"), module]))
 };
 const themeAdminLocaleEnModules = {
   ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({
@@ -29470,7 +30242,7 @@ const themeAdminLocaleZhModules = {
   })).map(([file, module]) => [file.replace("/", "../"), module]))
 };
 const themeLayoutLoaders = {
-  "hoxi": () => import('./default-Vue5Z3G7.mjs')
+  "hoxi": () => import('./default-DBVtc78a.mjs')
 };
 const pageLayoutMeta = { "../core/pages/payment/[order_id].vue": { "layout": false }, "../core/pages/user/mcp-authorize/index.vue": { "directoryLayout": false } };
 const schemaVersion$2 = 1;
@@ -30466,7 +31238,7 @@ const _sfc_main$s = /* @__PURE__ */ Object.assign({ inheritAttrs: false }, {
 const _sfc_setup$s = _sfc_main$s.setup;
 _sfc_main$s.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../node_modules/@nuxt/ui/dist/runtime/components/Table.vue");
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../../../../Users/hugh/code/hoxi/apay/node_modules/@nuxt/ui/dist/runtime/components/Table.vue");
   return _sfc_setup$s ? _sfc_setup$s(props, ctx) : void 0;
 };
 const _sfc_main$r = /* @__PURE__ */ defineComponent({
@@ -30474,7 +31246,7 @@ const _sfc_main$r = /* @__PURE__ */ defineComponent({
   __ssrInlineRender: true,
   async setup(__props) {
     let __temp, __restore;
-    const RichEditor = defineAsyncComponent(() => import('./RichEditor-BPOWNPqo.mjs'));
+    const RichEditor = defineAsyncComponent(() => import('./RichEditor-DUJqnw8e.mjs'));
     const copyItem = (item) => ({
       id: item?.id || "",
       name: item?.name || "",
@@ -30490,7 +31262,7 @@ const _sfc_main$r = /* @__PURE__ */ defineComponent({
       settings: { siteURL: item?.settings.siteURL || "", adminURL: item?.settings.adminURL || "", gateway: item?.settings.gateway || "" },
       seo: { title: item?.seo.title || "", keywords: item?.seo.keywords || "", description: item?.seo.description || "" }
     });
-    const { locale } = useI18n();
+    const { locale } = useI18n$1();
     const toast = useToast();
     const isZh = computed(() => locale.value.startsWith("zh"));
     const dictionary = {
@@ -30707,7 +31479,7 @@ const _sfc_main$r = /* @__PURE__ */ defineComponent({
         query: { page, pageSize: pageSize2, keyword, status },
         watch: [page]
       },
-      "$ojh5-4eTVU"
+      "$7PjbUsdlq5"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const rows = computed(() => data.value?.data || []);
@@ -32948,7 +33720,7 @@ const _sfc_main$q = {
 const _sfc_setup$q = _sfc_main$q.setup;
 _sfc_main$q.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../node_modules/@nuxt/ui/dist/runtime/components/Card.vue");
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../../../../Users/hugh/code/hoxi/apay/node_modules/@nuxt/ui/dist/runtime/components/Card.vue");
   return _sfc_setup$q ? _sfc_setup$q(props, ctx) : void 0;
 };
 const _sfc_main$p = /* @__PURE__ */ defineComponent({
@@ -32956,7 +33728,7 @@ const _sfc_main$p = /* @__PURE__ */ defineComponent({
   __ssrInlineRender: true,
   async setup(__props) {
     let __temp, __restore;
-    const { t, locale } = useI18n();
+    const { t, locale } = useI18n$1();
     const isZh = computed(() => locale.value.startsWith("zh"));
     const windowDays = ref(30);
     const errorMsg = ref("");
@@ -32972,7 +33744,7 @@ const _sfc_main$p = /* @__PURE__ */ defineComponent({
           errorMsg.value = "";
         }
       },
-      "$YybSFpNyT3"
+      "$8Xxu-0tIiZ"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const apps = computed(() => telemetry.value?.apps || []);
@@ -33269,7 +34041,7 @@ const _sfc_main$o = {
 const _sfc_setup$o = _sfc_main$o.setup;
 _sfc_main$o.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../node_modules/@nuxt/ui/dist/runtime/components/Skeleton.vue");
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../../../../Users/hugh/code/hoxi/apay/node_modules/@nuxt/ui/dist/runtime/components/Skeleton.vue");
   return _sfc_setup$o ? _sfc_setup$o(props, ctx) : void 0;
 };
 const theme$5 = {
@@ -33515,7 +34287,7 @@ const _sfc_main$n = {
 const _sfc_setup$n = _sfc_main$n.setup;
 _sfc_main$n.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../node_modules/@nuxt/ui/dist/runtime/components/Empty.vue");
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../../../../Users/hugh/code/hoxi/apay/node_modules/@nuxt/ui/dist/runtime/components/Empty.vue");
   return _sfc_setup$n ? _sfc_setup$n(props, ctx) : void 0;
 };
 const theme$4 = {
@@ -33977,7 +34749,7 @@ const _sfc_main$m = /* @__PURE__ */ Object.assign({ inheritAttrs: false }, {
 const _sfc_setup$m = _sfc_main$m.setup;
 _sfc_main$m.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../node_modules/@nuxt/ui/dist/runtime/components/Checkbox.vue");
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../../../../Users/hugh/code/hoxi/apay/node_modules/@nuxt/ui/dist/runtime/components/Checkbox.vue");
   return _sfc_setup$m ? _sfc_setup$m(props, ctx) : void 0;
 };
 const messages = {
@@ -34103,7 +34875,7 @@ const _sfc_main$l = /* @__PURE__ */ defineComponent({
   },
   async setup(__props) {
     let __temp, __restore;
-    const { locale } = useI18n();
+    const { locale } = useI18n$1();
     const text2 = computed(() => locale.value.startsWith("zh") ? messages.zh : messages.en);
     const { hasPerm, loadAdmin } = useAdminPermissions();
     [__temp, __restore] = withAsyncContext(() => loadAdmin()), await __temp, __restore();
@@ -34143,7 +34915,7 @@ const _sfc_main$k = /* @__PURE__ */ defineComponent({
   async setup(__props) {
     let __temp, __restore;
     const props = __props;
-    const { locale } = useI18n();
+    const { locale } = useI18n$1();
     const text2 = computed(() => locale.value.startsWith("zh") ? messages.zh : messages.en);
     const title2 = computed(() => text2.value[props.kind]);
     const { hasPerm, loadAdmin } = useAdminPermissions();
@@ -34151,7 +34923,7 @@ const _sfc_main$k = /* @__PURE__ */ defineComponent({
     const canEdit = computed(() => hasPerm(`plugin:shopark:${props.kind}:edit`));
     const { data: response, pending, error, refresh } = ([__temp, __restore] = withAsyncContext(() => useFetch(
       `/api/admin/plugins/shopark/${props.kind}/list`,
-      "$WDxUA-yKV2"
+      "$faEhpmcZoY"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const keyword = ref("");
@@ -35152,7 +35924,7 @@ const _sfc_main$i = /* @__PURE__ */ defineComponent({
   __ssrInlineRender: true,
   async setup(__props) {
     let __temp, __restore;
-    const { locale } = useI18n();
+    const { locale } = useI18n$1();
     const toast = useToast();
     const isZh = computed(() => String(locale.value || "").startsWith("zh"));
     const text2 = computed(() => isZh.value ? {
@@ -35209,13 +35981,13 @@ const _sfc_main$i = /* @__PURE__ */ defineComponent({
     const settingUpScheduler = ref(false);
     const { data: connectionRes, pending, error, refresh } = ([__temp, __restore] = withAsyncContext(() => useFetch(
       "/api/admin/plugins/shopark/connection/status",
-      "$qVtDTTj1j6"
+      "$URenyJMLfh"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const connection = computed(() => connectionRes.value?.data);
     const { data: readinessRes, pending: readinessPending, error: readinessError, refresh: refreshReadiness } = ([__temp, __restore] = withAsyncContext(() => useFetch(
       "/api/admin/plugins/shopark/readiness/status",
-      "$kVfV9mTrQH"
+      "$tGY5bEKBWk"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const readiness = computed(() => readinessRes.value?.data);
@@ -35466,7 +36238,7 @@ const _sfc_main$h = /* @__PURE__ */ defineComponent({
   __name: "leads",
   __ssrInlineRender: true,
   setup(__props) {
-    const { locale } = useI18n();
+    const { locale } = useI18n$1();
     const toast = useToast();
     const isZh = computed(() => locale.value.startsWith("zh"));
     const copy = computed(() => isZh.value ? {
@@ -37833,7 +38605,7 @@ const _sfc_main$g = {
 const _sfc_setup$g = _sfc_main$g.setup;
 _sfc_main$g.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../node_modules/@nuxt/ui/dist/runtime/components/Slideover.vue");
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../../../../Users/hugh/code/hoxi/apay/node_modules/@nuxt/ui/dist/runtime/components/Slideover.vue");
   return _sfc_setup$g ? _sfc_setup$g(props, ctx) : void 0;
 };
 const pageLimit = 20;
@@ -37842,7 +38614,7 @@ const _sfc_main$f = /* @__PURE__ */ defineComponent({
   __ssrInlineRender: true,
   async setup(__props) {
     let __temp, __restore;
-    const { locale } = useI18n();
+    const { locale } = useI18n$1();
     const route = useRoute();
     const toast = useToast();
     const isZh = computed(() => String(locale.value || "").startsWith("zh"));
@@ -38136,7 +38908,7 @@ const _sfc_main$f = /* @__PURE__ */ defineComponent({
           filter: customerFilter.value
         }))
       },
-      "$a0WqTvQhTE"
+      "$3G0hZc_mzT"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const customerRows = computed(() => customersRes.value?.data?.list || []);
@@ -38170,7 +38942,7 @@ const _sfc_main$f = /* @__PURE__ */ defineComponent({
           status: selectedStatus.value === "all" ? "" : selectedStatus.value
         }))
       },
-      "$-Iyd7uGV1q"
+      "$0oVK4neSgD"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const rows = computed(() => res.value?.data?.list || []);
@@ -41298,14 +42070,14 @@ const _sfc_main$e = /* @__PURE__ */ defineComponent({
   __ssrInlineRender: true,
   async setup(__props) {
     let __temp, __restore;
-    const { locale } = useI18n();
+    const { locale } = useI18n$1();
     const text2 = computed(() => locale.value.startsWith("zh") ? messages.zh : messages.en);
     const { hasPerm, loadAdmin } = useAdminPermissions();
     [__temp, __restore] = withAsyncContext(() => loadAdmin()), await __temp, __restore();
     const canEdit = computed(() => hasPerm("plugin:shopark:settings:edit"));
     const { data: response, pending, error, refresh } = ([__temp, __restore] = withAsyncContext(() => useFetch(
       "/api/admin/plugins/shopark/settings/status",
-      "$RVzSWEa1eJ"
+      "$L8zyB92Lai"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const defaultTheme = ref("");
@@ -41681,7 +42453,7 @@ const _sfc_main$d = /* @__PURE__ */ defineComponent({
   __ssrInlineRender: true,
   async setup(__props) {
     let __temp, __restore;
-    const { locale } = useI18n();
+    const { locale } = useI18n$1();
     const isZh = computed(() => String(locale.value || "").startsWith("zh"));
     const text2 = computed(() => isZh.value ? {
       title: "店铺与经营管理",
@@ -41864,7 +42636,7 @@ const _sfc_main$d = /* @__PURE__ */ defineComponent({
           currency: selectedCurrency.value === "all" ? void 0 : selectedCurrency.value
         }))
       },
-      "$sqeENRsMix"
+      "$qGl3T3tfhl"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const summary = computed(() => res.value?.data?.summary || {
@@ -43122,7 +43894,7 @@ const _sfc_main$b = /* @__PURE__ */ defineComponent({
   __ssrInlineRender: true,
   async setup(__props) {
     let __temp, __restore;
-    const RichEditor = defineAsyncComponent(() => import('./RichEditor-BPOWNPqo.mjs'));
+    const RichEditor = defineAsyncComponent(() => import('./RichEditor-DUJqnw8e.mjs'));
     const copyItem = (item) => ({
       id: item?.id || "",
       name: item?.name || "",
@@ -43141,7 +43913,7 @@ const _sfc_main$b = /* @__PURE__ */ defineComponent({
       settings: { siteURL: item?.settings.siteURL || "", adminURL: item?.settings.adminURL || "", gateway: item?.settings.gateway || "" },
       seo: { title: item?.seo.title || "", keywords: item?.seo.keywords || "", description: item?.seo.description || "" }
     });
-    const { locale } = useI18n();
+    const { locale } = useI18n$1();
     const toast = useToast();
     const isZh = computed(() => locale.value.startsWith("zh"));
     const dictionary = {
@@ -43348,7 +44120,7 @@ const _sfc_main$b = /* @__PURE__ */ defineComponent({
         query: { page, pageSize: pageSize2, keyword, status },
         watch: [page]
       },
-      "$dVbPXednsQ"
+      "$EbcK-ZxDcJ"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const rows = computed(() => data.value?.data || []);
@@ -46131,7 +46903,7 @@ const plugin = /* @__PURE__ */ defineNuxtPlugin({
     return { provide: { router } };
   }
 });
-const session_server_fi7D7q_WjeXZl2Hh05GOWPuIxZQWSnpY3ifY_sSGHJo = /* @__PURE__ */ defineNuxtPlugin({
+const session_server_fvZUP8_W2Dcpr1IT5VRQpHtLlZkgIoA1Qnqc7dyJmn4 = /* @__PURE__ */ defineNuxtPlugin({
   name: "session-fetch-plugin",
   enforce: "pre",
   async setup(nuxtApp) {
@@ -46151,7 +46923,7 @@ const reducers = [
   ["Ref", (data) => isRef(data) && data.value],
   ["Reactive", (data) => isReactive(data) && toRaw(data)]
 ];
-const revive_payload_server_MVtmlZaQpj6ApFmshWfUWl5PehCebzaBf2NuRMiIbms = /* @__PURE__ */ defineNuxtPlugin({
+const revive_payload_server__yH5uBTmTO_pjNRlfF_mzrFgnvZw3UBq3vPv7CJkgBs = /* @__PURE__ */ defineNuxtPlugin({
   name: "nuxt:revive-payload:server",
   setup() {
     for (const [reducer, fn] of reducers) {
@@ -46159,7 +46931,7 @@ const revive_payload_server_MVtmlZaQpj6ApFmshWfUWl5PehCebzaBf2NuRMiIbms = /* @__
     }
   }
 });
-const switch_locale_path_ssr_NflG9_QeVcJ1jVig0vCfxB_cZhpEMQ9U2ujRUiYbbVw = /* @__PURE__ */ defineNuxtPlugin({
+const switch_locale_path_ssr_pl0Dga7kIKFU2BLyO20ZjTfDmw2nwTy9r0iRN0vxhVI = /* @__PURE__ */ defineNuxtPlugin({
   name: "i18n:plugin:switch-locale-path-ssr",
   dependsOn: ["i18n:plugin"],
   setup(_nuxt) {
@@ -46183,7 +46955,7 @@ const switch_locale_path_ssr_NflG9_QeVcJ1jVig0vCfxB_cZhpEMQ9U2ujRUiYbbVw = /* @_
     });
   }
 });
-const route_locale_detect__HPHJq3Jg7gwhwgKEI8tQavopSAjmrCSPXl9HgL2h9U = /* @__PURE__ */ defineNuxtPlugin({
+const route_locale_detect_ef6US6fWohJX2KHpyHbbqGwSot1byJK8Zqfix0NQAuc = /* @__PURE__ */ defineNuxtPlugin({
   name: "i18n:plugin:route-locale-detect",
   dependsOn: ["i18n:plugin"],
   async setup(_nuxt) {
@@ -46229,23 +47001,23 @@ function extendI18n(i18n, { extendComposer, extendComposerInstance }) {
   i18n.install = (app, ...options) => {
     const pluginOptions = assign({}, options[0]);
     pluginOptions.__composerExtend = (c) => {
-      extendComposerInstance(c, getComposer(i18n));
+      extendComposerInstance(c, getComposer$1(i18n));
       return () => {
       };
     };
     if (i18n.mode === "legacy") {
       pluginOptions.__vueI18nExtend = (vueI18n) => {
-        extendComposerInstance(vueI18n, getComposer(vueI18n));
+        extendComposerInstance(vueI18n, getComposer$1(vueI18n));
         return () => {
         };
       };
     }
     Reflect.apply(installI18n, i18n, [app, pluginOptions]);
-    const globalComposer = getComposer(i18n);
+    const globalComposer = getComposer$1(i18n);
     scope.run(() => {
       extendComposer(globalComposer);
       if (i18n.mode === "legacy" && isVueI18n(i18n.global)) {
-        extendComposerInstance(i18n.global, getComposer(i18n.global));
+        extendComposerInstance(i18n.global, getComposer$1(i18n.global));
       }
     });
     if (i18n.mode === "composition" && app.config.globalProperties.$i18n != null) {
@@ -46260,7 +47032,7 @@ function extendI18n(i18n, { extendComposer, extendComposerInstance }) {
     }
   };
 }
-const i18n_EI7LsD1KYQADczz5hrChviGQCdVM8yUkvFEZLJpmnvM = /* @__PURE__ */ defineNuxtPlugin({
+const i18n_khmvZ9QDAbTTCM8LnMTJDnkyiTnAijj7tn_ZSC6gBIA = /* @__PURE__ */ defineNuxtPlugin({
   name: "i18n:plugin",
   parallel: parallelPlugin,
   async setup(_nuxt) {
@@ -46403,7 +47175,7 @@ const i18n_EI7LsD1KYQADczz5hrChviGQCdVM8yUkvFEZLJpmnvM = /* @__PURE__ */ defineN
   }
 });
 const preference = "dark";
-const plugin_server_9Ca9_HhnjAGwBWpwAydRauMHxWoxTDY60BrArRnXN_A = /* @__PURE__ */ defineNuxtPlugin((nuxtApp) => {
+const plugin_server_qW4vzM3_dicyF2u2ASD5AQjTfI5_xLm31bhukJI8EwQ = /* @__PURE__ */ defineNuxtPlugin((nuxtApp) => {
   const colorMode = nuxtApp.ssrContext?.islandContext ? ref({}) : useState("color-mode", () => reactive({
     preference,
     value: preference,
@@ -46425,7 +47197,7 @@ const plugin_server_9Ca9_HhnjAGwBWpwAydRauMHxWoxTDY60BrArRnXN_A = /* @__PURE__ *
   });
   nuxtApp.provide("colorMode", colorMode);
 });
-const plugin_MeUvTuoKUi51yb_kBguab6hdcExVXeTtZtTg9TZZBB8 = /* @__PURE__ */ defineNuxtPlugin({
+const plugin_oUZTSPAC6ewamG8vMWxHSf_55XF7YFtoO3_1AhOqr5E = /* @__PURE__ */ defineNuxtPlugin({
   name: "@nuxt/icon",
   setup() {
     const configs = /* @__PURE__ */ useRuntimeConfig();
@@ -46467,90 +47239,90 @@ const plugin_MeUvTuoKUi51yb_kBguab6hdcExVXeTtZtTg9TZZBB8 = /* @__PURE__ */ defin
   // For type portability
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
 });
-const LazyHoxiChangelogEntry = defineAsyncComponent(() => import('./HoxiChangelogEntry-Da2fU5jB.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiComment = defineAsyncComponent(() => import('./HoxiComment-CthViYc_.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiCommunityModal = defineAsyncComponent(() => import('./HoxiCommunityModal-BxlfQ86S.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiChangelogEntry = defineAsyncComponent(() => import('./HoxiChangelogEntry-Ok9H6hJm.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiComment = defineAsyncComponent(() => import('./HoxiComment-Ca1raxm5.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiCommunityModal = defineAsyncComponent(() => import('./HoxiCommunityModal-DOME4IiD.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiContainer = defineAsyncComponent(() => import('./HoxiContainer-DDAEb0_Y.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiDownloadCard = defineAsyncComponent(() => import('./HoxiDownloadCard-CDIItX0u.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiHairlineLink = defineAsyncComponent(() => import('./HoxiHairlineLink-Dgalez9S.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiHomeReadiness = defineAsyncComponent(() => import('./HoxiHomeReadiness-BcP5WEDu.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiHomeSavingsCard = defineAsyncComponent(() => import('./HoxiHomeSavingsCard-BpqceK5s.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiHomeTools = defineAsyncComponent(() => import('./HoxiHomeTools-gGkvfmRx.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiHomeWorkflows = defineAsyncComponent(() => import('./HoxiHomeWorkflows-BzU-aRVr.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiHomeWorkspaceShowcase = defineAsyncComponent(() => import('./HoxiHomeWorkspaceShowcase-Bksuoaw6.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiLogoIcon = defineAsyncComponent(() => import('./HoxiLogoIcon-BfD5EsVQ.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiDownloadCard = defineAsyncComponent(() => import('./HoxiDownloadCard-CbjSTRTS.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiHairlineLink = defineAsyncComponent(() => import('./HoxiHairlineLink-BywOToE4.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiHomeReadiness = defineAsyncComponent(() => import('./HoxiHomeReadiness-DWDBdLAr.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiHomeSavingsCard = defineAsyncComponent(() => import('./HoxiHomeSavingsCard-Ba91Xh1T.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiHomeTools = defineAsyncComponent(() => import('./HoxiHomeTools-DI-_3kfK.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiHomeWorkflows = defineAsyncComponent(() => import('./HoxiHomeWorkflows-Dqhp9nFl.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiHomeWorkspaceShowcase = defineAsyncComponent(() => import('./HoxiHomeWorkspaceShowcase-DTcuruWv.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiLogoIcon = defineAsyncComponent(() => import('./HoxiLogoIcon-DEJ3xZw8.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiMeta = defineAsyncComponent(() => import('./HoxiMeta-BgAl7LvM.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiMobileDownloads = defineAsyncComponent(() => import('./HoxiMobileDownloads-CrFHu3dl.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiModelCard = defineAsyncComponent(() => import('./HoxiModelCard-DcEWRdee.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiModelFilters = defineAsyncComponent(() => import('./HoxiModelFilters-CVN6jGIT.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiModelMini = defineAsyncComponent(() => import('./HoxiModelMini-CQlViHPf.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiModelTable = defineAsyncComponent(() => import('./HoxiModelTable-hRtF5ihw.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiNewsletterBox = defineAsyncComponent(() => import('./HoxiNewsletterBox-CdXTdnld.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiMobileDownloads = defineAsyncComponent(() => import('./HoxiMobileDownloads-Cr2DkUa3.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiModelCard = defineAsyncComponent(() => import('./HoxiModelCard-BAdue1T8.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiModelFilters = defineAsyncComponent(() => import('./HoxiModelFilters-D66AV3UX.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiModelMini = defineAsyncComponent(() => import('./HoxiModelMini-DGKH0VV-.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiModelTable = defineAsyncComponent(() => import('./HoxiModelTable-B39t40CV.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiNewsletterBox = defineAsyncComponent(() => import('./HoxiNewsletterBox-DoqyHO7O.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiPageHeader = defineAsyncComponent(() => import('./HoxiPageHeader-BFh30DFm.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiParticleCanvas = defineAsyncComponent(() => import('./HoxiParticleCanvas-CuBrFkeq.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiParticleCanvas = defineAsyncComponent(() => import('./HoxiParticleCanvas-BIylv7M_.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiParticleHero = defineAsyncComponent(() => import('./HoxiParticleHero-C65EeQIv.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiPostItem = defineAsyncComponent(() => import('./HoxiPostItem-CNNm0AYb.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiPostItem = defineAsyncComponent(() => import('./HoxiPostItem-CstH668r.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiReadinessProgress = defineAsyncComponent(() => import('./HoxiReadinessProgress-BZl9C8v0.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiReadinessQuestion = defineAsyncComponent(() => import('./HoxiReadinessQuestion-BQAtpIjR.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiReadinessQuestion = defineAsyncComponent(() => import('./HoxiReadinessQuestion-BGUhiR0C.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiReadinessRadar = defineAsyncComponent(() => import('./HoxiReadinessRadar-Bkw4--UY.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiReadinessReport = defineAsyncComponent(() => import('./HoxiReadinessReport-BkaHDfKF.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiSectionLabel = defineAsyncComponent(() => import('./HoxiSectionLabel-BD1CIy3Z.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiSiteBuilderStorePreview = defineAsyncComponent(() => import('./HoxiSiteBuilderStorePreview-dMQ6S9M2.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiTag = defineAsyncComponent(() => import('./HoxiTag-DGoix3-H.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiToolBrandMark = defineAsyncComponent(() => import('./HoxiToolBrandMark-Dl4V0GCj.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiToolDetailModal = defineAsyncComponent(() => import('./HoxiToolDetailModal-r31xnQe4.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiReadinessReport = defineAsyncComponent(() => import('./HoxiReadinessReport-BLZup9gB.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiSectionLabel = defineAsyncComponent(() => import('./HoxiSectionLabel-F_3rlytz.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiSiteBuilderStorePreview = defineAsyncComponent(() => import('./HoxiSiteBuilderStorePreview-DrUI54Q3.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiTag = defineAsyncComponent(() => import('./HoxiTag-D8GKmTU2.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiToolBrandMark = defineAsyncComponent(() => import('./HoxiToolBrandMark-DQCILYGX.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiToolDetailModal = defineAsyncComponent(() => import('./HoxiToolDetailModal-D0NRHW3_.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiValueBar = defineAsyncComponent(() => import('./HoxiValueBar-nKN9Q0nQ.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiVendorDot = defineAsyncComponent(() => import('./HoxiVendorDot-fxt3AAn5.mjs').then((r) => r["default"] || r.default || r));
 const LazyHoxiWordmark = defineAsyncComponent(() => import('./HoxiWordmark-DuDKSELP.mjs').then((r) => r["default"] || r.default || r));
-const LazyHoxiProjectRunPanel = defineAsyncComponent(() => import('./HoxiProjectRunPanel-Do2_ZgM4.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseA = defineAsyncComponent(() => import('./A-w5jnQzyu.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseAccordion = defineAsyncComponent(() => import('./Accordion-BYQRkioR.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseAccordionItem = defineAsyncComponent(() => import('./AccordionItem-BUf2V_yM.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseBadge = defineAsyncComponent(() => import('./Badge-BmJmvujv.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseBlockquote = defineAsyncComponent(() => import('./Blockquote-BH1Bd8D_.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCallout = defineAsyncComponent(() => import('./Callout-z8UYr2K5.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCard = defineAsyncComponent(() => import('./Card-CoxTVN04.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCardGroup = defineAsyncComponent(() => import('./CardGroup-CsRrl08O.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCode = defineAsyncComponent(() => import('./Code-y6jUHs0j.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCodeCollapse = defineAsyncComponent(() => import('./CodeCollapse-Oaf61Rmd.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCodeGroup = defineAsyncComponent(() => import('./CodeGroup-BudFmIMt.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCodeIcon = defineAsyncComponent(() => import('./CodeIcon-BmLmoqE0.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCodePreview = defineAsyncComponent(() => import('./CodePreview-p7vnAVEM.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCodeTree = defineAsyncComponent(() => import('./CodeTree-CEZYtbvN.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCollapsible = defineAsyncComponent(() => import('./Collapsible-CH-rzQp7.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseEm = defineAsyncComponent(() => import('./Em-CMuK8y_f.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseField = defineAsyncComponent(() => import('./Field-BezZtGLF.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseFieldGroup = defineAsyncComponent(() => import('./FieldGroup-BZcOPori.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseH1 = defineAsyncComponent(() => import('./H1-Bn4ThUM9.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseH2 = defineAsyncComponent(() => import('./H2-da1bS55Q.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseH3 = defineAsyncComponent(() => import('./H3-7ccZ8566.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseH4 = defineAsyncComponent(() => import('./H4-DBKUV55E.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseHr = defineAsyncComponent(() => import('./Hr-BzjF8q9z.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseIcon = defineAsyncComponent(() => import('./Icon-D1G6HpSl.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseImg = defineAsyncComponent(() => import('./Img-BDou6KZ_.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseKbd = defineAsyncComponent(() => import('./Kbd-YxAff7eF.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseLi = defineAsyncComponent(() => import('./Li-DLLITL1r.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseOl = defineAsyncComponent(() => import('./Ol-DpQiP2zy.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseP = defineAsyncComponent(() => import('./P-BfEFmcFb.mjs').then((r) => r["default"] || r.default || r));
-const LazyProsePre = defineAsyncComponent(() => import('./Pre-BUS47x5i.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseScript = defineAsyncComponent(() => import('./Script-BOX32BRp.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseSteps = defineAsyncComponent(() => import('./Steps-DrIDA-vr.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseStrong = defineAsyncComponent(() => import('./Strong-BRIVm3ki.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTable = defineAsyncComponent(() => import('./Table-BbwQMWIq.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTabs = defineAsyncComponent(() => import('./Tabs-DHUdY9Jj.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTabsItem = defineAsyncComponent(() => import('./TabsItem-Dj6ZomLY.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTbody = defineAsyncComponent(() => import('./Tbody-CJ7_aLqX.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTd = defineAsyncComponent(() => import('./Td-DRWEWLB1.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTh = defineAsyncComponent(() => import('./Th-C_8pFr-e.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseThead = defineAsyncComponent(() => import('./Thead-ByTRJZRd.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTr = defineAsyncComponent(() => import('./Tr-BzMpeaGU.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseUl = defineAsyncComponent(() => import('./Ul-ktfjGkM_.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCaution = defineAsyncComponent(() => import('./Caution-CxVADx2a.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseNote = defineAsyncComponent(() => import('./Note-CJLW6r1d.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTip = defineAsyncComponent(() => import('./Tip-DZrwYRfe.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseWarning = defineAsyncComponent(() => import('./Warning-D1-yivAP.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseH5 = defineAsyncComponent(() => import('./ProseH5-85KpGuMf.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseH6 = defineAsyncComponent(() => import('./ProseH6-BlVdTDVt.mjs').then((r) => r["default"] || r.default || r));
+const LazyHoxiProjectRunPanel = defineAsyncComponent(() => import('./HoxiProjectRunPanel-BGsj_A_Z.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseA = defineAsyncComponent(() => import('./A-BWNaJD7W.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseAccordion = defineAsyncComponent(() => import('./Accordion-De4ipFCX.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseAccordionItem = defineAsyncComponent(() => import('./AccordionItem-CJUMwg7e.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseBadge = defineAsyncComponent(() => import('./Badge-CJ7eyXGa.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseBlockquote = defineAsyncComponent(() => import('./Blockquote-CRDGt1C0.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCallout = defineAsyncComponent(() => import('./Callout-CBNKWqPZ.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCard = defineAsyncComponent(() => import('./Card-BIqegz7-.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCardGroup = defineAsyncComponent(() => import('./CardGroup-C4QHt_6p.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCode = defineAsyncComponent(() => import('./Code-isfya1wk.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCodeCollapse = defineAsyncComponent(() => import('./CodeCollapse-BPlhF9BP.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCodeGroup = defineAsyncComponent(() => import('./CodeGroup-DCTy4Il0.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCodeIcon = defineAsyncComponent(() => import('./CodeIcon-0mlr6XLg.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCodePreview = defineAsyncComponent(() => import('./CodePreview-sOOZxjRV.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCodeTree = defineAsyncComponent(() => import('./CodeTree-BNhouH31.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCollapsible = defineAsyncComponent(() => import('./Collapsible-C393BfXd.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseEm = defineAsyncComponent(() => import('./Em-Bi7IxFdv.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseField = defineAsyncComponent(() => import('./Field-CwKKDsmf.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseFieldGroup = defineAsyncComponent(() => import('./FieldGroup-DjYClm8S.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseH1 = defineAsyncComponent(() => import('./H1-BuCTbXdL.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseH2 = defineAsyncComponent(() => import('./H2-IdaY9NCw.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseH3 = defineAsyncComponent(() => import('./H3-Cz0UzqeS.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseH4 = defineAsyncComponent(() => import('./H4-9oMdK9U8.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseHr = defineAsyncComponent(() => import('./Hr-b6L0aBL2.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseIcon = defineAsyncComponent(() => import('./Icon-Bnvw_TU0.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseImg = defineAsyncComponent(() => import('./Img-DMQ5fkHF.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseKbd = defineAsyncComponent(() => import('./Kbd-zx-KkzYz.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseLi = defineAsyncComponent(() => import('./Li-BrKNsyi6.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseOl = defineAsyncComponent(() => import('./Ol-DlNwQmbh.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseP = defineAsyncComponent(() => import('./P-EegwOSe9.mjs').then((r) => r["default"] || r.default || r));
+const LazyProsePre = defineAsyncComponent(() => import('./Pre-DRUs8IfF.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseScript = defineAsyncComponent(() => import('./Script-DkqmX5Ju.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseSteps = defineAsyncComponent(() => import('./Steps-C5Xz62go.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseStrong = defineAsyncComponent(() => import('./Strong-Bzyo_R_c.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTable = defineAsyncComponent(() => import('./Table-g8bfDpfr.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTabs = defineAsyncComponent(() => import('./Tabs-D4UfLWRM.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTabsItem = defineAsyncComponent(() => import('./TabsItem-Bo3Pztr_.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTbody = defineAsyncComponent(() => import('./Tbody-D_PS1kBm.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTd = defineAsyncComponent(() => import('./Td-BD_EMe3c.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTh = defineAsyncComponent(() => import('./Th-CIFqExlh.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseThead = defineAsyncComponent(() => import('./Thead-ClqFhbFg.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTr = defineAsyncComponent(() => import('./Tr-DH3mXwo5.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseUl = defineAsyncComponent(() => import('./Ul-C_RUAM5H.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCaution = defineAsyncComponent(() => import('./Caution-CXnWsL_4.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseNote = defineAsyncComponent(() => import('./Note-DSkXqxf8.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTip = defineAsyncComponent(() => import('./Tip-DGy15RhW.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseWarning = defineAsyncComponent(() => import('./Warning-DLWlcBFB.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseH5 = defineAsyncComponent(() => import('./ProseH5-CQ5pj0Cu.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseH6 = defineAsyncComponent(() => import('./ProseH6-JKwddYr7.mjs').then((r) => r["default"] || r.default || r));
 const LazyIcon = defineAsyncComponent(() => Promise.resolve().then(() => index).then((r) => r["default"] || r.default || r));
 const lazyGlobalComponents = [
   ["HoxiChangelogEntry", LazyHoxiChangelogEntry],
@@ -48451,7 +49223,7 @@ const MotionPlugin = {
     app.component("MotionGroup", MotionGroupComponent);
   }
 };
-const motion_F8atB0kBNE8FIgT_ajBXU_q0VzJ7X_J9WFqahA8C37U = /* @__PURE__ */ defineNuxtPlugin(
+const motion_85VL6JV5MpGS7kg9EfDNwZRvtIcZuHrAl_nEB0piTYk = /* @__PURE__ */ defineNuxtPlugin(
   (nuxtApp) => {
     const config = /* @__PURE__ */ useRuntimeConfig();
     nuxtApp.vueApp.use(MotionPlugin, config.public.motion);
@@ -48471,7 +49243,7 @@ function generateShades(key, value, prefix) {
 function generateColor(key, shade) {
   return `--ui-${key}: var(--ui-color-${key}-${shade});`;
 }
-const colors_E7kSti5pGZ28QhUUurq6gGRU3l65WuXO_KJC3GQgzFo = /* @__PURE__ */ defineNuxtPlugin(() => {
+const colors_XWmX8UCYWmrLFag7jw_X_Bf0cSayAXml2_G9TyFombY = /* @__PURE__ */ defineNuxtPlugin(() => {
   const appConfig2 = useAppConfig();
   useNuxtApp();
   const root = computed(() => {
@@ -49077,12 +49849,12 @@ const site_favicon_p91YUrwwpKbpdoP959K8cxK8lht5CSKY8bby3FeBwmg = /* @__PURE__ */
 const visitor_bzYqoTgfgdiFBpsUB9FnVMsOmhbiNiZgAlaB_Te76l4 = /* @__PURE__ */ defineNuxtPlugin((nuxtApp) => {
   return;
 });
-const prerender_server_sqIxOBipVr4FbVMA9kqWL0wT8FPop6sKAXLVfifsJzk = /* @__PURE__ */ defineNuxtPlugin(async () => {
+const prerender_server_oi08UAUIZTdMeUJ_gIqZdah8B3KkPle9mRR9_eb6PsM = /* @__PURE__ */ defineNuxtPlugin(async () => {
   {
     return;
   }
 });
-const ssg_detect_IpHCGcQQ_IR5Rl99qyukWoMA9fJGfuTYyoksTzy81cs = /* @__PURE__ */ defineNuxtPlugin({
+const ssg_detect_4Vl6a8jUitdBuziSptvW0CVbiil_UdXOVJvbxJGIITQ = /* @__PURE__ */ defineNuxtPlugin({
   name: "i18n:plugin:ssg-detect",
   dependsOn: ["i18n:plugin", "i18n:plugin:route-locale-detect"],
   enforce: "post",
@@ -49092,24 +49864,24 @@ const ssg_detect_IpHCGcQQ_IR5Rl99qyukWoMA9fJGfuTYyoksTzy81cs = /* @__PURE__ */ d
   }
 });
 const plugins = [
-  unhead_k2P3m_ZDyjlr2mMYnoDPwavjsDN8hBlk9cFai0bbopU,
+  unhead_dAt45cznDm6n0cXvCqEghB1_IDgtgTxv784VTsJ8yqY,
   plugin,
-  session_server_fi7D7q_WjeXZl2Hh05GOWPuIxZQWSnpY3ifY_sSGHJo,
-  revive_payload_server_MVtmlZaQpj6ApFmshWfUWl5PehCebzaBf2NuRMiIbms,
-  switch_locale_path_ssr_NflG9_QeVcJ1jVig0vCfxB_cZhpEMQ9U2ujRUiYbbVw,
-  route_locale_detect__HPHJq3Jg7gwhwgKEI8tQavopSAjmrCSPXl9HgL2h9U,
-  i18n_EI7LsD1KYQADczz5hrChviGQCdVM8yUkvFEZLJpmnvM,
-  plugin_server_9Ca9_HhnjAGwBWpwAydRauMHxWoxTDY60BrArRnXN_A,
-  plugin_MeUvTuoKUi51yb_kBguab6hdcExVXeTtZtTg9TZZBB8,
+  session_server_fvZUP8_W2Dcpr1IT5VRQpHtLlZkgIoA1Qnqc7dyJmn4,
+  revive_payload_server__yH5uBTmTO_pjNRlfF_mzrFgnvZw3UBq3vPv7CJkgBs,
+  switch_locale_path_ssr_pl0Dga7kIKFU2BLyO20ZjTfDmw2nwTy9r0iRN0vxhVI,
+  route_locale_detect_ef6US6fWohJX2KHpyHbbqGwSot1byJK8Zqfix0NQAuc,
+  i18n_khmvZ9QDAbTTCM8LnMTJDnkyiTnAijj7tn_ZSC6gBIA,
+  plugin_server_qW4vzM3_dicyF2u2ASD5AQjTfI5_xLm31bhukJI8EwQ,
+  plugin_oUZTSPAC6ewamG8vMWxHSf_55XF7YFtoO3_1AhOqr5E,
   components_plugin_6Zv1Fd4QhntRBtqXqU59FYFLmGi9tFwWqnQrlnPULoI,
-  motion_F8atB0kBNE8FIgT_ajBXU_q0VzJ7X_J9WFqahA8C37U,
-  colors_E7kSti5pGZ28QhUUurq6gGRU3l65WuXO_KJC3GQgzFo,
+  motion_85VL6JV5MpGS7kg9EfDNwZRvtIcZuHrAl_nEB0piTYk,
+  colors_XWmX8UCYWmrLFag7jw_X_Bf0cSayAXml2_G9TyFombY,
   i18n_seo_im8SQ1ePLoUivIUo65pX2ilaAPZtc0aGSNATIOvFBFY,
   seo_social_hRyxoTMwB8QTlgYiH4Kxv60zWaLBAsZzX8gvfFCrOEM,
   site_favicon_p91YUrwwpKbpdoP959K8cxK8lht5CSKY8bby3FeBwmg,
   visitor_bzYqoTgfgdiFBpsUB9FnVMsOmhbiNiZgAlaB_Te76l4,
-  prerender_server_sqIxOBipVr4FbVMA9kqWL0wT8FPop6sKAXLVfifsJzk,
-  ssg_detect_IpHCGcQQ_IR5Rl99qyukWoMA9fJGfuTYyoksTzy81cs
+  prerender_server_oi08UAUIZTdMeUJ_gIqZdah8B3KkPle9mRR9_eb6PsM,
+  ssg_detect_4Vl6a8jUitdBuziSptvW0CVbiil_UdXOVJvbxJGIITQ
 ];
 const theme$2 = {
   "slots": {
@@ -49584,7 +50356,7 @@ const _sfc_main$a = {
 const _sfc_setup$a = _sfc_main$a.setup;
 _sfc_main$a.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../node_modules/@nuxt/ui/dist/runtime/components/Progress.vue");
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../../../../Users/hugh/code/hoxi/apay/node_modules/@nuxt/ui/dist/runtime/components/Progress.vue");
   return _sfc_setup$a ? _sfc_setup$a(props, ctx) : void 0;
 };
 const theme$1 = {
@@ -50060,7 +50832,7 @@ const _sfc_main$9 = {
 const _sfc_setup$9 = _sfc_main$9.setup;
 _sfc_main$9.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../node_modules/@nuxt/ui/dist/runtime/components/Toast.vue");
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../../../../Users/hugh/code/hoxi/apay/node_modules/@nuxt/ui/dist/runtime/components/Toast.vue");
   return _sfc_setup$9 ? _sfc_setup$9(props, ctx) : void 0;
 };
 const theme = {
@@ -50327,7 +51099,7 @@ const _sfc_main$8 = /* @__PURE__ */ Object.assign(__default__$1, {
 const _sfc_setup$8 = _sfc_main$8.setup;
 _sfc_main$8.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../node_modules/@nuxt/ui/dist/runtime/components/Toaster.vue");
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../../../../Users/hugh/code/hoxi/apay/node_modules/@nuxt/ui/dist/runtime/components/Toaster.vue");
   return _sfc_setup$8 ? _sfc_setup$8(props, ctx) : void 0;
 };
 const UToaster = Object.assign(_sfc_main$8, { __name: "UToaster" });
@@ -50447,7 +51219,7 @@ const _sfc_main$7 = {
 const _sfc_setup$7 = _sfc_main$7.setup;
 _sfc_main$7.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../node_modules/@nuxt/ui/dist/runtime/components/OverlayProvider.vue");
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../../../../Users/hugh/code/hoxi/apay/node_modules/@nuxt/ui/dist/runtime/components/OverlayProvider.vue");
   return _sfc_setup$7 ? _sfc_setup$7(props, ctx) : void 0;
 };
 const __default__ = {
@@ -50540,7 +51312,7 @@ const _sfc_main$6 = /* @__PURE__ */ Object.assign(__default__, {
 const _sfc_setup$6 = _sfc_main$6.setup;
 _sfc_main$6.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../node_modules/@nuxt/ui/dist/runtime/components/App.vue");
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../../../../Users/hugh/code/hoxi/apay/node_modules/@nuxt/ui/dist/runtime/components/App.vue");
   return _sfc_setup$6 ? _sfc_setup$6(props, ctx) : void 0;
 };
 const __nuxt_component_0 = Object.assign(_sfc_main$6, { __name: "UApp" });
@@ -50676,9 +51448,9 @@ const __nuxt_component_1 = defineComponent({
   }
 });
 const layouts = {
-  admin: defineAsyncComponent(() => import('./admin-lxwXCVv4.mjs').then((m) => m.default || m)),
-  default: defineAsyncComponent(() => import('./default-dG5VSYMv.mjs').then((m) => m.default || m)),
-  empty: defineAsyncComponent(() => import('./empty-B0w0r6_T.mjs').then((m) => m.default || m))
+  admin: defineAsyncComponent(() => import('./admin-DilIsPF8.mjs').then((m) => m.default || m)),
+  default: defineAsyncComponent(() => import('./default-BbmeA0-J.mjs').then((m) => m.default || m)),
+  empty: defineAsyncComponent(() => import('./empty-roIHgEuE.mjs').then((m) => m.default || m))
 };
 const routeRulesMatcher = _routeRulesMatcher;
 const LayoutLoader = defineComponent({
@@ -51028,7 +51800,7 @@ const _sfc_main$4 = /* @__PURE__ */ defineComponent({
   __name: "SessionReplacedModal",
   __ssrInlineRender: true,
   setup(__props) {
-    const { locale } = useI18n();
+    const { locale } = useI18n$1();
     const { notice, resetNotice } = useWebSessionMonitor();
     const { logout } = useCustomerAuth();
     const localePath2 = useLocalePath();
@@ -51341,7 +52113,7 @@ const _sfc_main$3 = /* @__PURE__ */ defineComponent({
     ));
     let memberThreadsForbidden = false;
     const route = useRoute();
-    const { locale } = useI18n();
+    const { locale } = useI18n$1();
     ref(false);
     const scrollContainerRef = ref(null);
     ref(null);
@@ -51664,7 +52436,7 @@ const _sfc_main$2 = /* @__PURE__ */ defineComponent({
     const { settings, requireSettings } = useSettings();
     const effectiveTheme = useEffectiveTheme();
     const route = useRoute();
-    const { locale } = useI18n();
+    const { locale } = useI18n$1();
     useWebSessionMonitor();
     const isAdminRoute = computed(() => isAdminPath(route.path));
     const routeMetaTitle = computed(() => typeof route.meta.title === "string" ? route.meta.title.trim() : "");
@@ -51758,7 +52530,7 @@ const _sfc_main$1 = /* @__PURE__ */ defineComponent({
   },
   setup(__props) {
     const props = __props;
-    const { t, locale, locales } = useI18n();
+    const { t, locale, locales } = useI18n$1();
     const localePath2 = useLocalePath();
     const route = useRoute();
     const { settings } = useSettings();
@@ -51942,7 +52714,7 @@ const _sfc_main = {
 const _sfc_setup = _sfc_main.setup;
 _sfc_main.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../node_modules/nuxt/dist/app/components/nuxt-root.vue");
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("../../../../Users/hugh/code/hoxi/apay/node_modules/nuxt/dist/app/components/nuxt-root.vue");
   return _sfc_setup ? _sfc_setup(props, ctx) : void 0;
 };
 let entry;
@@ -52070,53 +52842,54 @@ const server = /*#__PURE__*/Object.freeze(/*#__PURE__*/Object.defineProperty({
   b6: pickLinkProps,
   b7: _sfc_main$Z,
   b8: omit,
-  b9: tryOnScopeDispose$1,
-  bA: useSeoMeta,
-  bB: useJsonLd,
-  bC: useCustomerAuth,
-  bD: usePageResourceState,
-  bE: __nuxt_component_3$2,
-  bF: derivePostAvailableLocales,
-  bG: createError,
-  bH: useCollectionPageJsonLd,
-  bI: setInterval,
-  bJ: useSupportChat,
-  bK: useSwitchLocalePath,
-  bL: refThrottled,
-  bM: useDebounceFn,
-  bN: useActiveElement,
-  bO: _sfc_main$o,
-  bP: useLocalizedSettings,
-  bQ: __nuxt_component_1$2,
-  bR: useCookie,
-  bS: _sfc_main$g,
-  bT: themeLayoutLoaders,
-  ba: injectTooltipProviderContext,
-  bb: useTimeoutFn,
-  bc: VisuallyHidden_default,
-  bd: runtimeExtensionSettingPrefixes,
-  be: runtimeExtensionSettingKeys,
-  bf: __nuxt_component_0$1,
-  bg: useState,
-  bh: usePageFailureLog,
-  bi: useRequestEvent,
-  bj: useActiveTheme,
-  bk: __nuxt_component_4$2,
-  bl: isPathLocaleAllowed,
-  bm: themePageModules,
-  bn: corePageModules,
-  bo: pageLayoutMeta,
-  bp: __nuxt_component_2$2,
-  bq: isValueEqualOrExist,
-  br: transformUI,
-  bs: useEventListener$1,
-  bt: useRuntimeConfig,
-  bu: resolveBaseURL,
-  bv: ImageComponent,
-  bw: DialogRoot_default,
-  bx: DialogTrigger_default,
-  by: DialogPortal_default,
-  bz: useClipboard,
+  b9: useI18n,
+  bA: useClipboard,
+  bB: useSeoMeta,
+  bC: useJsonLd,
+  bD: useCustomerAuth,
+  bE: usePageResourceState,
+  bF: __nuxt_component_3$2,
+  bG: derivePostAvailableLocales,
+  bH: createError,
+  bI: useCollectionPageJsonLd,
+  bJ: setInterval,
+  bK: useSupportChat,
+  bL: useSwitchLocalePath,
+  bM: refThrottled,
+  bN: useDebounceFn,
+  bO: useActiveElement,
+  bP: _sfc_main$o,
+  bQ: useLocalizedSettings,
+  bR: __nuxt_component_1$2,
+  bS: useCookie,
+  bT: _sfc_main$g,
+  bU: themeLayoutLoaders,
+  ba: tryOnScopeDispose$1,
+  bb: injectTooltipProviderContext,
+  bc: useTimeoutFn,
+  bd: VisuallyHidden_default,
+  be: runtimeExtensionSettingPrefixes,
+  bf: runtimeExtensionSettingKeys,
+  bg: __nuxt_component_0$1,
+  bh: useState,
+  bi: usePageFailureLog,
+  bj: useRequestEvent,
+  bk: useActiveTheme,
+  bl: __nuxt_component_4$2,
+  bm: isPathLocaleAllowed,
+  bn: themePageModules,
+  bo: corePageModules,
+  bp: pageLayoutMeta,
+  bq: __nuxt_component_2$2,
+  br: isValueEqualOrExist,
+  bs: transformUI,
+  bt: useEventListener$1,
+  bu: useRuntimeConfig,
+  bv: resolveBaseURL,
+  bw: ImageComponent,
+  bx: DialogRoot_default,
+  by: DialogTrigger_default,
+  bz: DialogPortal_default,
   c: useSettings,
   d: _sfc_main$X,
   default: entry_default,
@@ -52136,7 +52909,7 @@ const server = /*#__PURE__*/Object.freeze(/*#__PURE__*/Object.defineProperty({
   r: useRequestFetch,
   s: useAsyncData,
   t: _sfc_main$z,
-  u: useI18n,
+  u: useI18n$1,
   v: themeExtensionPermissionCode,
   w: usePagination,
   x: useFetch,
@@ -52144,5 +52917,5 @@ const server = /*#__PURE__*/Object.freeze(/*#__PURE__*/Object.defineProperty({
   z: hasAllPermissions
 }, Symbol.toStringTag, { value: 'Module' }));
 
-export { PopperContent_default as $, createReusableTemplate as A, isArrayOfArray as B, compare as C, get as D, _sfc_main$_ as E, _sfc_main$$ as F, FocusScope_default as G, useId as H, usePrimitiveElement as I, useDirection as J, PopperRoot_default as K, Label_default as L, looseToNumber as M, PopperAnchor_default as N, getDisplayValue as O, Primitive as P, Presence_default as Q, PopperArrow_default as R, createEventHook as S, Teleport_default as T, useBodyScrollLock as U, VisuallyHiddenInput_default as V, useFocusGuards as W, useHideOthers as X, useForwardProps as Y, DismissableLayer_default as Z, _sfc_main$R as _, useToast as a, getCheckedState as a$, _sfc_main$q as a0, _sfc_main$F as a1, _sfc_main$u as a2, useCollection as a3, useTypeahead as a4, refAutoReset as a5, useParentElement as a6, MAP_KEY_TO_FOCUS_INTENT as a7, getActiveElement as a8, getNextMatch as a9, themeAdminLocaleEnModules as aA, themeAdminLocaleZhModules as aB, useHead as aC, useExtensions as aD, setResponseStatus as aE, RovingFocusGroup_default as aF, useResizeObserver as aG, RovingFocusItem_default as aH, useAdminSession as aI, useUserSession as aJ, firstAllowedAdminRoute as aK, useNuxtApp as aL, PageRequestError as aM, useRequestURL as aN, useRefundLabels as aO, useLazyFetch as aP, __nuxt_component_10 as aQ, useLocaleCurrency as aR, reactiveOmit as aS, _sfc_main$Y as aT, pickLinkProps as aU, _sfc_main$Z as aV, omit as aW, useEmitAsProps as aX, createSharedComposable as aY, getOpenState as aZ, SUB_CLOSE_KEYS as a_, handleAndDispatchCustomEvent$1 as aa, getFocusIntent as ab, _sfc_main$m as ac, useProductPricing as ad, useCurrencyFormat as ae, useFormatTime as af, useAdminExtensions as ag, ADMIN_PERMISSIONS as ah, moduleViewCode as ai, moduleEditCode as aj, navigateTo as ak, useRouter as al, _export_sfc as am, __nuxt_component_3$3 as an, useRequestFetch as ao, useAsyncData as ap, _sfc_main$z as aq, themeExtensionPermissionCode as ar, usePagination as as, useFetch as at, _sfc_main$w as au, hasAllPermissions as av, publishedOptionalThemes as aw, themeDisplayMetadata as ax, useRoute as ay, stripLocalePrefix as az, useConfirm as b, isIndeterminate$1 as b0, SELECTION_KEYS$1 as b1, SUB_OPEN_KEYS as b2, isMouseEvent as b3, PopperContentPropsDefaultValue as b4, isPointerInGraceArea as b5, FIRST_LAST_KEYS as b6, LAST_KEYS as b7, focusFirst$1 as b8, ITEM_SELECT as b9, useSwitchLocalePath as bA, __nuxt_component_2$2 as bB, transformUI as bC, isValueEqualOrExist as bD, useEventListener$1 as bE, useRuntimeConfig as bF, resolveBaseURL as bG, ImageComponent as bH, DialogRoot_default as bI, DialogTrigger_default as bJ, DialogPortal_default as bK, useClipboard as bL, useCookie as bM, useLocalizedSettings as bN, __nuxt_component_1$2 as bO, _sfc_main$g as bP, _sfc_main$o as bQ, useDebounceFn as bR, refThrottled as bS, useActiveElement as bT, themeLayoutLoaders as bU, server as bV, injectTooltipProviderContext as ba, useTimeoutFn as bb, VisuallyHidden_default as bc, tryOnScopeDispose$1 as bd, runtimeExtensionSettingPrefixes as be, runtimeExtensionSettingKeys as bf, __nuxt_component_0$1 as bg, useState as bh, usePageFailureLog as bi, useRequestEvent as bj, useActiveTheme as bk, __nuxt_component_4$2 as bl, isPathLocaleAllowed as bm, themePageModules as bn, corePageModules as bo, pageLayoutMeta as bp, useSeoMeta as bq, useJsonLd as br, useCustomerAuth as bs, usePageResourceState as bt, __nuxt_component_3$2 as bu, derivePostAvailableLocales as bv, createError as bw, useCollectionPageJsonLd as bx, setInterval as by, useSupportChat as bz, useAdminPermissions as c, useSettings as d, _sfc_main$X as e, _sfc_main$s as f, _sfc_main$D as g, _sfc_main$E as h, _sfc_main$L as i, useAppConfig as j, useComponentUI as k, useForwardPropsEmits as l, useFormField as m, _sfc_main$10 as n, useVModel as o, useForwardExpose as p, useFormControl as q, reactivePick as r, createContext as s, tv as t, useI18n as u, useLocaleRouter as v, useLocale as w, usePortal as x, useFieldGroup as y, useComponentIcons as z };
+export { PopperContent_default as $, createReusableTemplate as A, isArrayOfArray as B, compare as C, get as D, _sfc_main$_ as E, _sfc_main$$ as F, FocusScope_default as G, useId as H, usePrimitiveElement as I, useDirection as J, PopperRoot_default as K, Label_default as L, looseToNumber as M, PopperAnchor_default as N, getDisplayValue as O, Primitive as P, Presence_default as Q, PopperArrow_default as R, createEventHook as S, Teleport_default as T, useBodyScrollLock as U, VisuallyHiddenInput_default as V, useFocusGuards as W, useHideOthers as X, useForwardProps as Y, DismissableLayer_default as Z, _sfc_main$R as _, useToast as a, getCheckedState as a$, _sfc_main$q as a0, _sfc_main$F as a1, _sfc_main$u as a2, useCollection as a3, useTypeahead as a4, refAutoReset as a5, useParentElement as a6, MAP_KEY_TO_FOCUS_INTENT as a7, getActiveElement as a8, getNextMatch as a9, themeAdminLocaleEnModules as aA, themeAdminLocaleZhModules as aB, useHead as aC, useExtensions as aD, setResponseStatus as aE, RovingFocusGroup_default as aF, useResizeObserver as aG, RovingFocusItem_default as aH, useAdminSession as aI, useUserSession as aJ, firstAllowedAdminRoute as aK, useNuxtApp as aL, PageRequestError as aM, useRequestURL as aN, useRefundLabels as aO, useLazyFetch as aP, __nuxt_component_10 as aQ, useLocaleCurrency as aR, reactiveOmit as aS, _sfc_main$Y as aT, pickLinkProps as aU, _sfc_main$Z as aV, omit as aW, useEmitAsProps as aX, createSharedComposable as aY, getOpenState as aZ, SUB_CLOSE_KEYS as a_, handleAndDispatchCustomEvent$1 as aa, getFocusIntent as ab, _sfc_main$m as ac, useProductPricing as ad, useCurrencyFormat as ae, useFormatTime as af, useAdminExtensions as ag, ADMIN_PERMISSIONS as ah, moduleViewCode as ai, moduleEditCode as aj, navigateTo as ak, useRouter as al, _export_sfc as am, __nuxt_component_3$3 as an, useRequestFetch as ao, useAsyncData as ap, _sfc_main$z as aq, themeExtensionPermissionCode as ar, usePagination as as, useFetch as at, _sfc_main$w as au, hasAllPermissions as av, publishedOptionalThemes as aw, themeDisplayMetadata as ax, useRoute as ay, stripLocalePrefix as az, useConfirm as b, isIndeterminate$1 as b0, SELECTION_KEYS$1 as b1, SUB_OPEN_KEYS as b2, isMouseEvent as b3, PopperContentPropsDefaultValue as b4, isPointerInGraceArea as b5, FIRST_LAST_KEYS as b6, LAST_KEYS as b7, focusFirst$1 as b8, ITEM_SELECT as b9, useSupportChat as bA, useSwitchLocalePath as bB, __nuxt_component_2$2 as bC, transformUI as bD, isValueEqualOrExist as bE, useEventListener$1 as bF, useRuntimeConfig as bG, resolveBaseURL as bH, ImageComponent as bI, DialogRoot_default as bJ, DialogTrigger_default as bK, DialogPortal_default as bL, useClipboard as bM, useCookie as bN, useLocalizedSettings as bO, __nuxt_component_1$2 as bP, _sfc_main$g as bQ, _sfc_main$o as bR, useDebounceFn as bS, refThrottled as bT, useActiveElement as bU, themeLayoutLoaders as bV, server as bW, useI18n as ba, injectTooltipProviderContext as bb, useTimeoutFn as bc, VisuallyHidden_default as bd, tryOnScopeDispose$1 as be, runtimeExtensionSettingPrefixes as bf, runtimeExtensionSettingKeys as bg, __nuxt_component_0$1 as bh, useState as bi, usePageFailureLog as bj, useRequestEvent as bk, useActiveTheme as bl, __nuxt_component_4$2 as bm, isPathLocaleAllowed as bn, themePageModules as bo, corePageModules as bp, pageLayoutMeta as bq, useSeoMeta as br, useJsonLd as bs, useCustomerAuth as bt, usePageResourceState as bu, __nuxt_component_3$2 as bv, derivePostAvailableLocales as bw, createError as bx, useCollectionPageJsonLd as by, setInterval as bz, useAdminPermissions as c, useSettings as d, _sfc_main$X as e, _sfc_main$s as f, _sfc_main$D as g, _sfc_main$E as h, _sfc_main$L as i, useAppConfig as j, useComponentUI as k, useForwardPropsEmits as l, useFormField as m, _sfc_main$10 as n, useVModel as o, useForwardExpose as p, useFormControl as q, reactivePick as r, createContext as s, tv as t, useI18n$1 as u, useLocaleRouter as v, useLocale as w, usePortal as x, useFieldGroup as y, useComponentIcons as z };
 //# sourceMappingURL=server.mjs.map

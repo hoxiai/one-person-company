@@ -1,4 +1,4 @@
-import { d as defineEventHandler, c as getRequestLocale, g as getQuery, aZ as getUserSession, en as getCookie, e as createError, Q as orders, b as db, x as users, q as products } from '../../nitro/nitro.mjs';
+import { d as defineEventHandler, c as getRequestLocale, g as getQuery, aZ as getUserSession, ej as getCookie, e as createError, Q as orders, b as db, x as users, q as products } from '../../nitro/nitro.mjs';
 import { or, eq, count, desc } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

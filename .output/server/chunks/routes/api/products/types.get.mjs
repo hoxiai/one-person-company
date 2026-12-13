@@ -1,4 +1,4 @@
-import { gu as defineCachedEventHandler, b as db, q as products } from '../../../nitro/nitro.mjs';
+import { gq as defineCachedEventHandler, b as db, q as products } from '../../../nitro/nitro.mjs';
 import { and, eq } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

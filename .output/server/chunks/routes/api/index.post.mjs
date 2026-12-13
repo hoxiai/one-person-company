@@ -1,4 +1,4 @@
-import { d as defineEventHandler, fl as getRequestIP, fm as checkCommentRateLimit, e as createError, aZ as getUserSession, r as readBody, b as db, d$ as oauthAccounts, fn as sanitizeComment, fo as getRequestHeader, y as settings, K as comments, L as syncPostCommentCount, M as getCommentAvatarUrl } from '../../nitro/nitro.mjs';
+import { d as defineEventHandler, fh as getRequestIP, fi as checkCommentRateLimit, e as createError, aZ as getUserSession, r as readBody, b as db, dX as oauthAccounts, fj as sanitizeComment, fk as getRequestHeader, y as settings, K as comments, L as syncPostCommentCount, M as getCommentAvatarUrl } from '../../nitro/nitro.mjs';
 import { and, eq } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

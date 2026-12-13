@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import { d as defineEventHandler, dK as setResponseHeader, c as getRequestLocale, g as getQuery, gE as normalizeImageProxyUrl, dy as getHeader, fC as setResponseStatus, gF as fetchPublicProxyImage, e as createError } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, dK as setResponseHeader, c as getRequestLocale, g as getQuery, gB as normalizeImageProxyUrl, dy as getHeader, fy as setResponseStatus, gC as fetchPublicProxyImage, e as createError } from '../../../nitro/nitro.mjs';
 import 'drizzle-orm';
 import 'node:http2';
 import 'node:fs';

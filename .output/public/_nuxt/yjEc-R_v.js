@@ -1,0 +1,1 @@
+import{p as r}from"./DWoYnw8D.js";import{m as s,aK as e}from"./CTTch6IO.js";import"./nr3ZW0GE.js";import"./DpSqjn9J.js";import"./CfYFMnge.js";const c=s({__name:"subscriptions",async setup(a){let t,o;return[t,o]=e(()=>r("/admin/products?tab=subscriptions",{replace:!0})),await t,o(),()=>{}}});export{c as default};

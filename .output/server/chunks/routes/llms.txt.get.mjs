@@ -1,4 +1,4 @@
-import { d as defineEventHandler, hd as collectGeoCorpus, hf as renderLlmsTxt, aY as setHeader, e as createError } from '../nitro/nitro.mjs';
+import { d as defineEventHandler, hh as collectGeoCorpus, hj as renderLlmsTxt, aY as setHeader, e as createError } from '../nitro/nitro.mjs';
 import 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

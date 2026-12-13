@@ -1,5 +1,5 @@
 import { createRenderer, getRequestDependencies, getPreloadLinks, getPrefetchLinks } from 'vue-bundle-renderer/runtime';
-import { hq as buildAssetsURL, eN as useRuntimeConfig, hr as getResponseStatusText, hs as getResponseStatus, ht as defineRenderHandler, hu as publicAssetsURL, g as getQuery, e as createError, hv as destr, hw as getRouteRules, hx as joinURL, hy as useNitroApp } from '../nitro/nitro.mjs';
+import { hv as buildAssetsURL, eR as useRuntimeConfig, hw as getResponseStatusText, hx as getResponseStatus, hy as defineRenderHandler, hz as publicAssetsURL, g as getQuery, e as createError, hA as destr, hB as getRouteRules, hC as joinURL, hD as useNitroApp } from '../nitro/nitro.mjs';
 import { renderToString } from 'vue/server-renderer';
 import { createHead as createHead$1, propsToString, renderSSRHead } from 'unhead/server';
 import { stringify, uneval } from 'devalue';

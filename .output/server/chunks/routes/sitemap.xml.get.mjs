@@ -1,4 +1,4 @@
-import { d as defineEventHandler, ct as resolveServerSeoContext, g as getQuery, hk as generateAdaptiveSitemapXml, cD as seoRouteRegistry, hl as getSeoManifest, hm as collectSeoContentEntries, cC as classifySeoRoute, aY as setHeader, e as createError } from '../nitro/nitro.mjs';
+import { d as defineEventHandler, ct as resolveServerSeoContext, g as getQuery, ho as generateAdaptiveSitemapXml, cD as seoRouteRegistry, hp as getSeoManifest, hq as collectSeoContentEntries, cC as classifySeoRoute, aY as setHeader, e as createError } from '../nitro/nitro.mjs';
 import 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

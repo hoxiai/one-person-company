@@ -1,4 +1,4 @@
-import { gq as defineCachedEventHandler, f as getRouterParam, c as getRequestLocale, e as createError, b as db, q as products, dy as getHeader, gw as isBotUserAgent } from '../../../nitro/nitro.mjs';
+import { gu as defineCachedEventHandler, f as getRouterParam, c as getRequestLocale, e as createError, b as db, q as products, dy as getHeader, gA as isBotUserAgent } from '../../../nitro/nitro.mjs';
 import { createHash } from 'node:crypto';
 import { and, eq, ne, sql } from 'drizzle-orm';
 import 'node:http2';

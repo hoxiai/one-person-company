@@ -1,4 +1,4 @@
-import { d as defineEventHandler, c as getRequestLocale, dV as readFormData, e as createError } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, c as getRequestLocale, dY as readFormData, e as createError, dV as resolveUploadObjectStorageConfig, dZ as putUploadObject } from '../../../nitro/nitro.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -80,9 +80,33 @@ const index_post = defineEventHandler(async (event) => {
     }
   }
   const urls = [];
+  const useObjectStorage = Boolean(resolveUploadObjectStorageConfig());
   for (const file of files) {
     if (!file.size) continue;
     const safeExt = resolveSafeExtension(file.name || "", file.type || "");
+    if (useObjectStorage) {
+      const timestamp2 = Date.now();
+      const hash2 = crypto.randomBytes(8).toString("hex");
+      const uniqueName2 = `${timestamp2}-${hash2}.${safeExt}`;
+      const buffer2 = Buffer.from(await file.arrayBuffer());
+      try {
+        const stored = await putUploadObject({
+          key: `uploads/${uniqueName2}`,
+          bytes: buffer2,
+          contentType: file.type || void 0
+        });
+        if (stored) {
+          urls.push(stored.url);
+          continue;
+        }
+      } catch (error) {
+        console.error("[admin/upload] Object storage upload failed:", error);
+        throw createError({
+          statusCode: 502,
+          message: locale === "zh" ? "\u4E0A\u4F20\u5230\u5BF9\u8C61\u5B58\u50A8\u5931\u8D25" : "Failed to upload file to object storage"
+        });
+      }
+    }
     if (process.env.NUXT_HUB_BLOB || typeof hubBlob === "function") {
       try {
         const timestamp2 = Date.now();

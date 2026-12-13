@@ -1,4 +1,4 @@
-import { d as defineEventHandler, aY as setHeader, f as getRouterParam, fy as setResponseStatus, b as db, Q as orders } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, aY as setHeader, f as getRouterParam, fC as setResponseStatus, b as db, Q as orders } from '../../../nitro/nitro.mjs';
 import { eq } from 'drizzle-orm';
 import postHandler from './_order_id_.post.mjs';
 import 'node:crypto';

@@ -1,4 +1,4 @@
-import { d as defineEventHandler, fw as applyMcpPublicCors, fx as resolveMcpServerOrigin, hc as MCP_SUPPORTED_SCOPES } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, fA as applyMcpPublicCors, fB as resolveMcpServerOrigin, hg as MCP_SUPPORTED_SCOPES } from '../../../nitro/nitro.mjs';
 import 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

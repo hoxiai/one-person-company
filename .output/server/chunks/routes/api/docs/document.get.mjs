@@ -1,4 +1,4 @@
-import { d as defineEventHandler, ct as resolveServerSeoContext, cD as seoRouteRegistry, cC as classifySeoRoute, e as createError, g as getQuery, c as getRequestLocale, fp as queryCollection } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, ct as resolveServerSeoContext, cD as seoRouteRegistry, cC as classifySeoRoute, e as createError, g as getQuery, c as getRequestLocale, ft as queryCollection } from '../../../nitro/nitro.mjs';
 import 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

@@ -1,4 +1,4 @@
-import { d as defineEventHandler, eW as requireUserSession, b as db, dY as userTokens, dZ as apiTokenScope, fL as MCP_SCOPE_DEFINITIONS } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, e_ as requireUserSession, b as db, e0 as userTokens, e1 as apiTokenScope, fP as MCP_SCOPE_DEFINITIONS } from '../../../nitro/nitro.mjs';
 import { desc } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

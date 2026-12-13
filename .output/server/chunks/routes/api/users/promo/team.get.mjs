@@ -1,4 +1,4 @@
-import { d as defineEventHandler, c as getRequestLocale, eN as requireUserSession, e as createError, gT as listUserPromoTeam } from '../../../../nitro/nitro.mjs';
+import { d as defineEventHandler, c as getRequestLocale, eW as requireUserSession, e as createError, h2 as listUserPromoTeam } from '../../../../nitro/nitro.mjs';
 import 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

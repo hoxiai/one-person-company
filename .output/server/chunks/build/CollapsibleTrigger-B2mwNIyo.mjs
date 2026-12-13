@@ -1,4 +1,4 @@
-import { o as useVModel, p as useForwardExpose, P as Primitive, H as useId, bF as useEventListener$1, Q as Presence_default, s as createContext } from './server.mjs';
+import { o as useVModel, p as useForwardExpose, P as Primitive, H as useId, bE as useEventListener$1, Q as Presence_default, s as createContext } from './server.mjs';
 import { defineComponent, toRefs, openBlock, createBlock, unref, withCtx, renderSlot, ref, computed, watch, nextTick, createVNode, mergeProps, createCommentVNode } from 'vue';
 
 const [injectCollapsibleRootContext, provideCollapsibleRootContext] = createContext("CollapsibleRoot");

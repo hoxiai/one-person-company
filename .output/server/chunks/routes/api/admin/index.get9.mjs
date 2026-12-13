@@ -1,5 +1,5 @@
 import { desc } from 'drizzle-orm';
-import { d as defineEventHandler, g as getQuery, bR as normalizeAppKey, bS as normalizeReleaseChannel, b as db, bW as releases, bX as mapDbRowToReleaseEntry, bY as compareSemVer, bZ as listReleaseApps } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, g as getQuery, bS as normalizeAppKey, bT as normalizeReleaseChannel, b as db, bX as releases, bY as mapDbRowToReleaseEntry, bZ as compareSemVer, b_ as listReleaseApps } from '../../../nitro/nitro.mjs';
 import 'node:crypto';
 import 'node:http2';
 import 'node:fs';

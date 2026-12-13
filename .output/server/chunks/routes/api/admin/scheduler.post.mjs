@@ -1,4 +1,4 @@
-import { d as defineEventHandler, c as getRequestLocale, r as readBody, e as createError, c8 as isSafeInternalSchedulerPath, c9 as saveSchedulerJobs, ca as loadSchedulerJobs, cb as runSchedulerJob } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, c as getRequestLocale, r as readBody, e as createError, c9 as isSafeInternalSchedulerPath, ca as saveSchedulerJobs, cb as loadSchedulerJobs, cc as runSchedulerJob } from '../../../nitro/nitro.mjs';
 import 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

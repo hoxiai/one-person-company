@@ -36,7 +36,7 @@ import 'jose';
 import 'node:child_process';
 
 const sync_post = defineEventHandler(async (event) => {
-  const body = await readBody(event);
+  const body = await readBody(event).catch(() => null) || {};
   const targetType = String(body.targetType || "post").trim();
   const targetId = String(body.targetId || "").trim();
   const source = String(body.source || "v2ex").trim().toLowerCase();
@@ -50,19 +50,22 @@ const sync_post = defineEventHandler(async (event) => {
   if (!targetId) {
     throw createError({
       statusCode: 400,
-      statusMessage: "targetId \u4E0D\u80FD\u4E3A\u7A7A\uFF08\u5982\u6587\u7AE0 slug \u6216\u6A21\u578B slug\uFF09"
+      statusMessage: "Bad Request",
+      message: "targetId \u4E0D\u80FD\u4E3A\u7A7A\uFF08\u5982\u6587\u7AE0 slug \u6216\u6A21\u578B slug\uFF09"
     });
   }
   if (!topicIdOrUrl && !rawPayload) {
     throw createError({
       statusCode: 400,
-      statusMessage: "\u8BF7\u63D0\u4F9B\u5916\u90E8\u8BDD\u9898\u94FE\u63A5/ID \u6216\u76F4\u63A5\u7C98\u8D34\u6570\u636E"
+      statusMessage: "Bad Request",
+      message: "\u8BF7\u63D0\u4F9B\u5916\u90E8\u8BDD\u9898\u94FE\u63A5/ID \u6216\u76F4\u63A5\u7C98\u8D34\u6570\u636E"
     });
   }
   if (source !== "v2ex" && source !== "linuxdo") {
     throw createError({
       statusCode: 400,
-      statusMessage: `\u6682\u4E0D\u652F\u6301\u7684\u6570\u636E\u6E90: ${source}\uFF0C\u5F53\u524D\u652F\u6301 'v2ex' \u4E0E 'linuxdo'`
+      statusMessage: "Bad Request",
+      message: `\u6682\u4E0D\u652F\u6301\u7684\u6570\u636E\u6E90: ${source}\uFF0C\u5F53\u524D\u652F\u6301 'v2ex' \u4E0E 'linuxdo'`
     });
   }
   try {

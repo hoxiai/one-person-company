@@ -1,4 +1,4 @@
-import { d as defineEventHandler, as as resolveClientIp, at as checkIpRateLimit, e as createError, aZ as getUserSession, eb as getCookie, r as readBody, A as normalizeTicketAttachments, b as db, v as tickets, fj as TICKET_RESUMABLE_STATUSES, z as ticketMessages, fk as diagnoseTicketIssue, fh as resolveTicketStatusOnCustomerReply, fi as notifyCustomerMessage } from '../../nitro/nitro.mjs';
+import { d as defineEventHandler, as as resolveClientIp, at as checkIpRateLimit, e as createError, aZ as getUserSession, ej as getCookie, r as readBody, A as normalizeTicketAttachments, b as db, v as tickets, fs as TICKET_RESUMABLE_STATUSES, z as ticketMessages, ft as diagnoseTicketIssue, fq as resolveTicketStatusOnCustomerReply, fr as notifyCustomerMessage } from '../../nitro/nitro.mjs';
 import crypto from 'node:crypto';
 import { eq, and, or, inArray, desc, asc } from 'drizzle-orm';
 import 'node:http2';

@@ -1,4 +1,4 @@
-import { d as defineEventHandler, g as getQuery, bO as getMasterAgentTeamReport } from '../../../../nitro/nitro.mjs';
+import { d as defineEventHandler, g as getQuery, bP as getMasterAgentTeamReport } from '../../../../nitro/nitro.mjs';
 import 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

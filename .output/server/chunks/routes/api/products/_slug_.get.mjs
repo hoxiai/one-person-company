@@ -1,6 +1,6 @@
-import { gh as defineCachedEventHandler, f as getRouterParam, c as getRequestLocale, e as createError, b as db, q as products, dq as getHeader, gl as isBotUserAgent } from '../../../nitro/nitro.mjs';
+import { gq as defineCachedEventHandler, f as getRouterParam, c as getRequestLocale, e as createError, b as db, q as products, dy as getHeader, gw as isBotUserAgent } from '../../../nitro/nitro.mjs';
+import { createHash } from 'node:crypto';
 import { and, eq, ne, sql } from 'drizzle-orm';
-import 'node:crypto';
 import 'node:http2';
 import 'node:fs';
 import 'zod';
@@ -73,9 +73,11 @@ const _slug__get = defineCachedEventHandler(async (event) => {
 }, {
   maxAge: 60,
   // 1 minute
-  swr: true,
+  // An expired public response must not be served after a visibility change.
+  swr: false,
   name: "product-detail",
-  getKey: (event) => getRouterParam(event, "slug") || "unknown"
+  // Nitro strips non-word characters from custom keys (e.g. pro-plan vs proplan).
+  getKey: (event) => createHash("sha256").update(getRouterParam(event, "slug") || "").digest("hex")
 });
 
 export { _slug__get as default };

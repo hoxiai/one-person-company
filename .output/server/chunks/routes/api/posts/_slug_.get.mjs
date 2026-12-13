@@ -1,6 +1,6 @@
-import { gh as defineCachedEventHandler, f as getRouterParam, gi as resolvePostRequestLocaleHint, c as getRequestLocale, e as createError, b as db, bp as posts, dq as getHeader, gl as isBotUserAgent, bv as postCategories, gj as resolvePostLocaleContext, gk as localizePostCategory } from '../../../nitro/nitro.mjs';
-import { and, or, eq, sql } from 'drizzle-orm';
-import 'node:crypto';
+import { gq as defineCachedEventHandler, f as getRouterParam, gr as resolvePostRequestLocaleHint, eN as useRuntimeConfig, c as getRequestLocale, e as createError, gu as resolveActivePost, gv as loadBlogProjector, ct as resolveServerSeoContext, dy as getHeader, gw as isBotUserAgent, b as db, bp as posts, bw as postCategories, gs as resolvePostLocaleContext, gt as localizePostCategory } from '../../../nitro/nitro.mjs';
+import { createHash } from 'node:crypto';
+import { sql, eq } from 'drizzle-orm';
 import 'node:http2';
 import 'node:fs';
 import 'zod';
@@ -42,12 +42,9 @@ const _slug__get = defineCachedEventHandler(async (event) => {
   if (!slug) {
     throw createError({ statusCode: 400, message: locale === "zh" ? "\u7F3A\u5C11\u6587\u7AE0 slug" : "Missing post slug" });
   }
-  let postList = await db.select().from(posts).where(and(or(eq(posts.slug, slug), eq(posts.key, slug)), eq(posts.isActive, true))).limit(1);
-  if (!postList[0] && /-en$/i.test(slug) && slug.length > 3) {
-    const baseSlug = slug.replace(/-en$/i, "");
-    postList = await db.select().from(posts).where(and(or(eq(posts.slug, baseSlug), eq(posts.key, baseSlug)), eq(posts.isActive, true), eq(posts.type, "blog"))).limit(1);
-  }
-  const post = postList[0];
+  const { post: row } = await resolveActivePost(slug);
+  const project = (row == null ? void 0 : row.type) === "blog" ? await loadBlogProjector((await resolveServerSeoContext(event)).theme) : void 0;
+  const post = row && project ? project(row) : row;
   if (!post) {
     throw createError({ statusCode: 404, message: locale === "zh" ? "\u6587\u7AE0\u4E0D\u5B58\u5728" : "Post not found" });
   }
@@ -82,13 +79,16 @@ const _slug__get = defineCachedEventHandler(async (event) => {
 }, {
   maxAge: 60,
   // 1 minute
-  swr: true,
+  swr: false,
   name: "post-detail",
   varies: ["cookie", "accept-language", "referer", "x-apay-ssr-path", "host", "x-forwarded-host"],
   getKey: (event) => {
+    var _a;
     const slug = getRouterParam(event, "slug") || "unknown";
     const localeKey = resolvePostRequestLocaleHint(event);
-    return `${slug}-l-${localeKey}`;
+    const pub = typeof useRuntimeConfig === "function" ? (_a = useRuntimeConfig(event)) == null ? void 0 : _a.public : void 0;
+    const themeHint = String((pub == null ? void 0 : pub.apayActiveTheme) || (pub == null ? void 0 : pub.devTheme) || "");
+    return createHash("sha256").update(JSON.stringify(["v3", themeHint, slug, localeKey])).digest("hex");
   }
 });
 

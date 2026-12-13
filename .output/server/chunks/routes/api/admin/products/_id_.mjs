@@ -1,4 +1,4 @@
-import { d as defineEventHandler, c as getRequestLocale, f as getRouterParam, e as createError, b as db, q as products, r as readBody, bz as normalizeProductLocalePrices, bs as notifyIndexNowEntityChange, s as setAuditMeta } from '../../../../nitro/nitro.mjs';
+import { d as defineEventHandler, c as getRequestLocale, f as getRouterParam, e as createError, b as db, q as products, r as readBody, bA as normalizeProductLocalePrices, bs as notifyIndexNowEntityChange, bt as notifyBaiduEntityChange, s as setAuditMeta } from '../../../../nitro/nitro.mjs';
 import { eq } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
@@ -120,11 +120,11 @@ const _id_ = defineEventHandler(async (event) => {
     const [before] = await db.select({ name: products.name, price: products.price, isActive: products.isActive }).from(products).where(eq(products.id, parseInt(id))).limit(1);
     const updated = await db.update(products).set(updateData).where(eq(products.id, parseInt(id))).returning();
     const updatedProduct = updated[0];
-    if ((updatedProduct == null ? void 0 : updatedProduct.isActive) && updatedProduct.slug) {
-      notifyIndexNowEntityChange(event, {
-        entityType: "product",
-        slug: updatedProduct.slug
-      });
+    if ((updatedProduct == null ? void 0 : updatedProduct.isActive) && updatedProduct.status === "active" && updatedProduct.slug) {
+      const { slug, status, isActive } = updatedProduct;
+      const entity = { entityType: "product", slug, status, isActive };
+      notifyIndexNowEntityChange(event, entity);
+      notifyBaiduEntityChange(event, entity);
     }
     setAuditMeta(event, {
       summary: `Updated product "${(_a = before == null ? void 0 : before.name) != null ? _a : id}"`,

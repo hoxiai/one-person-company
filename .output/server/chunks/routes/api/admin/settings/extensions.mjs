@@ -1,4 +1,4 @@
-import { d as defineEventHandler, cc as extensionManifests, cd as readExtensionMigrationStatus, ce as readEnabledExtensionIds, e as createError, r as readBody, cf as migrateExtensionDatabase, s as setAuditMeta, cg as normalizeEnabledExtensionIds, b as db, y as settings, ch as ENABLED_EXTENSIONS_SETTING_KEY, bM as invalidatePublicSettingsCache } from '../../../../nitro/nitro.mjs';
+import { d as defineEventHandler, cd as extensionManifests, ce as readExtensionMigrationStatus, cf as readEnabledExtensionIds, e as createError, r as readBody, cg as migrateExtensionDatabase, s as setAuditMeta, ch as normalizeEnabledExtensionIds, b as db, y as settings, ci as ENABLED_EXTENSIONS_SETTING_KEY, bN as invalidatePublicSettingsCache } from '../../../../nitro/nitro.mjs';
 import { eq } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

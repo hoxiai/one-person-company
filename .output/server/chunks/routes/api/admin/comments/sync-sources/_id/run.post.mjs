@@ -39,11 +39,11 @@ const run_post = defineEventHandler(async (event) => {
   var _a;
   const id = parseInt(((_a = event.context.params) == null ? void 0 : _a.id) || "", 10);
   if (!id || id <= 0) {
-    throw createError({ statusCode: 400, statusMessage: "\u65E0\u6548\u7684\u540C\u6B65\u6E90 ID" });
+    throw createError({ statusCode: 400, statusMessage: "Bad Request", message: "\u65E0\u6548\u7684\u540C\u6B65\u6E90 ID" });
   }
   const [item] = await db.select().from(commentSyncSources).where(eq(commentSyncSources.id, id)).limit(1);
   if (!item) {
-    throw createError({ statusCode: 404, statusMessage: "\u672A\u627E\u5230\u8BE5\u540C\u6B65\u6E90\u914D\u7F6E" });
+    throw createError({ statusCode: 404, statusMessage: "Not Found", message: "\u672A\u627E\u5230\u8BE5\u540C\u6B65\u6E90\u914D\u7F6E" });
   }
   try {
     const res = await syncExternalComments({

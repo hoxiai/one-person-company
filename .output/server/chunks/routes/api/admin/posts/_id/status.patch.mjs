@@ -1,4 +1,4 @@
-import { d as defineEventHandler, c as getRequestLocale, f as getRouterParam, e as createError, r as readBody, b as db, bp as posts, bq as assertPostMutable, bs as notifyIndexNowEntityChange } from '../../../../../nitro/nitro.mjs';
+import { d as defineEventHandler, c as getRequestLocale, f as getRouterParam, e as createError, r as readBody, b as db, bp as posts, bq as assertPostMutable, bs as notifyIndexNowEntityChange, bt as notifyBaiduEntityChange } from '../../../../../nitro/nitro.mjs';
 import { eq } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
@@ -58,12 +58,14 @@ const status_patch = defineEventHandler(async (event) => {
   }
   const updatedPost = updated[0];
   if ((updatedPost == null ? void 0 : updatedPost.isActive) && updatedPost.type === "blog" && updatedPost.slug) {
-    notifyIndexNowEntityChange(event, {
+    const notifyPayload = {
       entityType: "post",
       slug: updatedPost.slug,
       locale: updatedPost.locale,
       metaData: updatedPost.metaData
-    });
+    };
+    notifyIndexNowEntityChange(event, notifyPayload);
+    notifyBaiduEntityChange(event, notifyPayload);
   }
   return {
     code: 0,

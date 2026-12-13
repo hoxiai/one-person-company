@@ -1,4 +1,4 @@
-import { d as defineEventHandler, as as resolveClientIp, at as checkIpRateLimit, e as createError, aZ as getUserSession, eb as getCookie, dE as uploadTicketAttachment } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, as as resolveClientIp, at as checkIpRateLimit, e as createError, aZ as getUserSession, ej as getCookie, dM as uploadTicketAttachment } from '../../../nitro/nitro.mjs';
 import crypto from 'node:crypto';
 import 'drizzle-orm';
 import 'node:http2';

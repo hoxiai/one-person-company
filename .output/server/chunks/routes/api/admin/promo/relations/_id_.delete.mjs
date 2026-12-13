@@ -1,4 +1,4 @@
-import { d as defineEventHandler, f as getRouterParam, bK as disablePromoAgentRelation } from '../../../../../nitro/nitro.mjs';
+import { d as defineEventHandler, f as getRouterParam, bL as disablePromoAgentRelation } from '../../../../../nitro/nitro.mjs';
 import 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

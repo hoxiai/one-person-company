@@ -1,4 +1,4 @@
-import { d as defineEventHandler, g as getQuery, q as products, b as db, p as cards, X as subscriptions, r as readBody, e as createError, c as getRequestLocale, bz as normalizeProductLocalePrices, bs as notifyIndexNowEntityChange } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, g as getQuery, q as products, b as db, p as cards, X as subscriptions, r as readBody, e as createError, c as getRequestLocale, bA as normalizeProductLocalePrices, bs as notifyIndexNowEntityChange, bt as notifyBaiduEntityChange } from '../../../nitro/nitro.mjs';
 import { or, like, sql, and, eq, count, desc } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
@@ -172,11 +172,11 @@ const index = defineEventHandler(async (event) => {
     }
     const created = await db.insert(products).values(insertData).returning();
     const createdProduct = created[0];
-    if ((createdProduct == null ? void 0 : createdProduct.isActive) && createdProduct.slug) {
-      notifyIndexNowEntityChange(event, {
-        entityType: "product",
-        slug: createdProduct.slug
-      });
+    if ((createdProduct == null ? void 0 : createdProduct.isActive) && createdProduct.status === "active" && createdProduct.slug) {
+      const { slug, status, isActive } = createdProduct;
+      const entity = { entityType: "product", slug, status, isActive };
+      notifyIndexNowEntityChange(event, entity);
+      notifyBaiduEntityChange(event, entity);
     }
     return created;
   }

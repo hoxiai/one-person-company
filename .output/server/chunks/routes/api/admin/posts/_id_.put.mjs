@@ -1,4 +1,4 @@
-import { d as defineEventHandler, c as getRequestLocale, f as getRouterParam, e as createError, r as readBody, b as db, bp as posts, bq as assertPostMutable, br as normalizePostLocale, bs as notifyIndexNowEntityChange, bt as notifySubscribersOnPostPublished, bu as findUniqueViolation } from '../../../../nitro/nitro.mjs';
+import { d as defineEventHandler, c as getRequestLocale, f as getRouterParam, e as createError, r as readBody, b as db, bp as posts, bq as assertPostMutable, br as normalizePostLocale, bs as notifyIndexNowEntityChange, bt as notifyBaiduEntityChange, bu as notifySubscribersOnPostPublished, bv as findUniqueViolation } from '../../../../nitro/nitro.mjs';
 import { eq } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
@@ -89,12 +89,14 @@ const _id__put = defineEventHandler(async (event) => {
     const result = await db.update(posts).set(postData).where(eq(posts.id, parseInt(id))).returning();
     const updatedPost = result[0];
     if (updatedPost && updatedPost.isActive && postType === "blog" && updatedPost.slug) {
-      notifyIndexNowEntityChange(event, {
+      const notifyPayload = {
         entityType: "post",
         slug: updatedPost.slug,
         locale: updatedPost.locale,
         metaData: updatedPost.metaData
-      });
+      };
+      notifyIndexNowEntityChange(event, notifyPayload);
+      notifyBaiduEntityChange(event, notifyPayload);
     }
     let newsletterResult = null;
     if (updatedPost && updatedPost.isActive && postType === "blog" && Boolean(body.notifySubscribers)) {

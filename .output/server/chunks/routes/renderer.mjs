@@ -1,5 +1,5 @@
 import { createRenderer, getRequestDependencies, getPreloadLinks, getPrefetchLinks } from 'vue-bundle-renderer/runtime';
-import { hd as buildAssetsURL, eE as useRuntimeConfig, he as getResponseStatusText, hf as getResponseStatus, hg as defineRenderHandler, hh as publicAssetsURL, g as getQuery, e as createError, hi as destr, hj as getRouteRules, hk as joinURL, hl as useNitroApp } from '../nitro/nitro.mjs';
+import { hq as buildAssetsURL, eN as useRuntimeConfig, hr as getResponseStatusText, hs as getResponseStatus, ht as defineRenderHandler, hu as publicAssetsURL, g as getQuery, e as createError, hv as destr, hw as getRouteRules, hx as joinURL, hy as useNitroApp } from '../nitro/nitro.mjs';
 import { renderToString } from 'vue/server-renderer';
 import { createHead as createHead$1, propsToString, renderSSRHead } from 'unhead/server';
 import { stringify, uneval } from 'devalue';
@@ -106,7 +106,7 @@ const appId = "nuxt-app";
 const APP_ROOT_OPEN_TAG = `<${appRootTag}${propsToString(appRootAttrs)}>`;
 const APP_ROOT_CLOSE_TAG = `</${appRootTag}>`;
 // @ts-expect-error file will be produced after app build
-const getServerEntry = () => import('../build/server.mjs').then(function (n) { return n.bW; }).then((r) => r.default || r);
+const getServerEntry = () => import('../build/server.mjs').then(function (n) { return n.bV; }).then((r) => r.default || r);
 // @ts-expect-error file will be produced after app build
 const getPrecomputedDependencies = () => import('../build/client.precomputed.mjs').then((r) => r.default || r).then((r) => typeof r === "function" ? r() : r);
 // -- SSR Renderer --

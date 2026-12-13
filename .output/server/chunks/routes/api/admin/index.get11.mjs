@@ -1,4 +1,4 @@
-import { d as defineEventHandler, g as getQuery, dw as ticketHasUnreadMessages, u as parseTicketStatusFilter, v as tickets, x as users, b as db, w as ticketReadColumns, z as ticketMessages, A as normalizeTicketAttachments, B as ticketUnreadCounts, C as serializeTicketReadState, dx as createEmptyTicketStatusSummary } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, g as getQuery, dE as ticketHasUnreadMessages, u as parseTicketStatusFilter, v as tickets, x as users, b as db, w as ticketReadColumns, z as ticketMessages, A as normalizeTicketAttachments, B as ticketUnreadCounts, C as serializeTicketReadState, dF as createEmptyTicketStatusSummary } from '../../../nitro/nitro.mjs';
 import { eq, inArray, or, like, and, desc, count } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

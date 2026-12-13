@@ -1,6 +1,6 @@
-import { gh as defineCachedEventHandler, g as getQuery, gi as resolvePostRequestLocaleHint, bp as posts, gj as resolvePostLocaleContext, b as db, bv as postCategories, gk as localizePostCategory, gm as localizePostRecord } from '../../nitro/nitro.mjs';
-import { eq, or, isNull, like, and, count, desc, asc, inArray } from 'drizzle-orm';
-import 'node:crypto';
+import { gq as defineCachedEventHandler, g as getQuery, gr as resolvePostRequestLocaleHint, eN as useRuntimeConfig, bp as posts, gs as resolvePostLocaleContext, b as db, bw as postCategories, cK as filterPostTargetLocales, gt as localizePostCategory, gv as loadBlogProjector, ct as resolveServerSeoContext, gx as localizePostRecord } from '../../nitro/nitro.mjs';
+import { createHash } from 'node:crypto';
+import { eq, or, like, and, desc, asc, inArray, count } from 'drizzle-orm';
 import 'node:http2';
 import 'node:fs';
 import 'zod';
@@ -56,15 +56,6 @@ const index_get = defineCachedEventHandler(async (event) => {
   let localeContext = null;
   if (effectiveType === "blog") {
     localeContext = await resolvePostLocaleContext(event, query.locale);
-    if (localeContext.isMultiLocaleEnabled) {
-      conditions.push(
-        or(
-          isNull(posts.locale),
-          eq(posts.locale, ""),
-          eq(posts.locale, localeContext.locale)
-        )
-      );
-    }
   }
   if (postKey) {
     conditions.push(or(eq(posts.key, postKey), like(posts.key, `${postKey}%`)));
@@ -78,8 +69,6 @@ const index_get = defineCachedEventHandler(async (event) => {
     conditions.push(eq(posts.categoryId, categoryId));
   }
   const whereClause = and(...conditions);
-  const totalResult = await db.select({ value: count() }).from(posts).where(whereClause);
-  const total = ((_d = totalResult[0]) == null ? void 0 : _d.value) || 0;
   let orderClause = desc(posts.createdAt);
   if (order === "sort_asc") {
     orderClause = asc(posts.sort);
@@ -110,12 +99,31 @@ const index_get = defineCachedEventHandler(async (event) => {
     comments: posts.comments,
     createdAt: posts.createdAt,
     updatedAt: posts.updatedAt,
-    metaData: posts.metaData
+    metaData: posts.metaData,
+    ...includeContent ? { content: posts.content } : {}
   };
-  if (includeContent) {
-    selectFields.content = posts.content;
+  let total = 0;
+  let result = [];
+  if (effectiveType === "blog" && (localeContext == null ? void 0 : localeContext.isMultiLocaleEnabled)) {
+    const candidates = await db.select({ id: posts.id, locale: posts.locale, metaData: posts.metaData }).from(posts).where(whereClause).orderBy(orderClause);
+    const targetLocaleList = [{ code: localeContext.locale }];
+    const matchedIds = candidates.filter((row) => filterPostTargetLocales(targetLocaleList, row.locale, row.metaData).length > 0).map((row) => row.id);
+    total = matchedIds.length;
+    const pageIds = matchedIds.slice(offset, offset + pageSize);
+    if (pageIds.length > 0) {
+      const fetched = [];
+      for (let i = 0; i < pageIds.length; i += 90) {
+        const batch = await db.select(selectFields).from(posts).where(inArray(posts.id, pageIds.slice(i, i + 90)));
+        fetched.push(...batch);
+      }
+      const byId = new Map(fetched.map((row) => [row.id, row]));
+      result = pageIds.map((id) => byId.get(id)).filter((row) => Boolean(row));
+    }
+  } else {
+    const totalResult = await db.select({ value: count() }).from(posts).where(whereClause);
+    total = ((_d = totalResult[0]) == null ? void 0 : _d.value) || 0;
+    result = await db.select(selectFields).from(posts).where(whereClause).orderBy(orderClause).limit(pageSize).offset(offset);
   }
-  const result = await db.select(selectFields).from(posts).where(whereClause).orderBy(orderClause).limit(pageSize).offset(offset);
   const effectiveLocale = (localeContext == null ? void 0 : localeContext.locale) || ((_e = await resolvePostLocaleContext(event, query.locale)) == null ? void 0 : _e.locale) || "en";
   const categoryIds = Array.from(new Set(result.map((row) => row.categoryId).filter((id) => typeof id === "number")));
   let categoryMap = /* @__PURE__ */ new Map();
@@ -123,9 +131,11 @@ const index_get = defineCachedEventHandler(async (event) => {
     const rows = await db.select().from(postCategories).where(inArray(postCategories.id, categoryIds));
     categoryMap = new Map(rows.map((row) => [row.id, localizePostCategory(row, effectiveLocale)]));
   }
+  const project = result.some((row) => row.type === "blog") ? await loadBlogProjector((await resolveServerSeoContext(event)).theme) : void 0;
   return {
     data: result.map((row) => {
-      const localizedRow = localizePostRecord(row, effectiveLocale, { includeContent });
+      const publicRow = row.type === "blog" && project ? project(row) : row;
+      const localizedRow = localizePostRecord(publicRow, effectiveLocale, { includeContent });
       return {
         ...localizedRow,
         category: row.categoryId != null ? categoryMap.get(row.categoryId) || null : null
@@ -142,9 +152,23 @@ const index_get = defineCachedEventHandler(async (event) => {
   name: "posts-list",
   varies: ["cookie", "accept-language", "referer", "x-apay-ssr-path", "host", "x-forwarded-host"],
   getKey: (event) => {
+    var _a;
     const query = getQuery(event);
     const localeKey = resolvePostRequestLocaleHint(event, query.locale);
-    return `posts-${query.type || ""}-l-${localeKey}-k-${query.key || ""}-cat-${query.category || ""}-c-${query.include_content || query.content || "0"}-o-${query.order || ""}-page-${query.page || 1}-size-${query.pageSize || 12}`;
+    const pub = typeof useRuntimeConfig === "function" ? (_a = useRuntimeConfig(event)) == null ? void 0 : _a.public : void 0;
+    const themeHint = String((pub == null ? void 0 : pub.apayActiveTheme) || (pub == null ? void 0 : pub.devTheme) || "");
+    return createHash("sha256").update(JSON.stringify([
+      "posts-v3",
+      themeHint,
+      String(query.type || ""),
+      localeKey,
+      String(query.key || ""),
+      String(query.category || ""),
+      String(query.include_content || query.content || "0"),
+      String(query.order || ""),
+      String(query.page || 1),
+      String(query.pageSize || 12)
+    ])).digest("hex");
   }
 });
 

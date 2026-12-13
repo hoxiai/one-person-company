@@ -1,0 +1,1 @@
+import{b as e}from"./BYNMmH4x.js";import{l as n,x as r,a as i}from"./CTTch6IO.js";function c(){const o=r("unknown");n(()=>{const t=navigator.userAgentData;o.value=e(navigator.userAgent,t?.platform||navigator.platform,navigator.maxTouchPoints)});const a=i(()=>o.value==="ios"||o.value==="android");return{device:o,isMobile:a}}export{c as u};

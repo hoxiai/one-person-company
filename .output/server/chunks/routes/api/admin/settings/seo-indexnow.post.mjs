@@ -1,4 +1,4 @@
-import { d as defineEventHandler, r as readBody, cF as collectAllPublicIndexNowUrls, cC as submitIndexNowUrls } from '../../../../nitro/nitro.mjs';
+import { d as defineEventHandler, cN as resolveAdminPushUrls, r as readBody, cH as submitIndexNowUrls } from '../../../../nitro/nitro.mjs';
 import 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
@@ -36,12 +36,8 @@ import 'jose';
 import 'node:child_process';
 
 const seoIndexnow_post = defineEventHandler(async (event) => {
-  const body = await readBody(event).catch(() => ({}));
-  const customUrls = Array.isArray(body == null ? void 0 : body.urls) ? body.urls.map((item) => String(item || "").trim()).filter(Boolean) : [];
-  const urls = customUrls.length > 0 ? customUrls : await collectAllPublicIndexNowUrls(event);
-  const result = await submitIndexNowUrls(event, urls, {
-    reason: customUrls.length > 0 ? "admin_custom_push" : "admin_full_site_push"
-  });
+  const { urls, reason } = await resolveAdminPushUrls(event, await readBody(event));
+  const result = await submitIndexNowUrls(event, urls, { reason });
   return {
     code: result.ok ? 0 : 1,
     data: result,

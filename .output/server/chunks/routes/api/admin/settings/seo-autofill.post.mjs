@@ -1,4 +1,4 @@
-import { d as defineEventHandler, r as readBody, b as db, q as products, bp as posts, y as settings, cs as resolveServerSeoContext, cB as generateEntityGeoCitations, bs as notifyIndexNowEntityChange, bq as assertPostMutable, cu as normalizeGeoKeySpecs, cv as normalizeGeoFaqs, cw as normalizeGeoRelatedLinks, cy as isPostFrozen, cC as submitIndexNowUrls, cz as classifySeoRoute, cD as filterPostTargetLocales, cE as localeSeoUrl, cA as seoRouteRegistry } from '../../../../nitro/nitro.mjs';
+import { d as defineEventHandler, r as readBody, e as createError, b as db, q as products, bp as posts, y as settings, ct as resolveServerSeoContext, cu as resolveThemeBlogSource, cE as loadThemeAllowedPostEntries, cF as generateEntityGeoCitations, bs as notifyIndexNowEntityChange, bt as notifyBaiduEntityChange, bq as assertPostMutable, cx as normalizeGeoKeySpecs, cy as normalizeGeoFaqs, cz as normalizeGeoRelatedLinks, cB as isPostFrozen, cG as readIndexNowConfig, cH as submitIndexNowUrls, cI as readBaiduPushConfig, cJ as submitBaiduPushUrls, cC as classifySeoRoute, cK as filterPostTargetLocales, cL as resolveSitemapEntryLocales, cM as localeSeoUrl, cD as seoRouteRegistry } from '../../../../nitro/nitro.mjs';
 import { and, eq, desc } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
@@ -49,33 +49,36 @@ const parseMetaObject = (raw) => {
   return {};
 };
 const seoAutofill_post = defineEventHandler(async (event) => {
-  var _a, _b, _c, _d;
+  var _a, _b, _c, _d, _e;
   const body = await readBody(event).catch(() => ({}));
   const mode = String((body == null ? void 0 : body.mode) || "preview").trim();
+  const page = Number((_a = body == null ? void 0 : body.page) != null ? _a : 1);
+  if (!Number.isSafeInteger(page) || page < 1 || page > 1e7) throw createError({ statusCode: 400, statusMessage: "Invalid audit page" });
+  const offset = (page - 1) * 200;
   const [activeProducts, activePosts, settingRows, seoCtx] = await Promise.all([
-    db.select().from(products).where(and(eq(products.isActive, true), eq(products.status, "active"))).orderBy(desc(products.id)).limit(200).catch(() => []),
-    db.select().from(posts).where(and(eq(posts.isActive, true), eq(posts.type, "blog"))).orderBy(desc(posts.id)).limit(200).catch(() => []),
+    db.select().from(products).where(and(eq(products.isActive, true), eq(products.status, "active"))).orderBy(desc(products.id)).limit(200).offset(offset),
+    db.select().from(posts).where(and(eq(posts.isActive, true), eq(posts.type, "blog"))).orderBy(desc(posts.id)).limit(200).offset(offset),
     db.select({
       key: settings.key,
       value: settings.value
     }).from(settings).catch(() => []),
-    resolveServerSeoContext(event).catch(() => ({
-      origin: "",
-      theme: "",
-      locales: [],
-      defaultLocale: "en",
-      seoOptions: {}
-    }))
+    resolveServerSeoContext(event)
   ]);
   const settingsMap = new Map(settingRows.map((r) => [r.key, r.value]));
   const activeTheme = seoCtx.theme || String(settingsMap.get("active_theme") || "").trim();
   const isPublicRoute = (path) => classifySeoRoute(seoRouteRegistry, activeTheme, path).kind === "public";
+  const blogSource = resolveThemeBlogSource(activeTheme);
+  const allowedPostEntries = blogSource.isCorePosts ? await loadThemeAllowedPostEntries(activeTheme) : /* @__PURE__ */ new Map();
   const baseCurrency = String(settingsMap.get("currency") || settingsMap.get("base_currency") || "USD").toUpperCase();
   const i18nEnabled = settingsMap.get("i18n_enabled") !== "false";
   const supportedLocales = i18nEnabled ? String(settingsMap.get("supported_locales") || "en,zh").split(",").map((s) => s.trim()).filter(Boolean) : ["en"];
   const defaultLocale = String(settingsMap.get("default_locale") || supportedLocales[0] || "en").trim();
-  const publicProducts = activeProducts.filter((p) => Boolean(p.slug) && isPublicRoute(`/products/${p.slug}`));
-  const publicPosts = activePosts.filter((p) => Boolean(p.slug) && isPublicRoute(`/blog/${p.slug}`));
+  const publicProducts = activeProducts.filter((p) => p.slug && isPublicRoute(`/products/${p.slug}`));
+  const publicPosts = blogSource.isCorePosts ? activePosts.filter((p) => {
+    if (!p.slug) return false;
+    const path = `/blog/${p.slug}`;
+    return isPublicRoute(path) && (!allowedPostEntries || allowedPostEntries.has(path));
+  }) : [];
   const catalog = [
     ...publicProducts.map((p) => ({
       id: p.id,
@@ -110,7 +113,7 @@ const seoAutofill_post = defineEventHandler(async (event) => {
       slug: String((body == null ? void 0 : body.slug) || ""),
       description: String((body == null ? void 0 : body.description) || ""),
       content: String((body == null ? void 0 : body.content) || ""),
-      price: (_a = body == null ? void 0 : body.price) != null ? _a : 0,
+      price: (_b = body == null ? void 0 : body.price) != null ? _b : 0,
       currency: baseCurrency,
       productType: String((body == null ? void 0 : body.productType) || "basic"),
       metaData: cleanMeta,
@@ -257,10 +260,12 @@ const seoAutofill_post = defineEventHandler(async (event) => {
         `/products/${prod.slug}`,
         prod.name,
         "product",
-        `${baseCurrency} ${(_b = prod.price) != null ? _b : 0}`,
+        `${baseCurrency} ${(_c = prod.price) != null ? _c : 0}`,
         generated.relatedLinks
       );
-      notifyIndexNowEntityChange(event, { entityType: "product", slug: prod.slug });
+      const entity = { entityType: "product", slug: prod.slug, status: prod.status, isActive: prod.isActive };
+      notifyIndexNowEntityChange(event, entity);
+      notifyBaiduEntityChange(event, entity);
       return {
         code: 0,
         message: `\u5DF2\u4E3A\u5546\u54C1\u300C${prod.name}\u300D\u81EA\u52A8\u8865\u9F50 GEO \u7ED3\u6784\u5316\u5F15\u8BED\u4E0E\u53CC\u5411\u5185\u94FE`,
@@ -279,6 +284,7 @@ const seoAutofill_post = defineEventHandler(async (event) => {
         generated.relatedLinks
       );
       notifyIndexNowEntityChange(event, { entityType: "post", slug: post.slug, locale: post.locale, metaData: post.metaData });
+      notifyBaiduEntityChange(event, { entityType: "post", slug: post.slug, locale: post.locale, metaData: post.metaData });
       return {
         code: 0,
         message: `\u5DF2\u4E3A\u6587\u7AE0\u300C${post.title}\u300D\u81EA\u52A8\u8865\u9F50 GEO \u7ED3\u6784\u5316\u5F15\u8BED\u4E0E\u53CC\u5411\u5185\u94FE`,
@@ -294,13 +300,17 @@ const seoAutofill_post = defineEventHandler(async (event) => {
     const localeList = seoCtx.locales.length ? seoCtx.locales : supportedLocales.map((code) => ({ code, language: code }));
     const allowedOrigins = /* @__PURE__ */ new Set([
       ...seoCtx.origin ? [seoCtx.origin] : [],
-      ...Object.values(((_c = seoCtx.seoOptions) == null ? void 0 : _c.localeOrigins) || {}).map((entry) => entry.origin).filter(Boolean)
+      ...Object.values(((_d = seoCtx.seoOptions) == null ? void 0 : _d.localeOrigins) || {}).map((entry) => entry.origin).filter(Boolean)
     ]);
     const pushLocalizedEntityUrls = (basePath, boundLocale, metaData) => {
       if (!seoCtx.origin || !isPublicRoute(basePath)) return;
       const cleanBound = boundLocale ? String(boundLocale).trim() : "";
-      const targetLocales = cleanBound ? filterPostTargetLocales(localeList, cleanBound, metaData) : localeList;
-      const effectiveLocales = targetLocales.length ? targetLocales : !cleanBound ? [{ code: effectiveDefaultLocale }] : [];
+      const themeEntry = basePath.startsWith("/blog/") ? allowedPostEntries == null ? void 0 : allowedPostEntries.get(basePath) : void 0;
+      let targetLocales = cleanBound ? filterPostTargetLocales(localeList, cleanBound, metaData) : localeList;
+      if (themeEntry) {
+        targetLocales = resolveSitemapEntryLocales(themeEntry, targetLocales);
+      }
+      const effectiveLocales = targetLocales.length ? targetLocales : !cleanBound && !themeEntry ? [{ code: effectiveDefaultLocale }] : [];
       for (const loc of effectiveLocales) {
         const canonical = localeSeoUrl(basePath, loc.code, seoCtx.origin, effectiveDefaultLocale, seoCtx.seoOptions);
         const canonicalOrigin = new URL(canonical).origin;
@@ -322,7 +332,7 @@ const seoAutofill_post = defineEventHandler(async (event) => {
         `/products/${prod.slug}`,
         prod.name,
         "product",
-        `${baseCurrency} ${(_d = prod.price) != null ? _d : 0}`,
+        `${baseCurrency} ${(_e = prod.price) != null ? _e : 0}`,
         generated.relatedLinks
       );
       updatedProductsCount += 1;
@@ -348,8 +358,14 @@ const seoAutofill_post = defineEventHandler(async (event) => {
       pushLocalizedEntityUrls(`/blog/${post.slug}`, post.locale, post.metaData);
     }
     if (touchedUrls.length > 0 && seoCtx.origin) {
-      void submitIndexNowUrls(event, touchedUrls, { reason: "batch_geo_autofill" }).catch(() => {
+      const pushTask = Promise.all([
+        readIndexNowConfig().then((cfg) => cfg.key && cfg.autoPush ? submitIndexNowUrls(event, touchedUrls, { reason: "batch_geo_autofill" }).catch(() => {
+        }) : void 0),
+        readBaiduPushConfig().then((cfg) => cfg.rawToken && cfg.autoPush ? submitBaiduPushUrls(event, touchedUrls, { reason: "batch_geo_autofill" }).catch(() => {
+        }) : void 0)
+      ]).catch(() => {
       });
+      if (typeof (event == null ? void 0 : event.waitUntil) === "function") event.waitUntil(pushTask);
     }
     return {
       code: 0,

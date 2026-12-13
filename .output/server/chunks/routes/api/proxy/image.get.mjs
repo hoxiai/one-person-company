@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import { d as defineEventHandler, dC as setResponseHeader, c as getRequestLocale, g as getQuery, gp as normalizeImageProxyUrl, dq as getHeader, fp as setResponseStatus, gq as fetchPublicProxyImage, e as createError } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, dK as setResponseHeader, c as getRequestLocale, g as getQuery, gA as normalizeImageProxyUrl, dy as getHeader, fy as setResponseStatus, gB as fetchPublicProxyImage, e as createError } from '../../../nitro/nitro.mjs';
 import 'drizzle-orm';
 import 'node:http2';
 import 'node:fs';
@@ -58,7 +58,44 @@ const setToCache = (key, entry) => {
   }
   imageMemoryCache.set(key, entry);
 };
+const applyPublicCacheHeaders = (event, meta) => {
+  setResponseHeader(event, "cache-control", "public, max-age=31536000, s-maxage=31536000, immutable");
+  setResponseHeader(event, "access-control-allow-origin", "*");
+  setResponseHeader(event, "cross-origin-resource-policy", "cross-origin");
+  setResponseHeader(event, "x-content-type-options", "nosniff");
+  setResponseHeader(event, "x-robots-tag", "noindex");
+  setResponseHeader(event, "x-image-proxy-cache", meta.cacheStatus);
+  setResponseHeader(event, "etag", meta.etag);
+  if (meta.lastModified) setResponseHeader(event, "last-modified", meta.lastModified);
+};
+const readBoundedBuffer = async (response, maxBytes) => {
+  if (!response.body) {
+    const ab = await response.arrayBuffer();
+    return ab.byteLength > maxBytes ? null : Buffer.from(ab);
+  }
+  const reader = response.body.getReader();
+  const chunks = [];
+  let total = 0;
+  try {
+    while (true) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      if (!value || value.byteLength === 0) continue;
+      total += value.byteLength;
+      if (total > maxBytes) {
+        await reader.cancel().catch(() => {
+        });
+        return null;
+      }
+      chunks.push(value);
+    }
+    return Buffer.concat(chunks, total);
+  } finally {
+    reader.releaseLock();
+  }
+};
 const image_get = defineEventHandler(async (event) => {
+  var _a, _b;
   setResponseHeader(event, "cache-control", "private, no-store");
   const locale = getRequestLocale(event);
   const query = getQuery(event);
@@ -68,17 +105,12 @@ const image_get = defineEventHandler(async (event) => {
   if (cached) {
     const clientEtag2 = getHeader(event, "if-none-match");
     if (clientEtag2 && (clientEtag2 === cached.etag || clientEtag2 === `W/${cached.etag}`)) {
+      applyPublicCacheHeaders(event, { etag: cached.etag, lastModified: cached.lastModified, cacheStatus: "HIT" });
       setResponseStatus(event, 304);
       return null;
     }
     setResponseHeader(event, "content-type", cached.contentType);
-    setResponseHeader(event, "cache-control", "public, max-age=31536000, s-maxage=31536000, immutable");
-    setResponseHeader(event, "access-control-allow-origin", "*");
-    setResponseHeader(event, "cross-origin-resource-policy", "cross-origin");
-    setResponseHeader(event, "x-robots-tag", "noindex");
-    setResponseHeader(event, "x-image-proxy-cache", "HIT");
-    setResponseHeader(event, "etag", cached.etag);
-    if (cached.lastModified) setResponseHeader(event, "last-modified", cached.lastModified);
+    applyPublicCacheHeaders(event, { etag: cached.etag, lastModified: cached.lastModified, cacheStatus: "HIT" });
     return cached.buffer;
   }
   let upstream;
@@ -105,25 +137,30 @@ const image_get = defineEventHandler(async (event) => {
   }
   const rawContentType = (upstream.headers.get("content-type") || "image/jpeg").trim();
   const normalizedContentType = rawContentType.toLowerCase();
-  if (!normalizedContentType.startsWith("image/") && !normalizedContentType.startsWith("application/octet-stream") && !normalizedContentType.startsWith("binary/octet-stream")) {
+  const isSvg = normalizedContentType.startsWith("image/svg");
+  if (isSvg || !normalizedContentType.startsWith("image/") && !normalizedContentType.startsWith("application/octet-stream") && !normalizedContentType.startsWith("binary/octet-stream")) {
+    await ((_a = upstream.body) == null ? void 0 : _a.cancel().catch(() => {
+    }));
     throw createError({
       statusCode: 415,
       statusMessage: "Unsupported Media Type",
-      message: locale === "zh" ? "\u4E0A\u6E38\u8FD4\u56DE\u975E\u56FE\u7247\u5185\u5BB9" : "Upstream response is not an image"
+      message: locale === "zh" ? "\u4E0A\u6E38\u8FD4\u56DE\u975E\u53D7\u652F\u6301\u7684\u56FE\u7247\u5185\u5BB9" : "Upstream response is not a supported raster image"
     });
   }
   const contentType = normalizedContentType.startsWith("image/") ? rawContentType : "image/jpeg";
   const contentLength = Number(upstream.headers.get("content-length") || 0);
   if (Number.isFinite(contentLength) && contentLength > MAX_IMAGE_BYTES) {
+    await ((_b = upstream.body) == null ? void 0 : _b.cancel().catch(() => {
+    }));
     throw createError({
       statusCode: 413,
       statusMessage: "Payload Too Large",
       message: locale === "zh" ? "\u4E0A\u6E38\u56FE\u7247\u4F53\u79EF\u8D85\u51FA\u9650\u5236" : "Upstream image exceeds maximum size"
     });
   }
-  let arrayBuffer;
+  let buffer;
   try {
-    arrayBuffer = await upstream.arrayBuffer();
+    buffer = await readBoundedBuffer(upstream, MAX_IMAGE_BYTES);
   } catch (error) {
     const errName = error instanceof Error ? error.name : "";
     const isTimeout = errName === "TimeoutError" || errName === "AbortError";
@@ -133,14 +170,13 @@ const image_get = defineEventHandler(async (event) => {
       message: locale === "zh" ? isTimeout ? "\u8BFB\u53D6\u4E0A\u6E38\u56FE\u7247\u8D85\u65F6" : "\u8BFB\u53D6\u4E0A\u6E38\u56FE\u7247\u54CD\u5E94\u5931\u8D25" : isTimeout ? "Timed out reading upstream image" : "Failed to read upstream image response"
     });
   }
-  if (arrayBuffer.byteLength > MAX_IMAGE_BYTES) {
+  if (!buffer) {
     throw createError({
       statusCode: 413,
       statusMessage: "Payload Too Large",
       message: locale === "zh" ? "\u4E0A\u6E38\u56FE\u7247\u4F53\u79EF\u8D85\u51FA\u9650\u5236" : "Upstream image exceeds maximum size"
     });
   }
-  const buffer = Buffer.from(arrayBuffer);
   const digest = createHash("md5").update(buffer).digest("hex");
   const etag = `"${digest}"`;
   const lastModified = upstream.headers.get("last-modified") || (/* @__PURE__ */ new Date()).toUTCString();
@@ -155,17 +191,12 @@ const image_get = defineEventHandler(async (event) => {
   }
   const clientEtag = getHeader(event, "if-none-match");
   if (clientEtag && (clientEtag === etag || clientEtag === `W/${etag}`)) {
+    applyPublicCacheHeaders(event, { etag, lastModified, cacheStatus: "MISS" });
     setResponseStatus(event, 304);
     return null;
   }
   setResponseHeader(event, "content-type", contentType);
-  setResponseHeader(event, "cache-control", "public, max-age=31536000, s-maxage=31536000, immutable");
-  setResponseHeader(event, "access-control-allow-origin", "*");
-  setResponseHeader(event, "cross-origin-resource-policy", "cross-origin");
-  setResponseHeader(event, "x-robots-tag", "noindex");
-  setResponseHeader(event, "x-image-proxy-cache", "MISS");
-  setResponseHeader(event, "etag", etag);
-  setResponseHeader(event, "last-modified", lastModified);
+  applyPublicCacheHeaders(event, { etag, lastModified, cacheStatus: "MISS" });
   return buffer;
 });
 

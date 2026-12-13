@@ -1,4 +1,4 @@
-import { d as defineEventHandler, b as db, q as products, bp as posts, y as settings, a as accessLogs, cr as AI_CRAWLER_SIGNATURES, a3 as paymentFailures, cs as resolveServerSeoContext, ct as detectAiCrawler, cu as normalizeGeoKeySpecs, cv as normalizeGeoFaqs, cw as normalizeGeoRelatedLinks, cx as evaluateGeoSeoReadiness, cy as isPostFrozen, cz as classifySeoRoute, cA as seoRouteRegistry } from '../../../../nitro/nitro.mjs';
+import { d as defineEventHandler, g as getQuery, e as createError, b as db, q as products, bp as posts, y as settings, a as accessLogs, cs as AI_CRAWLER_SIGNATURES, a3 as paymentFailures, ct as resolveServerSeoContext, cu as resolveThemeBlogSource, cv as loadThemeAllowedPostPaths, cw as detectAiCrawler, cx as normalizeGeoKeySpecs, cy as normalizeGeoFaqs, cz as normalizeGeoRelatedLinks, cA as evaluateGeoSeoReadiness, cB as isPostFrozen, cC as classifySeoRoute, cD as seoRouteRegistry } from '../../../../nitro/nitro.mjs';
 import { and, eq, desc, gte, or, sql } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
@@ -49,8 +49,12 @@ const parseMetaObject = (raw) => {
   return {};
 };
 const seoAudit_get = defineEventHandler(async (event) => {
-  var _a, _b, _c;
+  var _a, _b, _c, _d;
   const since30d = new Date(Date.now() - 30 * 24 * 60 * 60 * 1e3);
+  const page = Number((_a = getQuery(event).page) != null ? _a : 1);
+  if (!Number.isSafeInteger(page) || page < 1 || page > 1e7) throw createError({ statusCode: 400, statusMessage: "Invalid audit page" });
+  const pageSize = 200;
+  const offset = (page - 1) * pageSize;
   const [activeProducts, activePosts, settingRows, recentLogs, recentPaymentFailures, seoCtx] = await Promise.all([
     db.select({
       id: products.id,
@@ -63,7 +67,7 @@ const seoAudit_get = defineEventHandler(async (event) => {
       metaData: products.metaData,
       isActive: products.isActive,
       status: products.status
-    }).from(products).where(and(eq(products.isActive, true), eq(products.status, "active"))).orderBy(desc(products.id)).limit(200).catch(() => []),
+    }).from(products).where(and(eq(products.isActive, true), eq(products.status, "active"))).orderBy(desc(products.id)).limit(pageSize + 1).offset(offset),
     db.select({
       id: posts.id,
       title: posts.title,
@@ -74,7 +78,7 @@ const seoAudit_get = defineEventHandler(async (event) => {
       content: posts.content,
       metaData: posts.metaData,
       isActive: posts.isActive
-    }).from(posts).where(and(eq(posts.isActive, true), eq(posts.type, "blog"))).orderBy(desc(posts.id)).limit(200).catch(() => []),
+    }).from(posts).where(and(eq(posts.isActive, true), eq(posts.type, "blog"))).orderBy(desc(posts.id)).limit(pageSize + 1).offset(offset),
     db.select({
       key: settings.key,
       value: settings.value
@@ -100,6 +104,8 @@ const seoAudit_get = defineEventHandler(async (event) => {
   const settingsMap = new Map(settingRows.map((r) => [r.key, r.value]));
   const activeTheme = seoCtx.theme || String(settingsMap.get("active_theme") || "").trim();
   const isPublicRoute = (path) => classifySeoRoute(seoRouteRegistry, activeTheme, path).kind === "public";
+  const blogSource = resolveThemeBlogSource(activeTheme);
+  const allowedPostPaths = blogSource.isCorePosts ? await loadThemeAllowedPostPaths(activeTheme) : /* @__PURE__ */ new Set();
   const baseCurrency = String(settingsMap.get("currency") || settingsMap.get("base_currency") || "USD").toUpperCase();
   const i18nEnabled = settingsMap.get("i18n_enabled") !== "false";
   const supportedLocales = i18nEnabled ? String(settingsMap.get("supported_locales") || "en,zh").split(",").map((s) => s.trim()).filter(Boolean) : ["en"];
@@ -111,7 +117,7 @@ const seoAudit_get = defineEventHandler(async (event) => {
     const bot = detectAiCrawler(log.userAgent);
     const isMd = /\.md$/i.test(rawPath);
     if (!bot && !isMd) continue;
-    let normalized = ((_a = rawPath.split("?")[0]) == null ? void 0 : _a.replace(/\.md$/i, "")) || "/";
+    let normalized = ((_b = rawPath.split("?")[0]) == null ? void 0 : _b.replace(/\.md$/i, "")) || "/";
     for (const loc of supportedLocales) {
       if (normalized.startsWith(`/${loc}/`)) {
         normalized = normalized.slice(loc.length + 1);
@@ -122,7 +128,7 @@ const seoAudit_get = defineEventHandler(async (event) => {
   }
   const auditItems = [];
   const catalog = [];
-  for (const prod of activeProducts) {
+  for (const prod of activeProducts.slice(0, pageSize)) {
     if (!prod.slug) continue;
     const url = `/products/${prod.slug}`;
     if (!isPublicRoute(url)) continue;
@@ -148,7 +154,7 @@ const seoAudit_get = defineEventHandler(async (event) => {
     if (links.length === 0) missing.push("Links");
     const missingLocales = [];
     for (const loc of secondaryLocales) {
-      const trans = (_b = meta.translations) == null ? void 0 : _b[loc];
+      const trans = (_c = meta.translations) == null ? void 0 : _c[loc];
       if (!trans || !trans.name && !trans.description && !trans.tldr) {
         missingLocales.push(loc);
       }
@@ -176,13 +182,13 @@ const seoAudit_get = defineEventHandler(async (event) => {
       title: prod.name,
       slug: prod.slug,
       url,
-      price: `${baseCurrency} ${(_c = prod.price) != null ? _c : 0}`
+      price: `${baseCurrency} ${(_d = prod.price) != null ? _d : 0}`
     });
   }
-  for (const post of activePosts) {
+  for (const post of activePosts.slice(0, pageSize)) {
     if (!post.slug || isPostFrozen(post)) continue;
     const url = `/blog/${post.slug}`;
-    if (!isPublicRoute(url)) continue;
+    if (!isPublicRoute(url) || !blogSource.isCorePosts || allowedPostPaths && !allowedPostPaths.has(url)) continue;
     const meta = parseMetaObject(post.metaData);
     const tldr = typeof meta.tldr === "string" ? meta.tldr.trim() : "";
     const specs = normalizeGeoKeySpecs(meta.keySpecs);
@@ -286,8 +292,8 @@ const seoAudit_get = defineEventHandler(async (event) => {
       severity: "medium",
       titleZh: `\u6709 ${uncrawledCount} \u4E2A\u516C\u5F00\u5546\u54C1/\u6587\u7AE0\u8FD1 30 \u5929\u6682\u672A\u88AB AI \u722C\u866B\u6293\u53D6`,
       titleEn: `${uncrawledCount} public pages have 0 AI bot crawls in the last 30 days`,
-      descZh: "\u53EF\u4E00\u952E\u5C06\u8FD9\u4E9B\u5B64\u5C9B\u9875\u9762\u7684 HTML \u4E0E .md \u955C\u50CF\u6279\u91CF\u8865\u63A8\u81F3 IndexNow\uFF0C\u52A0\u901F\u6536\u5F55\u3002",
-      descEn: "Push these uncrawled HTML and .md mirror URLs to IndexNow to accelerate discovery.",
+      descZh: "\u53EF\u5C06\u8FD9\u4E9B\u9875\u9762\u7684\u89C4\u8303 HTML \u5730\u5740\u6279\u91CF\u8865\u63A8\u81F3 IndexNow\u3002",
+      descEn: "Submit the canonical HTML URLs of these pages to IndexNow.",
       actionType: "push_uncrawled",
       affectedCount: uncrawledCount
     });
@@ -304,9 +310,26 @@ const seoAudit_get = defineEventHandler(async (event) => {
       affectedCount: recentPaymentFailures.length
     });
   }
+  const hasChineseLocale = supportedLocales.some((code) => code.toLowerCase().startsWith("zh"));
+  const baiduPushToken = String(settingsMap.get("baidu_push_token") || process.env.APAY_BAIDU_PUSH_TOKEN || "").trim();
+  if (hasChineseLocale && !baiduPushToken) {
+    insights.push({
+      id: "missing_baidu_push_token",
+      severity: "medium",
+      titleZh: "\u4E2D\u6587\u7AD9\u70B9\u5C1A\u672A\u914D\u7F6E\u767E\u5EA6\u641C\u7D22\u8D44\u6E90\u5E73\u53F0\u4E3B\u52A8\u63A8\u9001 Token",
+      titleEn: "Baidu active indexing push token is not configured for Chinese locales",
+      descZh: "\u767E\u5EA6\u4E0D\u652F\u6301 IndexNow \u534F\u8BAE\uFF1B\u5728\u4E0A\u65B9\u914D\u7F6E\u767E\u5EA6\u666E\u901A\u6536\u5F55\u51C6\u5165\u5BC6\u94A5\uFF08\u6216\u73AF\u5883\u53D8\u91CF APAY_BAIDU_PUSH_TOKEN\uFF09\u540E\uFF0C\u6587\u7AE0\u4E0E\u5546\u54C1\u53D1\u5E03\u5C06\u81EA\u52A8\u5411 data.zz.baidu.com/urls \u5B9E\u65F6\u63A8\u9001\u89C4\u8303 HTML \u94FE\u63A5\u3002",
+      descEn: "Baidu does not support IndexNow; configure a Baidu push token to automatically submit canonical HTML URLs on publish.",
+      actionType: "none",
+      affectedCount: totalEntities
+    });
+  }
   return {
     code: 0,
     data: {
+      page,
+      hasMore: activeProducts.length > pageSize || activePosts.length > pageSize,
+      baiduPushConfigured: Boolean(baiduPushToken),
       summary: {
         totalEntities,
         gradeACount,
